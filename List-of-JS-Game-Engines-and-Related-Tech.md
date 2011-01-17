@@ -45,6 +45,7 @@ Compared to full-fledged game engines these might be missing some features (AI, 
 Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [C3DL](http://www.c3dl.org/)|2.1 (?)||MIT|
+[Curve3D](http://www.curve3d.com/)|1.0||BSD|
 [CopperLicht](http://www.ambiera.com/copperlicht/)|1.3.2 (?)|||
 [GLGE](http://www.glge.org/)|0.5.2|
 [JS3D](http://www.wxs.ca/js3d/)|0.1a (2007-02-05)||GPL|
