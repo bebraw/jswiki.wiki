@@ -55,7 +55,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [SpiderGL](http://spidergl.org/)|
 [three.js](https://github.com/mrdoob/three.js)|||MIT|
 
-## Collision Detection
+## Physics
 
 * <http://code.google.com/p/box2dweb/> - port of [Box2D](http://www.box2d.org/) to JS
 
