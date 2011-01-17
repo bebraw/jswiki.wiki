@@ -14,7 +14,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [Effect Games](http://www.effectgames.com/effect/)|
 [Flax](http://flax.ie/category/flax-game-engine/)|||Apache 2.0||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [8](http://flax.ie/about/)
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|||2D||||[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0).
-[GameJs](http://gamejs.org/)||20-180|MIT|2D|yes|JsDoc and Tutorials|CommonJs; integrates with RingoJs server (optional); similar to PyGame; Canvas only;
+[GameJs](http://gamejs.org/)|2011-01|20-180|MIT|2D|yes|JsDoc and Tutorials|CommonJs; integrates with RingoJs server (optional); similar to PyGame; Canvas only;
 [gameQuery](http://gamequery.onaluf.org/)|0.5.1||MIT||||Designed to be used with jQuery
 [GammaJS](http://gammajs.org/)|1.0||MIT|2.5D Platform|
 [gTile](http://game.tyler-dewitt.com/)|0.0.1 (2008-07-21)|||Tile based|
