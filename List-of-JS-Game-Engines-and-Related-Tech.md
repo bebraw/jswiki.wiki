@@ -38,10 +38,6 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [vegalib](http://code.google.com/p/vegalib/)||||LPGL|
 [xc.js](http://www.getxc.org/)|||BSD|2D|
 
-## Audio
-
-* [SoundManager2](http://www.schillmania.com/projects/soundmanager2/)
-
 ## Graphics
 
 ### WebGL
