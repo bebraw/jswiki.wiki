@@ -38,14 +38,6 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [vegalib](http://code.google.com/p/vegalib/)||||LPGL|
 [xc.js](http://www.getxc.org/)|||BSD|2D|
 
-## 3D Engines
-
-See [3d engines](3d engines).
-
-## Physics
-
-* <http://code.google.com/p/box2dweb/> - port of [Box2D](http://www.box2d.org/) to JS
-
 ## Animation
 
 Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
@@ -57,10 +49,6 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 * [SoundManager2](http://www.schillmania.com/projects/soundmanager2/)
 
 ## Graphics
-
-### Canvas
-
-See [Html5 canvas libraries](Html5-canvas-libraries)
 
 ### WebGL
 
