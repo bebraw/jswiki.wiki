@@ -40,10 +40,6 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 
 ## Graphics
 
-### WebGL
-
-* [WebGLU](https://github.com/onegeek/webglu) - WebGL helpers
-
 ### Color
 
 * [color.js](https://github.com/eligrey/color.js) - Color management utilities, MIT
