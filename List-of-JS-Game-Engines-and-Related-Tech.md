@@ -26,7 +26,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10|
 [jGen](http://code.google.com/p/jgen/)||||Isometric|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
-[js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D||||[Demo](http://spriteright.com/)
+[js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[Demo](http://spriteright.com/)
 [PropulsionJS](http://www.propulsionjs.com/)|1.1||MIT||||Uses HTML5 Canvas element. [7](http://www.propulsionjs.com/)
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT||||Cross-browser; extensive API; open-source. [2](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial
