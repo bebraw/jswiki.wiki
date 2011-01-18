@@ -38,10 +38,6 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [vegalib](http://code.google.com/p/vegalib/)||||LPGL|
 [xc.js](http://www.getxc.org/)|||BSD|2D|
 
-## Math
-
-* [Sylvester](http://sylvester.jcoglan.com/) - vector & matrix
-
 ## Other
 
 * [PlayMyCode](http://www.playmycode.com/) - Online game creation community. Uses Quby (looks like Ruby) and compiles to JavaScript.
