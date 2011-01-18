@@ -38,12 +38,6 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [vegalib](http://code.google.com/p/vegalib/)||||LPGL|
 [xc.js](http://www.getxc.org/)|||BSD|2D|
 
-## Graphics
-
-### Color
-
-* [color.js](https://github.com/eligrey/color.js) - Color management utilities, MIT
-
 ## Math
 
 * [Sylvester](http://sylvester.jcoglan.com/) - vector & matrix
