@@ -38,12 +38,6 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [vegalib](http://code.google.com/p/vegalib/)||||LPGL|
 [xc.js](http://www.getxc.org/)|||BSD|2D|
 
-## Animation
-
-Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
-:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[sprite.js](https://github.com/batiste/sprite.js)|||[VIEW](https://github.com/batiste/sprite.js/blob/master/LICENSE)|||Created with goal of having common JS framework for dsktop and web. [1](http://www.htmlgoodies.com/daily_news/article.php/417990)
-
 ## Audio
 
 * [SoundManager2](http://www.schillmania.com/projects/soundmanager2/)
