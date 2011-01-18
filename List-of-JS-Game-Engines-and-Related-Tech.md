@@ -73,7 +73,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 
 ### Canvas
 
-See https://github.com/bebraw/jswiki/wiki/Html5-canvas-libraries
+See [Html5 canvas libraries](Html5-canvas-libraries)
 
 ### WebGL
 
