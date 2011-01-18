@@ -1,5 +1,3 @@
-## Game Engines
-
 Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [Akihabara](http://www.kesiev.com/akihabara/)|1.3||GPL2/MIT|Classic Repro|||Intended for making classic arcade-style games in JS+HTML5 [3](https://github.com/kesiev/akihabara)
