@@ -18,7 +18,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [gTile](http://game.tyler-dewitt.com/)|0.0.1 (2008-07-21)|||Tile based|
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010-10-31)||GPL2/MIT||||Emphasis on speed and simplicity, "easy to learn and use" [5](http://gogomakeplay.com/gmp)
 [Impact](http://impactjs.com/)|||Commercial ($99)|2D
-[Isogenic Engine](http://www.isogenicengine.com/home/)|||Free, Commercial & Commercial + Source|Isometric & 2D||Online|Emphasis on real-time persistent worlds, MMO games & plugin architecture. Support for canvas and HTML-based output.
+[Isogenic Engine](http://www.isogenicengine.com/home/)|||Free, Commercial & Commercial + Source|Isometric & 2D||Online|Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based networking. Support for canvas and HTML-based output, Node.js + MongoDB.
 [j5g3](https://github.com/giancarlo/j5g3)|||GPLv3||||Still WIP
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. [4](http://www.lukewallin.co.uk/?go=engine)
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10|
