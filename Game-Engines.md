@@ -1,7 +1,7 @@
 Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [Akihabara](http://www.kesiev.com/akihabara/)|1.3||GPL2/MIT|Classic Repro|||Intended for making classic arcade-style games in JS+HTML5 [3](https://github.com/kesiev/akihabara)
-[Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commercial?|||Obsolete. Company bought by Zynga.
+[Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commercial?||||Obsolete. Company bought by Zynga.
 [bdge](https://github.com/Osmose/bdge)|||||||[Demo](https://github.com/Osmose/Sub-C-Adventure)
 [Canvex](http://canvex.lazyilluminati.com/)|||FPS|
 [ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1|||Tile based|
