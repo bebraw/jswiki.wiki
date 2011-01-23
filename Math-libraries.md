@@ -3,4 +3,4 @@
 * [Sylvester](http://sylvester.jcoglan.com/) - Vector & Matrix API
 * [Vitaliy's Math Javascript Library](http://www.javascriptbank.com/vitaliy-math-javascript-library-demo.html)
 * [mjs](http://code.google.com/p/webgl-mjs/) - vector and matrix math library optimized for WebGL
-* [glMatrix](http://code.google.com/p/glmatrix/) - "stupidly fast" matrix/vertex math library
+* [glMatrix](http://code.google.com/p/glmatrix/) - "stupidly fast" matrix/vertex math library for WebGL, 0.9.4, BSD
