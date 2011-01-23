@@ -18,7 +18,7 @@
 * [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html)
 * [DOMAssistant](http://www.domassistant.com/)
 * [Ext JS](http://www.sencha.com/products/js/)
-
+* [Glow](http://www.bbc.co.uk/glow/)
 ## References
 
 * [10 Promising JavaScript Frameworks](http://sixrevisions.com/javascript/promising_javascript_frameworks/)
