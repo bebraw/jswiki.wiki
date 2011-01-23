@@ -1,7 +1,7 @@
 * [jQuery](http://jquery.com/) - See also [jQuery UI](http://jqueryui.com/)
 * [MooTools](http://mootools.net/)
 * [YUI](http://developer.yahoo.com/yui/)
-* [Prototype](http://www.prototypejs.org/)
+* [Prototype](http://www.prototypejs.org/) - See also [script.aculo.us](http://script.aculo.us/)
 * [RightJS](http://rightjs.org/)
 * [qooxdoo](http://qooxdoo.org/)
 * [SproutCore](http://www.sproutcore.com/)
