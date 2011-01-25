@@ -20,6 +20,12 @@
 * [Ext JS](http://www.sencha.com/products/js/)
 * [Glow](http://www.bbc.co.uk/glow/)
 
+## Mobile device oriented frameworks
+* [jQuery Mobile](http://jquerymobile.com/)
+* [jQTouch](http://www.jqtouch.com/)
+* [Sencha Touch](http://www.sencha.com/products/touch/)
+* [Zepto.js](http://zeptojs.com/)
+
 ## References
 
 * [10 Promising JavaScript Frameworks](http://sixrevisions.com/javascript/promising_javascript_frameworks/)
