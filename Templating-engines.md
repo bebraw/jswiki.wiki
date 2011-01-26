@@ -1,0 +1,1 @@
+* [Templating engine shootout](http://jsperf.com/dom-vs-innerhtml-based-templating/64)
