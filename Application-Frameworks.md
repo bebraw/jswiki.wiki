@@ -1,4 +1,5 @@
 * [jQuery](http://jquery.com/) - See also [jQuery UI](http://jqueryui.com/)
+* [Sammy](http://code.quirkey.com/sammy/) - Built on top of jQuery
 * [Prototype](http://www.prototypejs.org/) - See also [script.aculo.us](http://script.aculo.us/)
 * [MooTools](http://mootools.net/)
 * [DOMAssistant](http://www.domassistant.com/)
@@ -9,7 +10,6 @@
 * [YUI](http://developer.yahoo.com/yui/)
 * [Dojo](http://dojotoolkit.org/)
 * [Uize](http://www.uize.com/)
-* [JavaScriptMVC](http://javascriptmvc.com/)
 * [Cappuccino](http://cappuccino.org/)
 * [SproutCore](http://www.sproutcore.com/)
 * [Archetype](http://archetypejs.org/)
@@ -19,6 +19,17 @@
 * [fleegix.js](http://js.fleegix.org/)
 * [SimpleJS](http://simplejs.bleebot.com/)
 * [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html)
+* [Knockout](http://knockoutjs.com/)
+* [Backbone.js](http://documentcloud.github.com/backbone/)
+* [AngularJS](http://angularjs.org)
+* [ActiveJS](http://activejs.org/)
+* [faux](https://github.com/unspace/faux)
+
+## MVC
+
+* [JavaScriptMVC](http://javascriptmvc.com/)
+* [eyeballs.js](https://github.com/paulca/eyeballs.js)
+* [PureMVC](http://puremvc.org/)
 
 ## Mobile device oriented frameworks
 * [jQuery Mobile](http://jquerymobile.com/)
