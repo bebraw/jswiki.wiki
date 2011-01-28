@@ -1,0 +1,7 @@
+Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
+:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
+[Highcharts](http://www.highcharts.com/)|
+[InfoVis](http://thejit.org/)|
+[processing.js](http://processingjs.org/)|
+[Raphaël](http://raphaeljs.com/)|||||||||Designed for drawing vector graphics
+[toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1||||||Works great with processing.js.
