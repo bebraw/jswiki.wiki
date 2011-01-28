@@ -20,7 +20,6 @@
 * [SimpleJS](http://simplejs.bleebot.com/)
 * [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html)
 * [Knockout](http://knockoutjs.com/)
-* [Backbone.js](http://documentcloud.github.com/backbone/)
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
 * [faux](https://github.com/unspace/faux)
@@ -28,6 +27,7 @@
 ## MVC
 
 * [JavaScriptMVC](http://javascriptmvc.com/)
+* [Backbone.js](http://documentcloud.github.com/backbone/)
 * [eyeballs.js](https://github.com/paulca/eyeballs.js)
 * [PureMVC](http://puremvc.org/)
 
