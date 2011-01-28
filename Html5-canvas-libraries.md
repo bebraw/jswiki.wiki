@@ -17,10 +17,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Layered Canvas Library (LCL)](http://code.google.com/p/layered-canvas-library/)||21|
 [Mootools Canvas Library (MCL)](http://forvar.de/js/mcl/)||8|||Mootools|
 [Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
-[processing.js](http://processingjs.org/)|
-[Raphaël](http://raphaeljs.com/)|||||||||Designed for drawing vector graphics
 [Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
-[toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|
 
 Note that size comparisons may not be accurate due to compression (some libs don't compress by default).
