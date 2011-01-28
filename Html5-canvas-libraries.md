@@ -4,7 +4,6 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [burst](http://github.com/F1LT3R/burst)||56||||||yes|Not maintained anymore
 [CAAT](https://github.com/hyperandroid/CAAT/)|||MIT|
 [CAKE](http://code.google.com/p/cakejs/)||211||no|
-[CamanJS](https://github.com/meltingice/CamanJS)|||||||||Basic filtering ops for Canvas
 [CanvasContext2DWrapper](https://github.com/millermedeiros/CanvasContext2DWrapper)|||||||||Method chaining for Canvas
 [canto.js](http://code.google.com/p/canto-js/)|0.15 (2010-10-18)|56||yes|
 [canvas_library](https://github.com/dkln/canvas_library)|||||||||Canvas abstraction
@@ -16,8 +15,14 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [HTML5 Canvas Library](https://canvastoolkit.codeplex.com/)||12|
 [Layered Canvas Library (LCL)](http://code.google.com/p/layered-canvas-library/)||21|
 [Mootools Canvas Library (MCL)](http://forvar.de/js/mcl/)||8|||Mootools|
-[Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
-[Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
 [Unveil.js](https://github.com/michael/unveil)|
 
 Note that size comparisons may not be accurate due to compression (some libs don't compress by default).
+
+## Image Manipulation
+
+Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
+:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
+[CamanJS](https://github.com/meltingice/CamanJS)|||||||||Basic filtering ops for Canvas
+[Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
+[Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
