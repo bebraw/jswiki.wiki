@@ -7,4 +7,4 @@
 * [express.js](http://expressjs.com/) - web development framework inspired by [Sinatra](http://www.sinatrarb.com/)
 * [JADE](http://visionmedia.github.com/jade/) - haml-like template engine
 * [expresso](http://visionmedia.github.com/expresso/) - TDD framework for node
-* [socket.io](http://socket.io/) cross-browser HTTP Socket implementation
+* [socket.io](http://socket.io/) - cross-browser HTTP Socket implementation
