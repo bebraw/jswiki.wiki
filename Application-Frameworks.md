@@ -23,6 +23,7 @@
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
 * [faux](https://github.com/unspace/faux)
+* [UKI](http://ukijs.org/)
 
 ## MVC
 
