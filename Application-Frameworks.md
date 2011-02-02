@@ -10,8 +10,6 @@
 * [YUI](http://developer.yahoo.com/yui/)
 * [Dojo](http://dojotoolkit.org/)
 * [Uize](http://www.uize.com/)
-* [Cappuccino](http://cappuccino.org/)
-* [SproutCore](http://www.sproutcore.com/)
 * [Archetype](http://archetypejs.org/)
 * [Midori](http://www.midorijs.com/)
 * [June](http://june-js.com/)
@@ -26,7 +24,8 @@
 * [UKI](http://ukijs.org/)
 
 ## MVC
-
+* [Cappuccino](http://cappuccino.org/)
+* [SproutCore](http://www.sproutcore.com/)
 * [JavaScriptMVC](http://javascriptmvc.com/)
 * [Backbone.js](http://documentcloud.github.com/backbone/)
 * [eyeballs.js](https://github.com/paulca/eyeballs.js)
