@@ -6,7 +6,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [Canvex](http://canvex.lazyilluminati.com/)||||FPS|||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
 [ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1 (2007-11-21)|||Tile based|||clanfx is a 2D, tile-based Javascript game engine developed using Javascript and CSS. It currently works in Firefox, Epiphany and Opera browsers. Features include many animated sprites, spell effects, buildings, tiles/textures and basic game AI.
 [Cocos2D](http://cocos2d-javascript.org)|||BSD|2D|||Cocos2d-javascript is a 2D game/graphics engine based on cocos2d-iphone but designed to run in the web browser. It uses the latest features available in HTML 5 allowing real-time rendering of 2D graphics without the need for plug-ins such as Adobe Flash. [github Repository](https://github.com/RyanWilliams/cocos2d-javascript). Latest commit: 2011-01-30
-[Crafty](http://craftyjs.com/)|0.1|7.6|GPL/MIT||||Intended to be lightweight and modular
+[Crafty](http://craftyjs.com/)|0.2.1|8.7KB Minified & Gzipped. 52KB Uncompressed|GPL/MIT||||A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more. [github Repository](https://github.com/louisstow/Crafty). Latest commit: 2011-02-03
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Aimed for beginners
 [Diggy](https://github.com/lostdecade/diggy)|||BSD||||DHTML-based, abandoned
 [Effect Games](http://www.effectgames.com/effect/)|
