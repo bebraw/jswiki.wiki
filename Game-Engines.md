@@ -1,34 +1,34 @@
 Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[Akihabara](http://www.kesiev.com/akihabara/)|1.3||GPL2/MIT|Classic Repro|||Intended for making classic arcade-style games in JS+HTML5 [3](https://github.com/kesiev/akihabara)
+[Akihabara](http://www.kesiev.com/akihabara/)|1.3||GPL2/MIT|Classic Repro|||Intended for making classic arcade-style games in JS+HTML5 [github Repository](https://github.com/kesiev/akihabara)
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commercial?||||Obsolete. Company bought by Zynga.
 [bdge](https://github.com/Osmose/bdge)|||||||[Demo](https://github.com/Osmose/Sub-C-Adventure)
 [Canvex](http://canvex.lazyilluminati.com/)|||FPS|
 [ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1|||Tile based|
 [Cocos2D](http://cocos2d-javascript.org)|||BSD|2D|||[github Repository](https://github.com/RyanWilliams/cocos2d-javascript)
-[Crafty](http://craftyjs.com/)|0.1|7.6|GPL/MIT||||Intended to be lightweight and modular [6](http://craftyjs.com/)
+[Crafty](http://craftyjs.com/)|0.1|7.6|GPL/MIT||||Intended to be lightweight and modular
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Aimed for beginners
 [Diggy](https://github.com/lostdecade/diggy)|||BSD||||DHTML-based, abandoned
 [Effect Games](http://www.effectgames.com/effect/)|
-[Flax](http://flax.ie/category/flax-game-engine/)|||Apache 2.0||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [8](http://flax.ie/about/)
+[Flax](http://flax.ie/category/flax-game-engine/)|||Apache 2.0||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [About](http://flax.ie/about/)
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|||2D||||[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0).
 [GameJs](http://gamejs.org/)|2011-01|20-80|MIT|2D|yes|JsDoc and Tutorials|CommonJs; integrates with RingoJs server (optional); similar to PyGame; Canvas only;
 [gameQuery](http://gamequery.onaluf.org/)|0.5.1||MIT||||Designed to be used with jQuery
 [GammaJS](http://gammajs.org/)|1.0||MIT|2.5D Platform|
 [gTile](http://game.tyler-dewitt.com/)|0.0.1 (2008-07-21)|||Tile based|
-[The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010-10-31)||GPL2/MIT||||Emphasis on speed and simplicity, "easy to learn and use" [5](http://gogomakeplay.com/gmp)
+[The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010-10-31)||GPL2/MIT||||Emphasis on speed and simplicity, "easy to learn and use"
 [Hydra](http://github.com/aduros/hydra)|||MIT (Example code is non-commercial use)||||Geared towards mobile, powering a few small commercial games. There's no documentation at all, so I wouldn't recommend it to users, but some pieces may be of interest to other engine developers, such as: How to build a library compatible with Closure Compiler's advanced optimizations, using CSS3 transitions for game animation in a sane way, and abstracting touch events to allow the use of a mouse when playing mobile games on the desktop.
 [Impact](http://impactjs.com/)|||Commercial ($99)|2D
 [Isogenic Engine](http://www.isogenicengine.com/home/)|||Free, Commercial & Commercial + Source|Isometric & 2D||Online|Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based networking. Support for canvas and HTML-based output, Node.js + MongoDB.
 [j5g3](https://github.com/giancarlo/j5g3)|||GPLv3||||Still WIP
-[The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. [4](http://www.lukewallin.co.uk/?go=engine)
+[The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10|
 [jGen](http://code.google.com/p/jgen/)||||Isometric|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[Demo](http://spriteright.com/)
 [LimeJS](https://github.com/digitalfruit/limejs)|||Apache License|
-[PropulsionJS](http://www.propulsionjs.com/)|1.1||MIT||||Uses HTML5 Canvas element. [7](http://www.propulsionjs.com/)
-[The Render Engine](http://renderengine.com/)|1.5.3||MIT||||Cross-browser; extensive API; open-source. [2](http://renderengine.com/features.php)
+[PropulsionJS](http://www.propulsionjs.com/)|1.1||MIT||||Uses HTML5 Canvas element.
+[The Render Engine](http://renderengine.com/)|1.5.3||MIT||||Cross-browser; extensive API; open-source. [Features](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial
 [Rosewood](https://github.com/vonkow/Rosewood)||||2D
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|
