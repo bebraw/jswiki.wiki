@@ -4,7 +4,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commercial?||||Obsolete. Company bought by Zynga.
 [bdge](https://github.com/Osmose/bdge)|||||||Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure). [github Repository](https://github.com/Osmose/bdge). Latest commit: 2011-01-15
 [Canvex](http://canvex.lazyilluminati.com/)||||FPS|||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
-[ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1|||Tile based|
+[ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1 (2007-11-21)|||Tile based|||clanfx is a 2D, tile-based Javascript game engine developed using Javascript and CSS. It currently works in Firefox, Epiphany and Opera browsers. Features include many animated sprites, spell effects, buildings, tiles/textures and basic game AI.
 [Cocos2D](http://cocos2d-javascript.org)|||BSD|2D|||[github Repository](https://github.com/RyanWilliams/cocos2d-javascript)
 [Crafty](http://craftyjs.com/)|0.1|7.6|GPL/MIT||||Intended to be lightweight and modular
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Aimed for beginners
