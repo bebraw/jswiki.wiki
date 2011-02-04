@@ -5,7 +5,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [bdge](https://github.com/Osmose/bdge)|||||||[Demo](https://github.com/Osmose/Sub-C-Adventure)
 [Canvex](http://canvex.lazyilluminati.com/)|||FPS|
 [ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1|||Tile based|
-[Cocos2D](https://github.com/RyanWilliams/cocos2d-javascript)|||BSD|2D|
+[Cocos2D](http://cocos2d-javascript.org)|||BSD|2D|||[github Repository](https://github.com/RyanWilliams/cocos2d-javascript)
 [Crafty](http://craftyjs.com/)|0.1|7.6|GPL/MIT||||Intended to be lightweight and modular [6](http://craftyjs.com/)
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Aimed for beginners
 [Diggy](https://github.com/lostdecade/diggy)|||BSD||||DHTML-based, abandoned
