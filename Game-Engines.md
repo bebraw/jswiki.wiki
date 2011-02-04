@@ -11,26 +11,26 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [Diggy](https://github.com/lostdecade/diggy)|||BSD||||DHTML-based, abandoned. [github Repository](https://github.com/lostdecade/diggy). Latest commit: 2010-11-23
 [Effect Games](http://www.effectgames.com/effect/)|||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
 [Flax](http://flax.ie/category/flax-game-engine/)|||Apache 2.0||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [About](http://flax.ie/about/)
-[FlixelJS](https://github.com/BillyWM/FlixelJS)|||2D||||[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0).
+[FlixelJS](https://github.com/BillyWM/FlixelJS)|||2D||||[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0). [github Repository](https://github.com/BillyWM/FlixelJS). Latest commit: 2011-01-04
 [GameJs](http://gamejs.org/)|2011-01|20-80|MIT|2D|yes|JsDoc and Tutorials|CommonJs; integrates with RingoJs server (optional); similar to PyGame; Canvas only;
 [gameQuery](http://gamequery.onaluf.org/)|0.5.1||MIT||||Designed to be used with jQuery
 [GammaJS](http://gammajs.org/)|1.0||MIT|2.5D Platform|
 [gTile](http://game.tyler-dewitt.com/)|0.0.1 (2008-07-21)|||Tile based|
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010-10-31)||GPL2/MIT||||Emphasis on speed and simplicity, "easy to learn and use"
-[Hydra](http://github.com/aduros/hydra)|||MIT (Example code is non-commercial use)||||Geared towards mobile, powering a few small commercial games. There's no documentation at all, so I wouldn't recommend it to users, but some pieces may be of interest to other engine developers, such as: How to build a library compatible with Closure Compiler's advanced optimizations, using CSS3 transitions for game animation in a sane way, and abstracting touch events to allow the use of a mouse when playing mobile games on the desktop.
+[Hydra](http://github.com/aduros/hydra)|||MIT (Example code is non-commercial use)||||Geared towards mobile, powering a few small commercial games. There's no documentation at all, so I wouldn't recommend it to users, but some pieces may be of interest to other engine developers, such as: How to build a library compatible with Closure Compiler's advanced optimizations, using CSS3 transitions for game animation in a sane way, and abstracting touch events to allow the use of a mouse when playing mobile games on the desktop. [github Repository](http://github.com/aduros/hydra). Latest commit: 2011-01-28
 [Impact](http://impactjs.com/)|||Commercial ($99)|2D
 [Isogenic Engine](http://www.isogenicengine.com/home/)|||Free, Commercial & Commercial + Source|Isometric & 2D||Online|Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based networking. Support for canvas and HTML-based output, Node.js + MongoDB.
-[j5g3](https://github.com/giancarlo/j5g3)|||GPLv3||||Still WIP
+[j5g3](https://github.com/giancarlo/j5g3)|||GPLv3||||Still WIP. [github Repository](https://github.com/giancarlo/j5g3). Latest commit: 2011-01-31
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10|
 [jGen](http://code.google.com/p/jgen/)||||Isometric|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
-[js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[Demo](http://spriteright.com/)
-[LimeJS](https://github.com/digitalfruit/limejs)|||Apache License|
+[js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[Demo](http://spriteright.com/). [github Repository](https://github.com/mcgrue/js-verge). Latest commit: 2011-02-01
+[LimeJS](https://github.com/digitalfruit/limejs)|||Apache License||||[github Repository](https://github.com/digitalfruit/limejs). Latest commit: 2011-02-04
 [PropulsionJS](http://www.propulsionjs.com/)|1.1||MIT||||Uses HTML5 Canvas element.
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT||||Cross-browser; extensive API; open-source. [Features](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial
-[Rosewood](https://github.com/vonkow/Rosewood)||||2D
+[Rosewood](https://github.com/vonkow/Rosewood)||||2D|||[github Repository](https://github.com/vonkow/Rosewood). Latest commit: 2010-12-15
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|3.0|||Platform|
