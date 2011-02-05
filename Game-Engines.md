@@ -44,3 +44,4 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 * [PlayMyCode](http://www.playmycode.com/) - Online game creation community. Uses Quby (looks like Ruby) and compiles to JavaScript.
 * [Sphere RPG Engine](http://www.spheredev.org/) - Designed for RPG creation. Uses JavaScript to script logic.
 * [playtomic](http://playtomic.com/) - Commercial service providing analytics, leaderboards etc. services for games. Provides HTML5/JS API in addition to AS2/AS3 ones.
+* [Javascript Game Development - The Game Loop](http://nokarma.org/2010/02/02/javascript-game-development-the-game-loop/)
