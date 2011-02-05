@@ -23,6 +23,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [j5g3](https://github.com/giancarlo/j5g3)|||GPLv3||||Still WIP. [github Repository](https://github.com/giancarlo/j5g3). Latest commit: 2011-01-31
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10|
+[Jaws](http://ippa.se/jaws)||||2D|yes|yes|Sprite, viewport, gameLoop, input handling etc. The core to create a 2D game. Comes with examples.
 [jGen](http://code.google.com/p/jgen/)||||Isometric|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[Demo](http://spriteright.com/). [github Repository](https://github.com/mcgrue/js-verge). Latest commit: 2011-02-01
