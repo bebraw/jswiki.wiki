@@ -7,6 +7,7 @@
 # Node.js related
 * [Express.js](http://expressjs.com/) - web development framework inspired by [Sinatra](http://www.sinatrarb.com/)
 * [JADE](http://visionmedia.github.com/jade/) - HAML-like template engine
+* [Stylus](http://learnboost.github.com/stylus/) -Stylesheet language, developed after [Less](http://lesscss.org/) and [Sass](http://sass-lang.com/)
 * [Expresso](http://visionmedia.github.com/expresso/) - TDD framework for node
 * [Socket.IO](http://socket.io/) - cross-browser HTTP Socket implementation
 * [Mongoose](http://mongoosejs.com/) - MongoDB ODM/ORM
