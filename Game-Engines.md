@@ -28,7 +28,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [jGen](http://code.google.com/p/jgen/)||||Isometric|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[Demo](http://spriteright.com/). [github Repository](https://github.com/mcgrue/js-verge). Latest commit: 2011-02-01
-[LimeJS](https://github.com/digitalfruit/limejs)|||Apache License||||[github Repository](https://github.com/digitalfruit/limejs). Latest commit: 2011-02-04
+[LimeJS](http://www.limejs.com/)|||Apache License|||[JsDoc](http://limejs.digitalfruit.ee/docs/)|LimeJS is a HTML5 game framework for building fast, native-experience games for all modern touchscreens and desktop browsers. [github Repository](https://github.com/digitalfruit/limejs). Latest commit: 2011-02-06
 [PropulsionJS](http://www.propulsionjs.com/)|1.1||MIT||||Uses HTML5 Canvas element.
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT||||Cross-browser; extensive API; open-source. [Features](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial
