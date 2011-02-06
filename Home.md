@@ -7,17 +7,20 @@ The following lists contains main categories of this site (sorted roughly based 
 ## Libraries
 
 * [[Game Engines]]
+* [[Canvas Wrappers]]
 * [[3d]]
-* [[Html5 canvas libraries]]
 * [[Application Frameworks]]
 * [[ServerSide libraries]]
 * [[Visualization libraries]]
 * [[Math libraries]]
-* [[Physics libraries]]
 * [[Templating engines]]
+* [[Image manipulation]]
+* [[SVG libraries]]
+* [[Physics libraries]]
 * [[Animation libraries]]
 * [[Audio libraries]]
 * [[Color libraries]]
+* [[Scene graphs]]
 
 ## Applications
 
