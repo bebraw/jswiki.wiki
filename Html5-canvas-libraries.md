@@ -22,11 +22,3 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [burst](http://github.com/F1LT3R/burst)||56||||||yes|Not maintained anymore
 [canvg](http://code.google.com/p/canvg/)||78.3||yes|||yes|no|
-
-## Image Manipulation
-
-Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
-:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[CamanJS](https://github.com/meltingice/CamanJS)|||||||||Basic filtering ops for Canvas
-[Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
-[Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
