@@ -8,6 +8,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [CAAT](https://github.com/hyperandroid/CAAT/)|||MIT|
 [doodle.js](https://github.com/biilly/doodle-js)|||BSD|
+[sprite.js](https://github.com/batiste/sprite.js)|||||||no||The sprite.js framework lets you create animations and games using sprites in an efficient way. The goal is to have common framework for Desktop and mobile browsers.
 
 ## Canvas Wrappers
 
