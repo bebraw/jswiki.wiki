@@ -1,3 +1,3 @@
 Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[sprite.js](https://github.com/batiste/sprite.js)|||[VIEW](https://github.com/batiste/sprite.js/blob/master/LICENSE)|||Created with goal of having common JS framework for dsktop and web. [1](http://www.htmlgoodies.com/daily_news/article.php/417990)
+[sprite.js](https://github.com/batiste/sprite.js)|||[VIEW](https://github.com/batiste/sprite.js/blob/master/LICENSE)|||Created with goal of having common JS framework for desktop and web. [1](http://www.htmlgoodies.com/daily_news/article.php/417990)
