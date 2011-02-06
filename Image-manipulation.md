@@ -1,0 +1,5 @@
+Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
+:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
+[CamanJS](https://github.com/meltingice/CamanJS)|||||||||Basic filtering ops for Canvas
+[Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
+[Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
