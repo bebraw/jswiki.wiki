@@ -16,6 +16,7 @@ These aim to wrap the Canvas element and extend it one way or another. Some focu
 Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [Artisan.js](http://github.com/davidbrooks/Artisan)||17||no|
+[BitmapData.js](http://peternitsch.net/bitmapdata.js/)|||||||||Canvas implementation of AS3 BitmapData class.
 [CanvasContext2DWrapper](https://github.com/millermedeiros/CanvasContext2DWrapper)|||||||||Method chaining for Canvas
 [canto.js](http://code.google.com/p/canto-js/)|0.15 (2010-10-18)|56||yes|
 [canvas_library](https://github.com/dkln/canvas_library)|||||||||Canvas abstraction
