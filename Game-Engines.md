@@ -46,3 +46,4 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 * [Sphere RPG Engine](http://www.spheredev.org/) - Designed for RPG creation. Uses JavaScript to script logic.
 * [playtomic](http://playtomic.com/) - Commercial service providing analytics, leaderboards etc. services for games. Provides HTML5/JS API in addition to AS2/AS3 ones.
 * [Javascript Game Development - The Game Loop](http://nokarma.org/2010/02/02/javascript-game-development-the-game-loop/)
+* [Other JavaScript Engines](http://code.google.com/p/renderengine/wiki/OtherEngines). Listed in the Render Engine wiki.
