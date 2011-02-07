@@ -12,6 +12,8 @@
 * [Socket.IO](http://socket.io/) - cross-browser HTTP Socket implementation
 * [Mongoose](http://mongoosejs.com/) - MongoDB ODM/ORM
 
+A nice collection of [Node tutorials](http://nodetuts.com/).
+
 # RingoJs related
 
  * [GameJs canvas library](http://gamejs.org) runs on top of RingoJs, can use Ringo
