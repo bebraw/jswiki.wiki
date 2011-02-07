@@ -6,7 +6,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [Canvex](http://canvex.lazyilluminati.com/)||||FPS|||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
 [ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1 (2007-11-21)|||Tile based|||clanfx is a 2D, tile-based Javascript game engine developed using Javascript and CSS. It currently works in Firefox, Epiphany and Opera browsers. Features include many animated sprites, spell effects, buildings, tiles/textures and basic game AI.
 [Cocos2D](http://cocos2d-javascript.org)|||BSD|2D|||Cocos2d-javascript is a 2D game/graphics engine based on cocos2d-iphone but designed to run in the web browser. It uses the latest features available in HTML 5 allowing real-time rendering of 2D graphics without the need for plug-ins such as Adobe Flash. [github Repository](https://github.com/RyanWilliams/cocos2d-javascript). Latest commit: 2011-01-30
-[Crafty](http://craftyjs.com/)|0.2.1|8.7KB Minified & Gzipped. 52KB Uncompressed|GPL/MIT||||A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more. [github Repository](https://github.com/louisstow/Crafty). Latest commit: 2011-02-03
+[Crafty](http://craftyjs.com/)|0.2.1|8.7KB|GPL/MIT||||A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more. [github Repository](https://github.com/louisstow/Crafty). Latest commit: 2011-02-03
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|2009-08-20||||||Javascript Game Engine with CSS. Aimed for beginners
 [Diggy](https://github.com/lostdecade/diggy)|||BSD||||DHTML-based, abandoned. [github Repository](https://github.com/lostdecade/diggy). Latest commit: 2010-11-23
 [Effect Games](http://www.effectgames.com/effect/)|||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
@@ -18,7 +18,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [gTile](http://game.tyler-dewitt.com/)|0.0.1 (2008-07-21)|||Tile based|
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010-10-31)||GPL2/MIT||||Emphasis on speed and simplicity, "easy to learn and use"
 [Hydra](http://github.com/aduros/hydra)|||MIT (Example code is non-commercial use)||||Geared towards mobile, powering a few small commercial games. There's no documentation at all, so I wouldn't recommend it to users, but some pieces may be of interest to other engine developers, such as: How to build a library compatible with Closure Compiler's advanced optimizations, using CSS3 transitions for game animation in a sane way, and abstracting touch events to allow the use of a mouse when playing mobile games on the desktop. [github Repository](http://github.com/aduros/hydra). Latest commit: 2011-01-28
-[ingenioJS](http://github.com/martensms/ingenioJS)|0.4c (2010-02-04)| <2kB | GPL | 2D/2.5D RPG Engine || yes,included | Currently Tile-Based and 2D, can be easily used for 2.5D and other Rendering Methods
+[ingenioJS](http://github.com/martensms/ingenioJS)|0.4c (2010-02-04)| <2KB | GPL | 2D/2.5D RPG Engine || yes,included | Currently Tile-Based and 2D, can be easily used for 2.5D and other Rendering Methods
 [Impact](http://impactjs.com/)|||Commercial ($99)|2D
 [Isogenic Engine](http://www.isogenicengine.com/home/)|||Free, Commercial & Commercial + Source|Isometric & 2D||Online|Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based networking. Support for canvas and HTML-based output, Node.js + MongoDB.
 [j5g3](https://github.com/giancarlo/j5g3)|||GPLv3||||Still WIP. [github Repository](https://github.com/giancarlo/j5g3). Latest commit: 2011-01-31
@@ -29,15 +29,15 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[Demo](http://spriteright.com/). [github Repository](https://github.com/mcgrue/js-verge). Latest commit: 2011-02-01
 [LimeJS](http://www.limejs.com/)|||Apache License|||[JsDoc](http://limejs.digitalfruit.ee/docs/)|LimeJS is a HTML5 game framework for building fast, native-experience games for all modern touchscreens and desktop browsers. [github Repository](https://github.com/digitalfruit/limejs). Latest commit: 2011-02-06
-[PropulsionJS](http://www.propulsionjs.com/)|1.1||MIT||||Uses HTML5 Canvas element.
+[PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API doc](http://www.propulsionjs.com/documentation/index.html)|Uses HTML5 Canvas element. [github Repository](https://github.com/calebh/Propulsion). Latest commit: 2011-01-26
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT||||Cross-browser; extensive API; open-source. [Features](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial
 [Rosewood](https://github.com/vonkow/Rosewood)||||2D|||[github Repository](https://github.com/vonkow/Rosewood). Latest commit: 2010-12-15
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|
-[SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
+[SpellScript](http://www.strategynerd.com/strategynerd/sngames/)||||Online/MUD|||WIP
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|3.0|||Platform|
 [Unity3D](http://unity3d.com/)||||Commercial (free version too)|||JS backend
-[vegalib](http://code.google.com/p/vegalib/)||||LPGL|
+[vegalib](http://code.google.com/p/vegalib/)|||LPGL|
 [xc.js](http://www.getxc.org/)|||BSD|2D|
 
 ## Other
