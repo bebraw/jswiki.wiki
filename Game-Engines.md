@@ -1,7 +1,7 @@
 Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [Akihabara](http://www.kesiev.com/akihabara/)|1.3||GPL2/MIT|Classic Repro|||Intended for making classic arcade-style games in JS+HTML5 [github Repository](https://github.com/kesiev/akihabara). Latest commit: 2011-01-06
-[Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commercial?||||Obsolete. Company bought by Zynga.
+[Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commercial?||||Obsolete. Company bought by Zynga. [E3 2010 Aves Engine Prototype "Suburban World"](http://www.youtube.com/watch?v=SmtQOB_KFzU)
 [bdge](https://github.com/Osmose/bdge)|||||||Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure). [github Repository](https://github.com/Osmose/bdge). Latest commit: 2011-01-15
 [Canvex](http://canvex.lazyilluminati.com/)||||FPS|||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
 [ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1 (2007-11-21)|||Tile based|||clanfx is a 2D, tile-based Javascript game engine developed using Javascript and CSS. It currently works in Firefox, Epiphany and Opera browsers. Features include many animated sprites, spell effects, buildings, tiles/textures and basic game AI.
