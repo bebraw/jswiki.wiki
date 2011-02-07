@@ -17,6 +17,7 @@
 * [Nodetuts](http://nodetuts.com/)
 * [Node.js Community Wiki](https://github.com/ry/node/wiki)
 * [Nodejitsu](http://blog.nodejitsu.com/)
+* [How to Node](http://howtonode.org/)
 * [Introduction presentation](https://github.com/indexzero/nodejs-intro)
 * [Node.js hosting platform](http://www.nodejscloud.com/)
 * [Async logging](https://github.com/indexzero/winston)
