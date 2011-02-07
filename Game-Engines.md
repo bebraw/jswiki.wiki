@@ -47,3 +47,4 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 * [playtomic](http://playtomic.com/) - Commercial service providing analytics, leaderboards etc. services for games. Provides HTML5/JS API in addition to AS2/AS3 ones.
 * [Javascript Game Development - The Game Loop](http://nokarma.org/2010/02/02/javascript-game-development-the-game-loop/)
 * [Other JavaScript Engines](http://code.google.com/p/renderengine/wiki/OtherEngines). Listed in the Render Engine wiki.
+* [HTML5 for Game Developers](http://casualconnect.org/lectures/2010-kyiv-lectures/html5-for-game-developers/). Video session that introduce game developers to the web programming model.
