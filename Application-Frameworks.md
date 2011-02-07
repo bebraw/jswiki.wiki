@@ -40,3 +40,5 @@
 ## References
 
 * [10 Promising JavaScript Frameworks](http://sixrevisions.com/javascript/promising_javascript_frameworks/)
+* [JavaScript Framework Matrix](http://matthiasschuetz.com/javascript-framework-matrix/en/)
+* [Comparison of JavaScript Frameworks](http://en.wikipedia.org/wiki/Comparison_of_JavaScript_frameworks)
