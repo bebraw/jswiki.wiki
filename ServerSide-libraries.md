@@ -12,7 +12,15 @@
 * [Socket.IO](http://socket.io/) - cross-browser HTTP Socket implementation
 * [Mongoose](http://mongoosejs.com/) - MongoDB ODM/ORM
 
-A nice collection of [Node tutorials](http://nodetuts.com/).
+## Node Resources
+
+* [Nodetuts](http://nodetuts.com/)
+* [Node.js Community Wiki](https://github.com/ry/node/wiki)
+* [Nodejitsu](http://blog.nodejitsu.com/)
+* [Introduction presentation](https://github.com/indexzero/nodejs-intro)
+* [Node.js hosting platform](http://www.nodejscloud.com/)
+* [Async logging](https://github.com/indexzero/winston)
+* [Support for *nix daemons](https://github.com/indexzero/daemon.node)
 
 # RingoJs related
 
