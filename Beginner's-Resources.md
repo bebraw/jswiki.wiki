@@ -5,3 +5,5 @@
 * [Eloquent JavaScript](http://eloquentjavascript.net/), free book.
 * [JavaScript Tutorial](http://ejohn.org/apps/learn/#1), by Mr. Resig (author of jQuery) himself!
 * [JavaScript Garden](http://bonsaiden.github.com/JavaScript-Garden/) - a growing collection of documentation about the most quirky parts of the JavaScript
+* [DailyJS](http://dailyjs.com/)
+* [JavaScript, JavaScript](http://javascriptweblog.wordpress.com/) blog
