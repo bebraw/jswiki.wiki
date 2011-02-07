@@ -16,7 +16,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Notes |
 [gameQuery](http://gamequery.onaluf.org/)|0.5.1||MIT||||Designed to be used with jQuery
 [GammaJS](http://gammajs.org/)|1.0||MIT|2.5D Platform|
 [gTile](http://game.tyler-dewitt.com/)|0.0.1 (2008-07-21)|||Tile based|
-[The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010-10-31)||GPL2/MIT||||Emphasis on speed and simplicity, "easy to learn and use"
+[The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010-10-31)||GPL2/MIT|||[API](http://gogomakeplay.com/gmp/api). [Manual](http://gogomakeplay.com/gmp/manual)|Emphasis on speed and simplicity, "easy to learn and use"
 [Hydra](http://github.com/aduros/hydra)|||MIT (Example code is non-commercial use)||||Geared towards mobile, powering a few small commercial games. There's no documentation at all, so I wouldn't recommend it to users, but some pieces may be of interest to other engine developers, such as: How to build a library compatible with Closure Compiler's advanced optimizations, using CSS3 transitions for game animation in a sane way, and abstracting touch events to allow the use of a mouse when playing mobile games on the desktop. [github Repository](http://github.com/aduros/hydra). Latest commit: 2011-01-28
 [ingenioJS](http://github.com/martensms/ingenioJS)|0.4c (2010-02-04)| <2KB | GPL | 2D/2.5D RPG Engine || yes,included | Currently Tile-Based and 2D, can be easily used for 2.5D and other Rendering Methods
 [Impact](http://impactjs.com/)|||Commercial ($99)|2D
