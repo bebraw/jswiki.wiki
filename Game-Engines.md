@@ -13,7 +13,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Flax](http://flax.ie/category/flax-game-engine/)|||Apache 2.0|||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [About](http://flax.ie/about/)
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|||2D||||[github](https://github.com/BillyWM/FlixelJS) / 2011/01/04|[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0)
 [GameJs](http://gamejs.org/)|2011/01|20-80|MIT|2D|yes|[API](http://gamejs.org/api/). [Tutorial](https://github.com/oberhamsi/gamejs/blob/master/docs/how-to-get-something-on-the-screen-and-move-it.md)|[github](https://github.com/oberhamsi/gamejs) / 2011/01/30|CommonJs; integrates with RingoJs server (optional); similar to PyGame; Canvas only
-[gameQuery](http://gamequery.onaluf.org/)|0.5.1||MIT|||||Designed to be used with jQuery
+[gameQuery](http://gamequery.onaluf.org/)|0.5.1||MIT|||[API](http://gamequery.onaluf.org/api.php). [Docs](http://gamequery.onaluf.org/documentation.php)|[github](https://github.com/onaluf/gameQuery) / 2010/08/20|gameQuery is a jQuery plug-in to help make javascript game development easier by adding some simple game-related classes. It's still in an early stage of development and may change a lot in future versions.
 [GammaJS](http://gammajs.org/)|1.0||MIT|2.5D Platform|
 [gTile](http://game.tyler-dewitt.com/)|0.0.1 (2008/07/21)|||Tile based|
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|1.7.4 (2010/10/31)||GPL2/MIT|||[API](http://gogomakeplay.com/gmp/api). [Manual](http://gogomakeplay.com/gmp/manual)||Emphasis on speed and simplicity, "easy to learn and use"
@@ -29,7 +29,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[github](https://github.com/mcgrue/js-verge) / 2011/02/06|[Demo](http://spriteright.com/)
 [LimeJS](http://www.limejs.com/)|||Apache License|||[JsDoc](http://limejs.digitalfruit.ee/docs/)|[github](https://github.com/digitalfruit/limejs) / 2011/02/07|LimeJS is a HTML5 game framework for building fast, native-experience games for all modern touchscreens and desktop browsers.
-[PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API doc](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) / 2011/01/26|Uses HTML5 Canvas element
+[PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) / 2011/01/26|Uses HTML5 Canvas element
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT|||||Cross-browser; extensive API; open-source. [Features](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial
 [Rosewood](https://github.com/vonkow/Rosewood)||||2D|||[github](https://github.com/vonkow/Rosewood) / 2010/12/15|
