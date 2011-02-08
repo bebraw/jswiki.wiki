@@ -23,7 +23,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Isogenic Engine](http://www.isogenicengine.com)|Beta expected Q1 2011||Free, Commercial & Commercial + Source|Isometric & 2D||[API](http://www.isogenicengine.com/documentation/api-documentation/)||HTML5 Isometric & 2D Game Engine. Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based networking. Support for canvas and HTML-based output, Node.js + MongoDB.
 [j5g3](http://hackerhosting.com/j5g3/www/)|||GPLv3||||[github](https://github.com/giancarlo/j5g3) / 2011/01/31|Still WIP
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL|||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. 
-[Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10||GPL|
+[Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10||GPL|||||Abandoned. Provides relatively simple routines for animation, sprites, collision detection and control.
 [Jaws](http://ippa.se/jaws)||||2D|yes|yes||Sprite, viewport, gameLoop, input handling etc. The core to create a 2D game. Comes with examples.
 [jGen](http://code.google.com/p/jgen/)||||Isometric|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
