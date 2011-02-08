@@ -24,7 +24,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [j5g3](http://hackerhosting.com/j5g3/www/)|||GPLv3||||[github](https://github.com/giancarlo/j5g3) / 2011/01/31|Still WIP
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL|||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10||GPL|||||Abandoned. Provides relatively simple routines for animation, sprites, collision detection and control.
-[Jaws](http://ippa.se/jaws)||||2D|yes|yes||Sprite, viewport, gameLoop, input handling etc. The core to create a 2D game. Comes with examples.
+[Jaws](http://ippa.se/jaws)||||2D|[Test Suite](http://ippa.se/jaws/test/)|yes|[github](https://github.com/ippa/jaws) / 2011/02/07|Jaws is a HTML5 Canvas 2D game development library written in javascript. Sprite, viewport, gameLoop, input handling etc. The core to create a 2D game. Comes with examples.
 [jGen](http://code.google.com/p/jgen/)||||Isometric|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v74||LGPLv3
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[github](https://github.com/mcgrue/js-verge) / 2011/02/06|[Demo](http://spriteright.com/)
