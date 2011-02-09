@@ -13,6 +13,7 @@ The following lists contains main categories of this site (sorted roughly based 
 * [[ServerSide libraries]]
 * [[Visualization libraries]]
 * [[Math libraries]]
+* [[Testing frameworks]]
 * [[Templating engines]]
 * [[Image manipulation]]
 * [[SVG libraries]]
