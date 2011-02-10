@@ -39,8 +39,8 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/) / 2009/12/24|Focuses on making classic Sierra style adventure games.
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)||||Online/MUD||||WIP
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|3.0|||Platform|
-[Unity3D](http://unity3d.com/)||||Commercial (free version too)||||JS backend
-[vegalib](http://code.google.com/p/vegalib/)|||LPGL|
+[Unity3D](http://unity3d.com/)|||Commercial (free version too)|3D||||JS backend
+[vegalib](http://code.google.com/p/vegalib/)|||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) / 2010/10/12|A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/).
 [xc.js](http://www.getxc.org/)|||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) / 2010/12/01|xc.js is a framework for HTML Canvas games in Javascript 
 
 
