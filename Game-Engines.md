@@ -32,7 +32,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) / 2011/01/26|Uses HTML5 Canvas element
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT|2D||[API](http://renderengine.googlecode.com/svn/api/index.html). [Tutorials](http://renderengine.com/tutorials.php)|[google code](http://code.google.com/p/renderengine/source/browse/) / 2011/02/09 |Object oriented; Cross-browser; extensive API; open-source. Supports canvas and DOM rendering.  [Features](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial
-[Rosewood](https://github.com/vonkow/Rosewood)||||2D|||[github](https://github.com/vonkow/Rosewood) / 2010/12/15|
+[Rosewood](http://rosewoodjs.blogspot.com/)||||2D|||[github](https://github.com/vonkow/Rosewood) / 2010/12/15|Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)||||Online/MUD||||WIP
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|3.0|||Platform|
