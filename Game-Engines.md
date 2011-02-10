@@ -38,7 +38,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|3.0|||Platform|
 [Unity3D](http://unity3d.com/)||||Commercial (free version too)||||JS backend
 [vegalib](http://code.google.com/p/vegalib/)|||LPGL|
-[xc.js](http://www.getxc.org/)|||BSD|2D|
+[xc.js](http://www.getxc.org/)|||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) / 2010/12/01|xc.js is a framework for HTML Canvas games in Javascript
 
 ## Other
 
