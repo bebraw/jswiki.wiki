@@ -39,6 +39,9 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Unity3D](http://unity3d.com/)||||Commercial (free version too)||||JS backend
 [vegalib](http://code.google.com/p/vegalib/)|||LPGL|
 [xc.js](http://www.getxc.org/)|||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) / 2010/12/01|xc.js is a framework for HTML Canvas games in Javascript
+[Hydrax](https://github.com/dionjwa/Hydrax)|||MIT ||||[github](https://github.com/dionjwa/Hydrax) / 2011/01/28|Haxe port of the PushButton Engine, works with js (css and canvas), flash, and soon C++.   
+
+
 
 ## Other
 
