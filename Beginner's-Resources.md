@@ -18,3 +18,4 @@
 * [JavaScript, JavaScript](http://javascriptweblog.wordpress.com/) blog
 * [Dmitry Soshnikov](http://dmitrysoshnikov.com/)
 * [John Resig](http://ejohn.org/category/blog/)
+* [List of 30+ Devs](http://net.tutsplus.com/articles/web-roundups/30-developers-you-must-subscribe-to-as-a-javascript-junkie/). See comments too.
