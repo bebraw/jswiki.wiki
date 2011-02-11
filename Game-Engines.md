@@ -44,6 +44,51 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [xc.js](http://www.getxc.org/)|||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) / 2010/12/01|xc.js is a framework for HTML Canvas games in Javascript 
 
 
+## Features
+
+Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics | AI | Networking | Map Editor | Optimized for Mobile | Canvas | DOM | WebGL | HTML5 
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
+[Akihabara](http://www.kesiev.com/akihabara/)|yes||||||||||||||yes
+[Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||||||||||||||
+[bdge](https://github.com/Osmose/bdge)|||||||||||||||yes
+[Canvex](http://canvex.lazyilluminati.com/)|||||||||||||||
+[ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
+[Cocos2D](http://cocos2d-javascript.org)|yes||||||yes||||||||
+[Crafty](http://craftyjs.com/)||||||yes|||||||||
+[cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||||||||||
+[Diggy](https://github.com/lostdecade/diggy)|||||||||||||||
+[Effect Games](http://www.effectgames.com/effect/)|||||||||||||||
+[Flax](http://flax.ie/category/flax-game-engine/)|||||||||||||||yes
+[FlixelJS](https://github.com/BillyWM/FlixelJS)|yes||||||||||||||
+[GameJs](http://gamejs.org/)|yes|||||||||||yes|||
+[gameQuery](http://gamequery.onaluf.org/)|||||||||||||||
+[GammaJS](http://gammajs.org/)||||||||||||||yes|
+[gTile](http://game.tyler-dewitt.com/)|||yes||||||||||||
+[The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|||||||||||||||
+[Hydra](http://github.com/aduros/hydra)|||||||||||yes||||
+[Hydrax](https://github.com/dionjwa/Hydrax)||||||||||||yes|||
+[ingenioJS](http://github.com/martensms/ingenioJS)|yes||yes|||||||||yes|yes|yes|yes
+[Impact](http://impactjs.com/)|yes|||||||||yes|||||yes
+[Isogenic Engine](http://www.isogenicengine.com)|yes|||yes|||||yes|||yes|||yes
+[j5g3](http://hackerhosting.com/j5g3/www/)|||||||||||||||
+[The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|yes|||||yes|yes|||||yes|||yes
+[Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||||||yes|||||||||
+[Jaws](http://ippa.se/jaws)|yes|||||||||||yes|||yes
+[jGen](http://code.google.com/p/jgen/)||||yes||||||yes||yes|||
+[jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|yes|||||yes|yes||yes|||yes|||
+[js-verge](https://github.com/mcgrue/js-verge)|yes||||||||||||||
+[LimeJS](http://www.limejs.com/)|||||||||||||||yes
+[PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
+[The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
+[Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes|yes||yes|
+[Rosewood](http://rosewoodjs.blogspot.com/)|yes||||||||||||||
+[Sarien.net interpreter](http://www.sarien.net/source)|yes||||||||||||||
+[SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||||||||||||||
+[Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||||||||||||||
+[Unity3D](http://unity3d.com/)||yes|||||||||||||
+[vegalib](http://code.google.com/p/vegalib/)|||||||||||||||
+[xc.js](http://www.getxc.org/)|yes|||||||||||yes|||
+
 
 ## Other
 
