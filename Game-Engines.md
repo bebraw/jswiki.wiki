@@ -101,4 +101,3 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 * [Other JavaScript Engines](http://code.google.com/p/renderengine/wiki/OtherEngines). Listed in the Render Engine wiki.
 * [HTML5 for Game Developers](http://casualconnect.org/lectures/2010-kyiv-lectures/html5-for-game-developers/). Video session that introduce game developers to the web programming model.
 * [Case Study: No Tears Guide to HTML5 Games](http://www.html5rocks.com/tutorials/casestudies/no_tears_guide_to_html5_games.html)
-* [HTML5 for Game Developers](http://casualconnect.org/lectures/2010-kyiv-lectures/html5-for-game-developers/) - Presentation video
