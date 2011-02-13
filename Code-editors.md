@@ -1,4 +1,5 @@
 * [[CodeMirror|http://codemirror.net]]
 * [[ACE|http://ace.ajax.org]]
 * [[Ymacs|http://ymacs.org]]
+* [[EditArea|http://www.cdolivet.com/index.php?page=editArea]]
 * [[JsFiddle|http://www.jsfiddle.net/]]
