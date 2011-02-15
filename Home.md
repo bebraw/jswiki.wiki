@@ -25,8 +25,6 @@ The following lists contains main categories of this site (sorted roughly based 
 
 ## Applications
 
-XXX: There are just a few apps indexed now. It might make sense to split this up later on.
-
 * [[Html5 Applications]]
 * [[Code editors]]
 * [[WYSIWYG editors]]
