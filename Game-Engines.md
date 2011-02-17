@@ -70,7 +70,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [Hydra](http://github.com/aduros/hydra)|||||||||||yes||||
 [Hydrax](https://github.com/dionjwa/Hydrax)||||||||||||yes|||
 [ingenioJS](http://github.com/martensms/ingenioJS)|yes||yes|||||||||yes|yes|yes|yes
-[Impact](http://impactjs.com/)|yes|||||||||yes|||||yes
+[Impact](http://impactjs.com/)|yes||||yes|yes|yes|||yes|||||yes
 [Isogenic Engine](http://www.isogenicengine.com)|yes|||yes|||||yes|||yes|||yes
 [j5g3](http://hackerhosting.com/j5g3/www/)|||||||||||||||
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|yes|||||yes|yes|||||yes|||yes
