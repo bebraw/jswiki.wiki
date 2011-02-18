@@ -62,7 +62,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [Flax](http://flax.ie/category/flax-game-engine/)|||||||||||||||yes
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|yes||||||||||||||
 [Float Engine](http://worldofstates.org/float-engine-overview)|
-[GameJs](http://gamejs.org/)|yes|||||||||||yes|||
+[GameJs](http://gamejs.org/)|yes||yes||yes|yes|||yes|||yes|||yes
 [gameQuery](http://gamequery.onaluf.org/)|||||||||||||||
 [GammaJS](http://gammajs.org/)||||||||||||||yes|
 [gTile](http://game.tyler-dewitt.com/)|||yes||||||||||||
