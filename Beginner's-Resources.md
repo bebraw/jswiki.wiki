@@ -1,6 +1,7 @@
 * [Crockford](http://javascript.crockford.com/), esp. the videos are great
 * [JavaScript Reference on MDC](https://developer.mozilla.org/en/JavaScript/Reference)
   * all the "New in JavaScript XX.XX" articles here: [https://developer.mozilla.org/en/JavaScript](https://developer.mozilla.org/en/JavaScript)
+* [JSHint](http://jshint.com/), code analysis tool
 
 # Tutorials
 
