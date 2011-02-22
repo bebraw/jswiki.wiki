@@ -103,3 +103,4 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 * [Case Study: No Tears Guide to HTML5 Games](http://www.html5rocks.com/tutorials/casestudies/no_tears_guide_to_html5_games.html)
 * [Building a JavaScript-Based Game Engine for the Web
 ](http://www.youtube.com/watch?v=_RRnyChxijA) - Google Tech Talk
+* [Pixie](https://github.com/STRd6/pixie.strd6.com) - HTML5 based pixel editor. [Demo](http://pixie.strd6.com/)
