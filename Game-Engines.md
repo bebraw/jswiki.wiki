@@ -100,7 +100,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 * [Javascript Game Development - The Game Loop](http://nokarma.org/2010/02/02/javascript-game-development-the-game-loop/)
 * [Other JavaScript Engines](http://code.google.com/p/renderengine/wiki/OtherEngines). Listed in the Render Engine wiki.
 * [HTML5 for Game Developers](http://casualconnect.org/lectures/2010-kyiv-lectures/html5-for-game-developers/). Video session that introduce game developers to the web programming model.
-* [Case Study: No Tears Guide to HTML5 Games](http://www.html5rocks.com/tutorials/casestudies/no_tears_guide_to_html5_games.html)
+* [Tutorial: No Tears Guide to HTML5 Games](http://www.html5rocks.com/tutorials/canvas/notearsgame/)
 * [Building a JavaScript-Based Game Engine for the Web
 ](http://www.youtube.com/watch?v=_RRnyChxijA) - Google Tech Talk
 * [Pixie](https://github.com/STRd6/pixie.strd6.com) - HTML5 based pixel editor. [Demo](http://pixie.strd6.com/)
