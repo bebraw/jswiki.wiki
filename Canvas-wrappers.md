@@ -14,3 +14,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [HTML5 Canvas Library](https://canvastoolkit.codeplex.com/)||12|
 [Layered Canvas Library (LCL)](http://code.google.com/p/layered-canvas-library/)||21|||||||Not maintained anymore
 [Mootools Canvas Library (MCL)](http://forvar.de/js/mcl/)||8|||Mootools|
+[webgl-2d](https://github.com/corbanbrook/webgl-2d)|||||||||Canvas in WebGL
