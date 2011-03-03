@@ -19,6 +19,7 @@ The following lists contains main categories of this site (sorted roughly based 
 * [[SVG libraries]]
 * [[Physics libraries]]
 * [[Animation libraries]]
+* [[Storage libraries]]
 * [[Audio libraries]]
 * [[Color libraries]]
 * [[Scene graphs]]
