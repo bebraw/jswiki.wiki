@@ -20,7 +20,7 @@ The following lists contains main categories of this site (sorted roughly based 
 * [[Physics libraries]]
 * [[Animation libraries]]
 * [[Storage libraries|Storage-libraries]]
-* [[Loaders]]
+* [[Loaders|Loaders]]
 * [[Audio libraries]]
 * [[Color libraries]]
 * [[Scene graphs]]
