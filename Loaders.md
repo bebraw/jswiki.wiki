@@ -2,3 +2,4 @@
 * [RequireJS](http://requirejs.org/)
 * [JSL](http://www.andresvidal.com/jsl)
 * [LABjs](http://labjs.com/)
+* [yepnope.js](http://yepnopejs.com/)
