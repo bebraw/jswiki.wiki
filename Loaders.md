@@ -16,6 +16,10 @@
 * [bootstrap](https://bitbucket.org/scott_koon/bootstrap/src/a94d219da3e9/README)
 * [StealJS](http://jupiterjs.com/news/stealjs-script-manager)
 * [bdLoad](http://bdframework.org/bdLoad/)
+* [DominateJS](https://github.com/cdata/dominatejs)
+* [loader-js](https://github.com/pinf/loader-js)
+* [BravoJS](http://code.google.com/p/bravojs/)
+* [NBL.js](http://berklee.github.com/nbl/)
 
 ## Other
 
