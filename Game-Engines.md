@@ -8,7 +8,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Canvex](http://canvex.lazyilluminati.com/)||||FPS||||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
 [ClanFX](http://sourceforge.net/projects/clanfx/)|0.0.1 (2007)|||Tile based||||clanfx is a 2D, tile-based Javascript game engine developed using Javascript and CSS. It currently works in Firefox, Epiphany and Opera browsers. Features include many animated sprites, spell effects, buildings, tiles/textures and basic game AI.
 [Cocos2D](http://cocos2d-javascript.org)|0.1 ||BSD|2D|||[github](https://github.com/RyanWilliams/cocos2d-javascript) |Cocos2d-javascript is a 2D game/graphics engine based on cocos2d-iphone but designed to run in the web browser. It uses the latest features available in HTML 5 allowing real-time rendering of 2D graphics without the need for plug-ins such as Adobe Flash
-[Crafty](http://craftyjs.com/)|0.2.1|8.7KB|GPL/MIT||||[github](https://github.com/louisstow/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
+[Crafty](http://craftyjs.com/)|0.2.1|8.7KB|GPL/MIT|||[API](http://craftyjs.com/api)|[github](https://github.com/louisstow/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|2009/08|||||||Javascript Game Engine with CSS. Aimed for beginners
 [Diggy](https://github.com/lostdecade/diggy)|||BSD||||[github](https://github.com/lostdecade/diggy) |DHTML-based, abandoned
 [Effect Games](http://www.effectgames.com/effect/)||||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
@@ -55,7 +55,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [Canvex](http://canvex.lazyilluminati.com/)|||||||||||||||
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
 [Cocos2D](http://cocos2d-javascript.org)|yes||||||yes||||||||
-[Crafty](http://craftyjs.com/)||||||yes|||||||||
+[Crafty](http://craftyjs.com/)|yes|||yes|yes|yes|||||yes|yes|yes||yes
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||||||||||
 [Diggy](https://github.com/lostdecade/diggy)|||||||||||||||
 [Effect Games](http://www.effectgames.com/effect/)|||||||||||||||
