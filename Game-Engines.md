@@ -104,3 +104,4 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 * [Building a JavaScript-Based Game Engine for the Web
 ](http://www.youtube.com/watch?v=_RRnyChxijA) - Google Tech Talk
 * [Pixie](https://github.com/STRd6/pixie.strd6.com) - HTML5 based pixel editor. [Demo](http://pixie.strd6.com/)
+* [Monkey](http://www.monkeycoder.co.nz/) - Programming language that targets many languages including JS. Demo version is free for non-commercial usage.
