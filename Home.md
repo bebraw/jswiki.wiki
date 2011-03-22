@@ -21,6 +21,7 @@ The following lists contains main categories of this site (sorted roughly based 
 * [[Animation libraries]]
 * [[Storage libraries|Storage-libraries]]
 * [[Loaders|Loaders]]
+* [[Touch|Touch]]
 * [[Audio libraries]]
 * [[Color libraries]]
 * [[Scene graphs]]
