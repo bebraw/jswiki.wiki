@@ -71,7 +71,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [Hydrax](https://github.com/dionjwa/Hydrax)||||||||||||yes|||
 [ingenioJS](http://github.com/martensms/ingenioJS)|yes||yes|||||||||yes|yes|yes|yes
 [Impact](http://impactjs.com/)|yes||||yes|yes|yes|||yes|||||yes
-[Isogenic Engine](http://www.isogenicengine.com)|yes|||yes|||||yes|||yes|||yes
+[Isogenic Engine](http://www.isogenicengine.com)|yes||yes|yes||yes|yes|yes|yes|yes|yes
 [j5g3](http://hackerhosting.com/j5g3/www/)|||||||||||||||
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|yes|||||yes|yes|||||yes|||yes
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||||||yes|||||||||
@@ -82,7 +82,6 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
-[Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes|yes||yes|
 [Rosewood](http://rosewoodjs.blogspot.com/)|yes||||||||||||||
 [Sarien.net interpreter](http://www.sarien.net/source)|yes||||||||||||||
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||||||||||||||
