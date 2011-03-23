@@ -3,3 +3,4 @@
 * [[Ymacs|http://ymacs.org]]
 * [[EditArea|http://www.cdolivet.com/index.php?page=editArea]]
 * [[JsFiddle|http://www.jsfiddle.net/]]
+* [[Akshell|http://www.akshell.com/]] - Makes it possible to create server-side JavaScript apps in your browser.
