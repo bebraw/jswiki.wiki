@@ -24,7 +24,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Hydrax](https://github.com/dionjwa/Hydrax)|||MIT ||||[github](https://github.com/dionjwa/Hydrax) |Haxe port of the PushButton Engine, works with js (css and canvas), flash, and soon C++.  
 [ingenioJS](http://github.com/martensms/ingenioJS)|0.4c| <2KB | GPL | 2D/2.5D RPG Engine || yes,included |[github](http://github.com/martensms/ingenioJS) | JavaScript / HTML5 RPG Game Engine. Its structure allows independent rendering methods, such as WebGL, Canvas or DOM Elements. By default it makes usage of DOM Elements and a 2D environment. Currently Tile-Based and 2D, can be easily used for 2.5D and other Rendering Methods.
 [Impact](http://impactjs.com/)||| Commercial ($99)|2D||[Docs](http://impactjs.com/documentation). [API](http://impactjs.com/documentation/class-reference)||Javascript / HTML5 Game Engine with world editor. [Video tutorial](http://impactjs.com/documentation/video-tutorial-create-a-game)
-[Isogenic Engine](http://www.isogenicengine.com)|Beta expected Q1 2011||Commercial|Isometric & 2D||[API](http://www.isogenicengine.com/documentation/api-documentation/)||HTML5 Isometric & 2D Game Engine. Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based networking. Support for canvas and HTML-based output, Node.js + MongoDB.
+[Isogenic Engine](http://www.isogenicengine.com)|Beta expected April 2011||Commercial|Isometric & 2D||[API](http://www.isogenicengine.com/documentation/)||HTML5 Isometric & 2D Game Engine. Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based hosting. Realtime networking. Support for canvas and HTML-based output, Node.js + MongoDB. Physics support using Box2D.
 [j5g3](http://hackerhosting.com/j5g3/www/)|||GPLv3||||[github](https://github.com/giancarlo/j5g3)|Still WIP
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|||GPL|||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10||GPL|||||Abandoned. Provides relatively simple routines for animation, sprites, collision detection and control.
@@ -35,7 +35,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [LimeJS](http://www.limejs.com/)|||Apache License|||[API](http://limejs.digitalfruit.ee/docs/)|[github](https://github.com/digitalfruit/limejs) |Special attention to touchscreen devices. HTML5 game framework for fast, native-experience games for all modern touchscreens and desktop browsers.
 [PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT|2D||[API](http://renderengine.googlecode.com/svn/api/index.html). [Tutorials](http://renderengine.com/tutorials.php)|[google code](http://code.google.com/p/renderengine/source/browse/) |Object oriented. Cross-browser. Extensive API. Open-source. Supports canvas and DOM rendering. Support for Touch Input. Box2DJS Physics Engine [Features](http://renderengine.com/features.php)
-[Rocket Engine](http://rocketpack.fi/engine/)|||Commercial|||||Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
+[Rocket Engine](http://rocketpack.fi/engine/)|||Commercial|||||Obsolete. Company bought by Disney. Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
 [Rosewood](http://rosewoodjs.blogspot.com/)||||2D|||[github](https://github.com/vonkow/Rosewood) |Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)||||Online/MUD||||WIP
@@ -82,6 +82,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
+[Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes|yes||yes|
 [Rosewood](http://rosewoodjs.blogspot.com/)|yes||||||||||||||
 [Sarien.net interpreter](http://www.sarien.net/source)|yes||||||||||||||
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||||||||||||||
