@@ -10,6 +10,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [easel.js](http://easeljs.com/)||33|MIT|no||no|no|yes|An attempt to create a Flash like DisplayList API for the Canvas element (making it pretty easy to manage a lot of items).
 [fabric.js](http://github.com/kangax/fabric.js/)||97||yes||yes|yes|yes|[Demo](http://kangax.github.com/fabric.js/test/demo/). Note that this handles SVG too.
 [fxCanvas](http://burzak.com/proj/fxcanvas/)|0.2|||||yes|||Flash based implementation of Canvas for IE.
+[gee.js](https://github.com/georgealways/gee)|
 [gury.js](http://github.com/rsandor/gury/blob/master/gury.js)||10||no||||yes|
 [HTML5 Canvas Library](https://canvastoolkit.codeplex.com/)||12|
 [Layered Canvas Library (LCL)](http://code.google.com/p/layered-canvas-library/)||21|||||||Not maintained anymore
