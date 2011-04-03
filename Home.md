@@ -6,25 +6,36 @@ The following lists contains main categories of this site (sorted roughly based 
 
 ## Libraries
 
-* [[Game Engines]]
-* [[Canvas Wrappers]]
-* [[3d]]
+### Essentials
+
 * [[Application Frameworks]]
 * [[ServerSide libraries]]
-* [[Visualization libraries]]
-* [[Math libraries]]
 * [[Testing frameworks]]
 * [[Templating engines]]
-* [[Image manipulation]]
-* [[SVG libraries]]
+* [[Loaders]]
+
+### Multimedia
+
+* [[Game Engines]]
 * [[Physics libraries]]
 * [[Animation libraries]]
-* [[Storage libraries|Storage-libraries]]
-* [[Loaders]]
-* [[Touch]]
 * [[Audio libraries]]
-* [[Color libraries]]
 * [[Scene graphs]]
+
+#### Graphics
+
+* [[Canvas Wrappers]]
+* [[3d]]
+* [[Image manipulation]]
+* [[Visualization libraries]]
+* [[SVG libraries]]
+* [[Color libraries]]
+
+### Utilities
+
+* [[Math libraries]]
+* [[Storage libraries|Storage-libraries]]
+* [[Touch]]
 
 ## Applications
 
