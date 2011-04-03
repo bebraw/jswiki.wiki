@@ -14,6 +14,7 @@
 
 ## Node Resources
 
+* [Official documentation](http://nodejs.org/docs/)
 * [Nodetuts](http://nodetuts.com/)
 * [Node.js Community Wiki](https://github.com/ry/node/wiki)
 * [Nodejitsu](http://blog.nodejitsu.com/)
@@ -22,6 +23,13 @@
 * [Node.js hosting platform](http://www.nodejscloud.com/)
 * [Async logging](https://github.com/indexzero/winston)
 * [Support for *nix daemons](https://github.com/indexzero/daemon.node)
+* [Bulletproof node.js coding](http://stella.laurenzo.org/2011/03/bulletproof-node-js-coding/)
+
+### Books
+
+* [Up and Running with Node.js](http://ofps.oreilly.com/titles/9781449398583/)
+* [Felix's Node.js Guide](http://nodeguide.com/)
+* [Mastering node.js](http://visionmedia.github.com/masteringnode/)
 
 # RingoJs related
 
