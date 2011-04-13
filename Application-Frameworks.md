@@ -1,4 +1,4 @@
-* [jQuery](http://jquery.com/) - See also [jQuery UI](http://jqueryui.com/)
+* [jQuery](http://jquery.com/) - DOM wrapper. See also [jQuery UI](http://jqueryui.com/)
 * [Sammy](http://code.quirkey.com/sammy/) - Built on top of jQuery
 * [Prototype](http://www.prototypejs.org/) - See also [script.aculo.us](http://script.aculo.us/)
 * [MooTools](http://mootools.net/)
@@ -22,6 +22,7 @@
 * [ActiveJS](http://activejs.org/)
 * [faux](https://github.com/unspace/faux)
 * [UKI](http://ukijs.org/)
+* [Ender](https://github.com/ded/Ender.js) - novel, open, next level, modular JavaScript. no-library library
 
 ## MVC
 * [Cappuccino](http://cappuccino.org/)
