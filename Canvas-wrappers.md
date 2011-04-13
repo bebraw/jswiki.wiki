@@ -7,6 +7,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [CanvasContext2DWrapper](https://github.com/millermedeiros/CanvasContext2DWrapper)|||||||||Method chaining for Canvas
 [canto.js](http://code.google.com/p/canto-js/)|0.15 (2010-10-18)|56||yes|
 [canvas_library](https://github.com/dkln/canvas_library)|||||||||Canvas abstraction
+[canvaScript](http://jcscript.com/)|
 [easel.js](http://easeljs.com/)||33|MIT|no||no|no|yes|An attempt to create a Flash like DisplayList API for the Canvas element (making it pretty easy to manage a lot of items).
 [fabric.js](http://github.com/kangax/fabric.js/)||97||yes||yes|yes|yes|[Demo](http://kangax.github.com/fabric.js/test/demo/). Note that this handles SVG too.
 [fxCanvas](http://burzak.com/proj/fxcanvas/)|0.2|||||yes|||Flash based implementation of Canvas for IE.
