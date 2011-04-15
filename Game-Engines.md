@@ -34,7 +34,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v120||LGPLv3|2D||[API](http://mccormick.cx/projects/jsGameSoup/jsdocs/)|[bazaar](http://mccormick.cx/dev/jsgamesoup/) / [google code](http://code.google.com/p/jsgamesoup/source/browse/) |Cross browser event handling. Game entity management. Rudimentary polygon, box, circle collision detection. Sprite management. Fast, deterministic random number generator. Networking (ajax) abstraction layer. Basic cookie management. Auto-init to launch code attached to a specific HTML canvas.
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[github](https://github.com/mcgrue/js-verge) |A javascript game engine largely based on (and importing file assets from) the VERGE game engine. [Demo](http://spriteright.com/)
 [LimeJS](http://www.limejs.com/)|||Apache License|||[API](http://limejs.digitalfruit.ee/docs/)|[github](https://github.com/digitalfruit/limejs) |Special attention to touchscreen devices. HTML5 game framework for fast, native-experience games for all modern touchscreens and desktop browsers.
-[PixieEngine](http://pixieengine.com/)|
+[PixieEngine](http://pixieengine.com/)|Beta||MIT||Yes|[Docs](http://pixieengine.com/production/projects/6/docs/index.html) [Tutorials](http://blog.pixieengine.com/category/tutorial/)|[Gamelib](https://github.com/STRd6/gamelib) [IDE](https://github.com/STRd6/pixie.strd6.com)|Hosted IDE with easy import and export. CoffeeScript support.
 [PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
 [The Render Engine](http://renderengine.com/)|1.5.3||MIT|2D||[API](http://renderengine.googlecode.com/svn/api/index.html). [Tutorials](http://renderengine.com/tutorials.php)|[google code](http://code.google.com/p/renderengine/source/browse/) |Object oriented. Cross-browser. Extensive API. Open-source. Supports canvas and DOM rendering. Support for Touch Input. Box2DJS Physics Engine [Features](http://renderengine.com/features.php)
 [Rocket Engine](http://rocketpack.fi/engine/)|||Commercial|||||Obsolete. Company bought by Disney. Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
@@ -82,6 +82,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|yes|||||yes|yes||yes|||yes|||
 [js-verge](https://github.com/mcgrue/js-verge)|yes||||||||||||||
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
+[PixieEngine](http://pixieengien.com/)|yes||||yes|yes|yes||||||||
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
 [Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes|yes||yes|
