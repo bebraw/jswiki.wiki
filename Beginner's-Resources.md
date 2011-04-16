@@ -20,3 +20,7 @@
 * [Dmitry Soshnikov](http://dmitrysoshnikov.com/)
 * [John Resig](http://ejohn.org/category/blog/)
 * [List of 30+ Devs](http://net.tutsplus.com/articles/web-roundups/30-developers-you-must-subscribe-to-as-a-javascript-junkie/). See comments too.
+
+# Other
+
+* [JavaScript Reddit: I want to stay current through feeds, who should I subscribe to?](http://www.reddit.com/r/javascript/comments/gqcsg/i_want_to_stay_current_through_feeds_who_should_i/)
