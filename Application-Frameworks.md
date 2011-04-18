@@ -23,6 +23,7 @@
 * [faux](https://github.com/unspace/faux)
 * [UKI](http://ukijs.org/)
 * [Ender](https://github.com/ded/Ender.js) - novel, open, next level, modular JavaScript. no-library library
+* [Erbix](http://www.erbix.com/)
 
 ## MVC
 * [Cappuccino](http://cappuccino.org/)
