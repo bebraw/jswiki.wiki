@@ -8,6 +8,7 @@
 * [Ext JS](http://www.sencha.com/products/js/)
 * [qooxdoo](http://qooxdoo.org/)
 * [YUI](http://developer.yahoo.com/yui/)
+* [Ojay](http://ojay.othermedia.org/) - YUI wrapper (provides chaining etc.)
 * [Dojo](http://dojotoolkit.org/)
 * [Uize](http://www.uize.com/)
 * [Archetype](http://archetypejs.org/)
