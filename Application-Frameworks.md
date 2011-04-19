@@ -18,7 +18,6 @@
 * [fleegix.js](http://js.fleegix.org/)
 * [SimpleJS](http://simplejs.bleebot.com/)
 * [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?) - [Source](https://github.com/robertkrimen/b9j)
-* [Knockout](http://knockoutjs.com/)
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
 * [UKI](http://ukijs.org/)
@@ -28,6 +27,10 @@
 ## Single Page Application Frameworks
 
 * [faux](https://github.com/unspace/faux) - Uses [Backbone.js](http://documentcloud.github.com/backbone/). [Demo application](http://unspace.github.com/faux/examples/misadventure/).
+
+## MVVM
+
+* [Knockout](http://knockoutjs.com/)
 
 ## MVC
 * [Cappuccino](http://cappuccino.org/)
