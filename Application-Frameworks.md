@@ -10,24 +10,24 @@
 * [YUI](http://developer.yahoo.com/yui/)
 * [Ojay](http://ojay.othermedia.org/) - YUI wrapper (provides chaining etc.)
 * [Dojo](http://dojotoolkit.org/)
-* [Uize](http://www.uize.com/)
+* [Uize](http://www.uize.com/) - [Source](https://github.com/UIZE/UIZE-JavaScript-Framework)
 * [Archetype](http://archetypejs.org/)
 * [Midori](http://www.midorijs.com/)
 * [June](http://june-js.com/)
 * [RightJS](http://rightjs.org/)
 * [fleegix.js](http://js.fleegix.org/)
 * [SimpleJS](http://simplejs.bleebot.com/)
-* [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?), [source](https://github.com/robertkrimen/b9j)
+* [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?) - [Source](https://github.com/robertkrimen/b9j)
 * [Knockout](http://knockoutjs.com/)
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
 * [UKI](http://ukijs.org/)
-* [Ender](https://github.com/ded/Ender.js) - novel, open, next level, modular JavaScript. no-library library
+* [Ender](https://github.com/ded/Ender.js) - Novel, open, next level, modular JavaScript. no-library library
 * [Erbix](http://www.erbix.com/)
 
 ## Single Page Application Frameworks
 
-* [faux](https://github.com/unspace/faux), uses [Backbone.js](http://documentcloud.github.com/backbone/). [Demo application](http://unspace.github.com/faux/examples/misadventure/).
+* [faux](https://github.com/unspace/faux) - Uses [Backbone.js](http://documentcloud.github.com/backbone/). [Demo application](http://unspace.github.com/faux/examples/misadventure/).
 
 ## MVC
 * [Cappuccino](http://cappuccino.org/)
