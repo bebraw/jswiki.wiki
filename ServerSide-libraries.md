@@ -30,6 +30,7 @@
 * [Up and Running with Node.js](http://ofps.oreilly.com/titles/9781449398583/)
 * [Felix's Node.js Guide](http://nodeguide.com/)
 * [Mastering node.js](http://visionmedia.github.com/masteringnode/)
+* [The Node Beginner Book](http://nodebeginner.org/)
 
 # RingoJs related
 
