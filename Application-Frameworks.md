@@ -17,7 +17,7 @@
 * [RightJS](http://rightjs.org/)
 * [fleegix.js](http://js.fleegix.org/)
 * [SimpleJS](http://simplejs.bleebot.com/)
-* [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html)
+* [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?), [source](https://github.com/robertkrimen/b9j)
 * [Knockout](http://knockoutjs.com/)
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
