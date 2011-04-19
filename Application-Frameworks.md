@@ -21,10 +21,13 @@
 * [Knockout](http://knockoutjs.com/)
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
-* [faux](https://github.com/unspace/faux)
 * [UKI](http://ukijs.org/)
 * [Ender](https://github.com/ded/Ender.js) - novel, open, next level, modular JavaScript. no-library library
 * [Erbix](http://www.erbix.com/)
+
+## Single Page Application Frameworks
+
+* [faux](https://github.com/unspace/faux), uses [Backbone.js](http://documentcloud.github.com/backbone/). [Demo application](http://unspace.github.com/faux/examples/misadventure/).
 
 ## MVC
 * [Cappuccino](http://cappuccino.org/)
