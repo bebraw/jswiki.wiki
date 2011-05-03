@@ -80,7 +80,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||||||yes|||||||||
 [Jaws](http://ippa.se/jaws)|yes|||||||||||yes|||yes
 [jGen](http://code.google.com/p/jgen/)||||yes||||||yes||yes|||
-[Jomoho JS] | yes | yes | yes | no| yes| yes | | | | | | yes| | | yes
+[Jomoho JS](http://github.com/jomoho/jomohojs/) | yes | yes | yes | no| yes| yes | | | | | | yes| | | yes
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|yes|||||yes|yes||yes|||yes|||
 [js-verge](https://github.com/mcgrue/js-verge)|yes||||||||||||||
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
