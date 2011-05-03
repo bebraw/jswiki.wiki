@@ -36,6 +36,8 @@ The following lists contains main categories of this site (sorted roughly based 
 * [[Math libraries]]
 * [[Storage libraries|Storage-libraries]]
 * [[Touch]]
+* [[Data structures]]
+* [[Notifications]]
 
 ## Applications
 
