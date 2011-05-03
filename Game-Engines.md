@@ -31,7 +31,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)|2.10||GPL|||||Abandoned. Provides relatively simple routines for animation, sprites, collision detection and control.
 [Jaws](http://jawsjs.com/)||||2D|[Test Suite](http://jawsjs.com/jawsjs/test/)|yes|[github](https://github.com/ippa/jaws)|Jaws is a HTML5 2D game development library written in javascript. Sprite, viewport, gameLoop, input handling etc. The core to create a 2D game. Comes with examples.
 [jGen](http://code.google.com/p/jgen/)||||Isometric||[wiki](http://code.google.com/p/jgen/wiki/Overview?tm=6)|[google code](http://code.google.com/p/jgen/source/browse/) |An attempt to recreate "old school" isometric techniques in the modern web browsers without using a canvas, with only JavaScript and HTML. [Map editor online demo](http://jgen.googlecode.com/svn/branches/map-editor/index.html)
-[Jomoho JS](http://github.com/jomoho/jomohojs/)| 0.1 || MIT | 2D Canvas||| http://github.com/jomoho/jomohojs/| Framework for quick game sketching. features: preloading, animations, sound, input, tile Engine, fullscreen, requirejs asynchronous modules|
+[Jomoho JS](http://github.com/jomoho/jomohojs/)| | MIT | 2D ||| [github](http://github.com/jomoho/jomohojs/)| Framework for quick game sketching. features: preloading, animations, sound, input, tile Engine, fullscreen, requirejs asynchronous modules|
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|v120||LGPLv3|2D||[API](http://mccormick.cx/projects/jsGameSoup/jsdocs/)|[bazaar](http://mccormick.cx/dev/jsgamesoup/) / [google code](http://code.google.com/p/jsgamesoup/source/browse/) |Cross browser event handling. Game entity management. Rudimentary polygon, box, circle collision detection. Sprite management. Fast, deterministic random number generator. Networking (ajax) abstraction layer. Basic cookie management. Auto-init to launch code attached to a specific HTML canvas.
 [js-verge](https://github.com/mcgrue/js-verge)|||MIT|2D|||[github](https://github.com/mcgrue/js-verge) |A javascript game engine largely based on (and importing file assets from) the VERGE game engine. [Demo](http://spriteright.com/)
 [LimeJS](http://www.limejs.com/)|||Apache License|||[API](http://limejs.digitalfruit.ee/docs/)|[github](https://github.com/digitalfruit/limejs) |Special attention to touchscreen devices. HTML5 game framework for fast, native-experience games for all modern touchscreens and desktop browsers.
@@ -80,6 +80,7 @@ Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||||||yes|||||||||
 [Jaws](http://ippa.se/jaws)|yes|||||||||||yes|||yes
 [jGen](http://code.google.com/p/jgen/)||||yes||||||yes||yes|||
+[Jomoho JS] | yes | yes | yes | no| yes| yes | | | | | | yes| | | yes
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|yes|||||yes|yes||yes|||yes|||
 [js-verge](https://github.com/mcgrue/js-verge)|yes||||||||||||||
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
