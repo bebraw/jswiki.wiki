@@ -10,6 +10,10 @@
 * [JSMock](http://jsmock.sourceforge.net/)
 * [Mock](https://gist.github.com/837988)
 
+## Other
+
+* [jsassert](https://github.com/bebraw/jsassert) - Chaining assert.
+
 ## Books
 
 * [Test-Driven JavaScript Development](http://tddjs.com/)
