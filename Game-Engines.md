@@ -50,7 +50,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 
 ## Features
 
-Name | 2D | 3D | Tile-based | Isometric | Sound | Collision detection | Physics | AI | Networking | Map Editor | Optimized for Mobile | Canvas | DOM | WebGL | HTML5 
+Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI | Net-wor-king | Map Edi-tor | Optimized for Mobile | Canvas | DOM | WebGL | HTML5 
 :----------|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 [Akihabara](http://www.kesiev.com/akihabara/)|yes||||||||||||||yes
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||||||||||||||
