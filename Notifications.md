@@ -1,2 +1,3 @@
-* [jGrowl](http://stanlemon.net/projects/jgrowl.html) - jGrowl is a jQuery plugin that raises unobtrusive messages within the browser, similar to the way that OS X's Growl Framework works.
 * [humane.js](https://github.com/wavded/humane-js) - A simple, modern, browser notification system.
+* [jGrowl](http://stanlemon.net/projects/jgrowl.html) - jGrowl is a jQuery plugin that raises unobtrusive messages within the browser, similar to the way that OS X's Growl Framework works.
+* [jNotify](http://www.givainc.com/labs/jnotify_jquery_plugin.htm) - The jQuery jNotify plug-in is an unobtrusive notification system for web-based applications. Use jNotify to inform users when specific actions have completed on your site–such as when an AJAX operation complete.
