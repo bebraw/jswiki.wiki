@@ -1,0 +1,1 @@
+* [Queue.js](http://code.stephenmorley.org/javascript/queues/) - Simple, efficient queue.
