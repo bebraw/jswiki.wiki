@@ -13,7 +13,6 @@
 * [dominatejs](https://github.com/cdata/dominatejs)
 * [bootstrap](https://bitbucket.org/scott_koon/bootstrap/src/a94d219da3e9/README)
 * [StealJS](http://jupiterjs.com/news/stealjs-script-manager)
-* [bdLoad](http://bdframework.org/bdLoad/)
 * [DominateJS](https://github.com/cdata/dominatejs)
 * [BravoJS](http://code.google.com/p/bravojs/)
 * [NBL.js](http://berklee.github.com/nbl/)
@@ -25,6 +24,7 @@ These libraries conform to the [AMD module definition](http://wiki.commonjs.org/
 * [RequireJS](http://requirejs.org/)
 * [curl](https://github.com/unscriptable/curl)
 * [loader-js](https://github.com/pinf/loader-js)
+* [bdLoad](http://bdframework.org/bdLoad/)
 
 ## Other
 
