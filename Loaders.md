@@ -1,5 +1,4 @@
 * [html5-preloader](http://code.google.com/p/html5-preloader/)
-* [RequireJS](http://requirejs.org/)
 * [JSL](http://www.andresvidal.com/jsl)
 * [LABjs](http://labjs.com/)
 * [yepnope.js](http://yepnopejs.com/)
@@ -8,7 +7,6 @@
 * [load.js](https://github.com/chriso/load.js)
 * [$script.js](http://www.dustindiaz.com/scriptjs/)
 * [lazyload](https://github.com/rgrove/lazyload/)
-* [curl](https://github.com/unscriptable/curl)
 * [DeferJS](https://github.com/BorisMoore/DeferJS) - Contains also a jQuery specific version.
 * [jQI](https://github.com/Cerdic/jQl)
 * [YUI 3: Get](http://developer.yahoo.com/yui/3/get/)
@@ -17,9 +15,16 @@
 * [StealJS](http://jupiterjs.com/news/stealjs-script-manager)
 * [bdLoad](http://bdframework.org/bdLoad/)
 * [DominateJS](https://github.com/cdata/dominatejs)
-* [loader-js](https://github.com/pinf/loader-js)
 * [BravoJS](http://code.google.com/p/bravojs/)
 * [NBL.js](http://berklee.github.com/nbl/)
+
+## AMD
+
+These libraries conform to the [AMD module definition](http://wiki.commonjs.org/wiki/Modules/AsynchronousDefinition).
+
+* [RequireJS](http://requirejs.org/)
+* [curl](https://github.com/unscriptable/curl)
+* [loader-js](https://github.com/pinf/loader-js)
 
 ## Other
 
