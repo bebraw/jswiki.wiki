@@ -23,6 +23,7 @@
 * [UKI](http://ukijs.org/)
 * [Ender](https://github.com/ded/Ender.js) - Novel, open, next level, modular JavaScript. no-library library
 * [Erbix](http://www.erbix.com/)
+* [Atom](https://github.com/theshock/atomjs) - Atom is compact JavaScript framework oriented on modern browsers, which allows to support quite broad list of features without keeping a lot of cruft necessary to implement them in old browsers. MIT/LGPL.
 
 ## Single Page Application Frameworks
 
