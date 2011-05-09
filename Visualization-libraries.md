@@ -6,3 +6,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Raphaël](http://raphaeljs.com/)|||||||||Designed for drawing vector graphics
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|
+[jsDraw2D](http://jsdraw2d.jsfiction.com/)|
