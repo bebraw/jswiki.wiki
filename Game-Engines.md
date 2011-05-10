@@ -113,3 +113,4 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 ](http://www.youtube.com/watch?v=_RRnyChxijA) - Google Tech Talk
 * [Pixie](https://github.com/STRd6/pixie.strd6.com) - HTML5 based pixel editor. [Demo](http://pixie.strd6.com/)
 * [Monkey](http://www.monkeycoder.co.nz/) - Programming language that targets many languages including JS. Demo version is free for non-commercial usage.
+* [Creating 2D Games with JavaScript & HTML5](http://googlecode.blogspot.com/2011/05/creating-2d-games-with-javascript-html5.html)
