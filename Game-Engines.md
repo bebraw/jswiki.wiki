@@ -1,4 +1,4 @@
-HTML5 / Javascript Game Engines
+This table contains primarily HTML5 based game engines and frameworks. You might also want to check out these pages: [[Feature Matrix|Game-Engine-Feature-Matrix]], [[Game Resources]].
 
 Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Repository| Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
@@ -47,6 +47,3 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Unity3D](http://unity3d.com/)||| Commercial |3D||||JS backend
 [vegalib](http://code.google.com/p/vegalib/)|||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/).
 [xc.js](http://www.getxc.org/)|||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) |xc.js is a framework for HTML Canvas games in Javascript
-
-* [[Feature Matrix|Game-Engine-Feature-Matrix]]
-* [[Game Resources]]
