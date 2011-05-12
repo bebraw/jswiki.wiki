@@ -10,7 +10,11 @@
 * [JSMock](http://jsmock.sourceforge.net/)
 * [Mock](https://gist.github.com/837988)
 
-## Other
+## Coverage
+
+* [JSCoverage](http://siliconforks.com/jscoverage/)
+
+## Asserts
 
 * [jsassert](https://github.com/bebraw/jsassert) - Chaining assert.
 
