@@ -16,7 +16,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [HTML5 Canvas Library][html5cl]||12|
 [Layered Canvas Library][lcl]  ||21|||||||Not maintained anymore
 [Libcanvas][]                  |||||||||Convenience methods
-[libCanvas][lc]|||||AtomJS|no|no||Canvas library
+[libCanvas][lc]|||LGPL||AtomJS|no|no||Canvas library
 [Mootools Canvas Library][mcl] ||8|||Mootools|
 [multi-layer-canvas][mlc]      |
 [oCanvas][]                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
