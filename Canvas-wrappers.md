@@ -16,8 +16,9 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [HTML5 Canvas Library][html5cl]||12|
 [Layered Canvas Library][lcl]  ||21|||||||Not maintained anymore
 [Libcanvas][]                  |||||||||Convenience methods
-[libCanvas](https://github.com/theshock/libcanvas)|||||AtomJS|no|no||Canvas library
+[libCanvas][lc]|||||AtomJS|no|no||Canvas library
 [Mootools Canvas Library][mcl] ||8|||Mootools|
+[multi-layer-canvas][mlc]      |
 [oCanvas][]                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
 [webgl-2d][]                   |||||||||Canvas in WebGL
   [artisan]: http://github.com/davidbrooks/Artisan
@@ -33,8 +34,10 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
   [gee]: https://github.com/georgealways/gee
   [gury]: http://github.com/rsandor/gury/blob/master/gury.js
   [html5cl]: https://canvastoolkit.codeplex.com/
+  [lc]: https://github.com/theshock/libcanvas
   [lcl]: http://code.google.com/p/layered-canvas-library/
   [Libcanvas]: https://github.com/beatgammit/libcanvas
+  [mlc]: http://code.google.com/p/multi-layer-canvas/
   [mcl]: http://forvar.de/js/mcl/
   [oCanvas]: http://ocanvas.org/
   [webgl-2d]: https://github.com/corbanbrook/webgl-2d
