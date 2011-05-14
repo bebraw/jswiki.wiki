@@ -40,6 +40,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Touch]]
 * [[Data structures]]
 * [[Notifications]]
+* [[Functional programming]]
 
 ## Applications
 
