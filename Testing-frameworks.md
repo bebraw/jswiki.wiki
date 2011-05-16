@@ -3,12 +3,17 @@
 * [JsTestDriver](http://code.google.com/p/js-test-driver/)
 * [Jasmine](http://pivotal.github.com/jasmine/) - BDD tool
 * [Zombie.js](http://labnotes.org/2010/12/30/zombie-js-insanely-fast-full-stack-headless-testing/) - Fast, full-stack headless testing. No actual browser needed. Runs on top of node.
+* [Soda](http://sodajs.com/} - Selenium Node adapter.
 
 ## Mocking
 
 * [Sinon.JS](http://sinonjs.org/) - Spies, stubs and mocks. No dependencies. Works with any JavaScript framework.
 * [JSMock](http://jsmock.sourceforge.net/)
 * [Mock](https://gist.github.com/837988)
+
+## Ajax
+
+* [Crawljax](http://crawljax.com/) - Ajax testing and automation.
 
 ## Coverage
 
