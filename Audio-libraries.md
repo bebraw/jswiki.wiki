@@ -1,4 +1,5 @@
 * [SoundManager2](http://www.schillmania.com/projects/soundmanager2/) JS api, but uses flash for playing audio, providing spectrum data. has experimental HTML5 branch.
+* [SoundJS](https://github.com/TooTallNate/SoundJS) A JavaScript sound loading, playing and layering library  designed for browser-based games to have a multi-layering sound API.
 * [audiolib.js](https://github.com/jussi-kalliokoski/audiolib.js) normalizing library between the two audio APIs 
   * has effects, synthesis, envelopes, recording and exporting
 * [XAudioJS](https://github.com/grantgalitz/XAudioJS) shim for basic audio handling between the two apis
