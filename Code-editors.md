@@ -7,3 +7,4 @@
 * [[Cloud9|https://github.com/ajaxorg/cloud9]]
 * [[Orion|http://www.eclipse.org/orion/]]
 * [[jsconsole|http://jsconsole.com/]]
+* [[jsbin|http://jsbin.com/]]
