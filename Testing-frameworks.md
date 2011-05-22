@@ -4,6 +4,7 @@
 * [Jasmine](http://pivotal.github.com/jasmine/) - BDD tool
 * [Zombie.js](http://labnotes.org/2010/12/30/zombie-js-insanely-fast-full-stack-headless-testing/) - Fast, full-stack headless testing. No actual browser needed. Runs on top of node.
 * [Soda](http://sodajs.com/} - Selenium Node adapter.
+* [JSpec](http://jspec.info) - Javascript BDD testing framework
 
 ## Mocking
 
