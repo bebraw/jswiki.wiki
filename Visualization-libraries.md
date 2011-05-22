@@ -7,3 +7,5 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|
+[Protovis](http://vis.stanford.edu/protovis/)|
+[d3.js](http://mbostock.github.com/d3/)|
