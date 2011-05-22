@@ -8,4 +8,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Unveil.js](https://github.com/michael/unveil)|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|
 [Protovis](http://vis.stanford.edu/protovis/)|
-[d3.js](http://mbostock.github.com/d3/)|
+[d3.js](http://mbostock.github.com/d3/)|||||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
