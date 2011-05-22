@@ -1,4 +1,4 @@
-* [SoundManager2](http://www.schillmania.com/projects/soundmanager2/)
+* [SoundManager2](http://www.schillmania.com/projects/soundmanager2/) JS api, but uses flash for playing audio, providing spectrum data. has experimental HTML5 branch.
 * [audiolib.js](https://github.com/jussi-kalliokoski/audiolib.js) normalizing library between the two audio APIs 
   * has effects, synthesis, envelopes, recording and exporting
 * [XAudioJS](https://github.com/grantgalitz/XAudioJS) shim for basic audio handling between the two apis
