@@ -21,6 +21,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [multi-layer-canvas][mlc]      |
 [oCanvas][]                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
 [webgl-2d][]                   |||||||||Canvas in WebGL
+[kapi][]                    |1.0.7|20|MIT|no|no|no|no|yes|A keyframing API for the canvas.  Provides a timeline that is similar to Flash.
   [artisan]: http://github.com/davidbrooks/Artisan
   [bitmapdata]: http://peternitsch.net/bitmapdata.js/
   [cc2d]: https://github.com/millermedeiros/CanvasContext2DWrapper
@@ -41,3 +42,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
   [mcl]: http://forvar.de/js/mcl/
   [oCanvas]: http://ocanvas.org/
   [webgl-2d]: https://github.com/corbanbrook/webgl-2d
+  [kapi]: http://jeremyckahn.github.com/kapi/
