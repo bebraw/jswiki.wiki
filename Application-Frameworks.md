@@ -47,6 +47,7 @@
 * [jQTouch](http://www.jqtouch.com/)
 * [Sencha Touch](http://www.sencha.com/products/touch/)
 * [Zepto.js](http://zeptojs.com/)
+* [xui.js](http://xuijs.com/)
 
 ## References
 
