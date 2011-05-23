@@ -12,3 +12,4 @@
 * [audiodata](https://github.com/notmasteryet/audiodata) abstraction layer for audio data api
 * [beatdetektor.js](https://beatdetektor.svn.sourceforge.net/svnroot/beatdetektor/trunk/core/js/beatdetektor.js) detects beats... and uses...
 * [dsp.js](https://github.com/corbanbrook/dsp.js) for its DSP action, and can work with both APIs
+* [Audiolet](https://github.com/oampo/audiolet) library for synthesis and composition with support for both APIs
