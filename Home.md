@@ -32,6 +32,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Visualization libraries]]
 * [[SVG libraries]]
 * [[Color libraries]]
+* [[Mapping libraries]]
 
 ### Utilities
 
@@ -41,6 +42,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Data structures]]
 * [[Notifications]]
 * [[Functional programming]]
+* [[Compilers and Parsers|https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS]]
 
 ## Applications
 
