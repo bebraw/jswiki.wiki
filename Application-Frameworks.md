@@ -28,6 +28,7 @@
 ## Single Page Application Frameworks
 
 * [faux](https://github.com/unspace/faux) - Uses [Backbone.js](http://documentcloud.github.com/backbone/). [Demo application](http://unspace.github.com/faux/examples/misadventure/).
+* [scaleApp](https://github.com/flosse/scaleApp) - Uses [jQuery](http://jquery.com/). [Demo application](http://www.scaleapp.org/demo/fast/).
 
 ## MVVM
 
