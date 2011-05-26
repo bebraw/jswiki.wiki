@@ -12,6 +12,7 @@
 # Books
 
 * [Eloquent JavaScript](http://eloquentjavascript.net/), free book.
+* [Best JavaScript Books](http://www.goodreads.com/list/show/10757.Best_JavaScript_Books)
 
 # Blogs
 
