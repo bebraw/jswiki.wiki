@@ -1,6 +1,6 @@
 Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI | Net-wor-king | Map Edi-tor | Optimized for Mobile | Canvas | DOM | WebGL | HTML5 
 :----------|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
-[Akihabara](http://www.kesiev.com/akihabara/)|yes|yes|no|yes|yes|yes|yes|yes|no|yes|yes|yes|no|no|yes
+[Akihabara](http://www.kesiev.com/akihabara/)|yes|yes|yes|no|yes|yes|yes|yes|no|yes|yes|yes|no|no|yes
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||||||||||||||
 [bdge](https://github.com/Osmose/bdge)|||||||||||||||yes
 [Canvex](http://canvex.lazyilluminati.com/)|||||||||||||||
