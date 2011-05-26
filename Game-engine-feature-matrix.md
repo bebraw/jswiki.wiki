@@ -36,7 +36,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [PixieEngine](http://pixieengine.com/)|yes||||yes|yes|yes||||||||
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
-[Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes|yes||yes|
+[Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes||yes
 [Rosewood](http://rosewoodjs.blogspot.com/)|yes||||||||||||||
 [Sarien.net interpreter](http://www.sarien.net/source)|yes||||||||||||||
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||||||||||||||
