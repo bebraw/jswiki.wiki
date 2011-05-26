@@ -2,7 +2,7 @@ This table contains primarily HTML5 based game engines and frameworks. You might
 
 Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Repository| Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[Akihabara](http://www.kesiev.com/akihabara/)|1.3|453|GPL2, MIT|Classic Repro|no|http://tools.bostongamejams.com/akihabara/docs/index.html|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
+[Akihabara](http://www.kesiev.com/akihabara/)|1.3|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commer-cial|||||Obsolete. Company bought by Zynga. [E3 2010 Aves Engine Prototype "Suburban World"](http://www.youtube.com/watch?v=SmtQOB_KFzU)
 [bdge](https://github.com/Osmose/bdge)|||||||[github](https://github.com/Osmose/bdge)|Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure).
 [Canvex](http://canvex.lazyilluminati.com/)||||FPS||||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
