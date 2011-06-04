@@ -1,3 +1,4 @@
 * [Data.js](http://substance.io/#michael/data-js) - Data Manipulation and Graph Persistence for Node.js and the Browser.
+* [jaylist](https://github.com/benbscholz/jaylist) - kv-list inspired by Python.
 * [jshashtable](http://code.google.com/p/jshashtable/)
 * [Queue.js](http://code.stephenmorley.org/javascript/queues/) - Simple, efficient queue.
