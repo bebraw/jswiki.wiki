@@ -13,3 +13,4 @@
 * [beatdetektor.js](https://beatdetektor.svn.sourceforge.net/svnroot/beatdetektor/trunk/core/js/beatdetektor.js) detects beats... and uses...
 * [dsp.js](https://github.com/corbanbrook/dsp.js) for its DSP action, and can work with both APIs
 * [Audiolet](https://github.com/oampo/audiolet) library for synthesis and composition with support for both APIs
+* [music.js](https://github.com/GregJ/music.js) generates notes, intervals, chords, and scales across both APIs
