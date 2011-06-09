@@ -4,3 +4,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
 [Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
 [ube](https://github.com/ian-/ube)|
+
+## Demos & Applications
+
+* [WebGL Filter](https://github.com/evanw/webgl-filter/) - WebGL based image editor
