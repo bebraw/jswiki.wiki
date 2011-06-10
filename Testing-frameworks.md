@@ -6,6 +6,7 @@
 * [Soda](http://sodajs.com/) - Selenium Node adapter.
 * [JSpec](http://jspec.info) - Javascript BDD testing framework
 * [Tutti](http://tuttijs.com/) - Test Javascript on different browsers simultaneously.
+* [Hiro](http://hirojs.com/) - Runs in iframe sandbox avoiding global state leaks and conflicts.
 
 ## Mocking
 
