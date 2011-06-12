@@ -27,3 +27,4 @@
 * [playtomic](http://playtomic.com/) - Commercial service providing analytics, leaderboards etc. services for games. Provides HTML5/JS API in addition to AS2/AS3 ones.
 * [PlayMyCode](http://www.playmycode.com/) - Online game creation community. Uses Quby (looks like Ruby) and compiles to JavaScript.
 * [Sphere RPG Engine](http://www.spheredev.org/) - Designed for RPG creation. Uses JavaScript to script logic.
+* [Game engines feature comparison](http://www.isogenicengine.com/feature-comparison/) - Comparison of the features of some javascript game engines, by the creators of Isogenic Engine.
