@@ -43,3 +43,16 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
   [oCanvas]: http://ocanvas.org/
   [webgl-2d]: https://github.com/corbanbrook/webgl-2d
   [kapi]: http://jeremyckahn.github.com/kapi/
+
+## Applications
+
+These applications use Canvas one way or another:
+
+* [CanvasDraw](http://www.ratemydrawings.com/) - Sketching application for RateMyDrawings. Requires registration.
+* [Harmony](http://mrdoob.com/projects/harmony/) - Mr Doob's famous procedural app.
+* [kMOD](http://lostconnectionblog.blogspot.com/2010/07/harmony-kmod.html) - Harmony fork.
+* [Muro](http://muro.deviantart.com/) - Sketching application for DeviantArt.
+* [Pixie](http://pixieengine.com/pixel-editor) - HTML5 based pixel editor. [Source](https://github.com/STRd6/pixie.strd6.com)
+* [rhyolight's Harmony fork with some mods by bebraw](http://storage.dangertree.net/harmonyStrokes/harmony.html#stringy) - Some extra brushes + mirroring features.
+* [Sketchpad](http://mugtug.com/sketchpad/) - Sketching application.
+* [Pinelo](http://apps.facebook.com/pineloapp/) - Facebook Procedural Drawing App. Needs Facebook account.
