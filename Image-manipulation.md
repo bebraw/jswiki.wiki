@@ -1,6 +1,7 @@
 Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
 [CamanJS](https://github.com/meltingice/CamanJS)|||||||||Basic filtering ops for Canvas
+[glfx.js](https://github.com/evanw/glfx.js)|||||||||Image effects using WebGL
 [Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
 [Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
 [ube](https://github.com/ian-/ube)|
