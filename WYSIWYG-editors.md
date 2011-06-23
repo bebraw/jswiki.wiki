@@ -2,3 +2,4 @@
 * [TinyMCE](http://tinymce.moxiecode.com/)
 * [micha,b. WYSIWYG Editor](https://github.com/mich-a/micha-b.-WYSIWYG-Editor)
 * [Aloha Editor](aloha-editor.org)
+* [JWYSIWYG](https://github.com/akzhan/jwysiwyg)
