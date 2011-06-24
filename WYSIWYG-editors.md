@@ -1,5 +1,5 @@
 * [CKEditor](http://ckeditor.com/)
 * [TinyMCE](http://tinymce.moxiecode.com/)
-* [micha,b. WYSIWYG Editor](https://github.com/mich-a/micha-b.-WYSIWYG-Editor)
+* [mfpEditor](https://github.com/mich-a/mfpEditor)
 * [Aloha Editor](aloha-editor.org)
 * [JWYSIWYG](https://github.com/akzhan/jwysiwyg)
