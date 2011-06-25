@@ -46,7 +46,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [RPG JS](http://rpgjs.com/)|Alpha 2|
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)||||Online/MUD||||WIP
-[Steppe](https://github.com/andrewjbaker/Steppe)||||2.5D||||Landscape renderer, not full engine.
+[Steppe](https://github.com/andrewjbaker/Steppe)||||2.5D||||Raycast landscape renderer, not full engine (yet). 2D canvas, no WebGL! Includes a PHP port for server-side rendering where the HTML5 canvas element isn't supported.
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|3.0|||Platform|
 [Unity3D](http://unity3d.com/)|||Commer-cial|3D||||JS backend
 [vegalib](http://code.google.com/p/vegalib/)|||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/).
