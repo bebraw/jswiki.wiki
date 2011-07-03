@@ -9,3 +9,4 @@
 * [[Orion|http://www.eclipse.org/orion/]]
 * [[jsconsole|http://jsconsole.com/]]
 * [[jsbin|http://jsbin.com/]]
+* [[Erbix|http://www.erbix.com/js/]]
