@@ -43,6 +43,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Notifications]]
 * [[Functional programming]]
 * [[Compilers and Parsers|https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS]]
+* [[HTML5 Cross Browser Polyfills|https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
 
 ## Applications
 
