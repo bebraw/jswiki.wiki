@@ -1,6 +1,6 @@
 Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[Highcharts](http://www.highcharts.com/)|
+[Highcharts](http://www.highcharts.com/)|v2.1.6 (2011-07-08)||[CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/)||jQuery, MooTools or Prototype|yes|yes|[here](http://www.highcharts.com/ref/)|
 [JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT||None|Supported||[here](http://thejit.org/docs)||
 [processing.js](http://processingjs.org/)|
 [Raphaël](http://raphaeljs.com/)|||||||||Designed for drawing vector graphics
