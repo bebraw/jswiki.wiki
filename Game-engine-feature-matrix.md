@@ -3,6 +3,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Akihabara](http://www.kesiev.com/akihabara/)|yes|no|yes|no|yes|yes|yes|yes|no|yes|yes|yes|no|no|yes
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||||||||||||||
 [bdge](https://github.com/Osmose/bdge)|||||||||||||||yes
+[CakeJS](http://code.google.com/p/cakejs/)|yes|no|||yes||||||yes||||yes
 [Canvex](http://canvex.lazyilluminati.com/)|||||||||||||||
 [CasualJS](http://code.google.com/p/casualjs/)|yes|no|||yes|yes||||||yes|||
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
@@ -10,7 +11,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Crafty](http://craftyjs.com/)|yes|||yes|yes|yes|||||yes|yes|yes||yes
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||||||||||
 [Diggy](https://github.com/lostdecade/diggy)|||||||||||||||
-[Effect Games](http://www.effectgames.com/effect/)|||||||||||||||
+[Effect Games](http://www.effectgames.com/effect/)|yes|no|yes|no|yes|yes|yes|no|yes|yes|no|no|yes|no|no
 [Flax](http://flax.ie/category/flax-game-engine/)|||||||||||||||yes
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|yes||||||||||||||
 [Float Engine](http://worldofstates.org/float-engine-overview)|
