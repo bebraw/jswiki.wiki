@@ -3,7 +3,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Akihabara](http://www.kesiev.com/akihabara/)|yes|no|yes|no|yes|yes|yes|yes|no|yes|yes|yes|no|no|yes
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||||||||||||||
 [bdge](https://github.com/Osmose/bdge)|||||||||||||||yes
-[CakeJS](http://code.google.com/p/cakejs/)|yes|no|||yes||||||yes||||yes
+[CakeJS](http://code.google.com/p/cakejs/)|yes|no|||yes||||||no|yes|||yes
 [Canvex](http://canvex.lazyilluminati.com/)|||||||||||||||
 [CasualJS](http://code.google.com/p/casualjs/)|yes|no|||yes|yes||||||yes|||
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
