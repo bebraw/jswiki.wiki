@@ -4,6 +4,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||||||||||||||
 [bdge](https://github.com/Osmose/bdge)|||||||||||||||yes
 [Canvex](http://canvex.lazyilluminati.com/)|||||||||||||||
+[CasualJS](http://code.google.com/p/casualjs/)|yes|no|||yes|yes||||||yes|||
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
 [Cocos2D](http://cocos2d-javascript.org)|yes||||||yes||||||||
 [Crafty](http://craftyjs.com/)|yes|||yes|yes|yes|||||yes|yes|yes||yes
