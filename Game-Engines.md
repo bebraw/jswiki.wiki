@@ -53,3 +53,4 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Unity3D](http://unity3d.com/)|||Commer-cial|3D||||JS backend
 [vegalib](http://code.google.com/p/vegalib/)|||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/).
 [xc.js](http://www.getxc.org/)|||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) |xc.js is a framework for HTML Canvas games in Javascript
+[Geom](http://www.pelisali.net/geom/)||| Commer-cial ($69)|2D||[Docs](http://www.pelisali.net/geom/documention)||Javascript / HTML5 Game and Content Engine with Pro Editor.
