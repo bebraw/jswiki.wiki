@@ -18,6 +18,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [GameJs](http://gamejs.org/)|yes||yes||yes|yes|||yes|||yes|||yes
 [gameQuery](http://gamequery.onaluf.org/)|||||||||||||||
 [GammaJS](http://gammajs.org/)||||||||||||||yes|
+[Geom](http://pelisali.net/)|yes|no|yes|no|yes|yes|yes|yes|yes|yes|yes|yes|yes
 [gTile](http://game.tyler-dewitt.com/)|||yes||||||||||||
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|||||||||||||||
 [Hydra](http://github.com/aduros/hydra)|||||||||||yes||||
