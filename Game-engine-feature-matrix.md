@@ -35,6 +35,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|yes|||||yes|yes||yes|||yes|||
 [js-verge](https://github.com/mcgrue/js-verge)|yes||||||||||||||
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
+[MelonJS](http://www.melonjs.org)|yes|no|yes|||||||yes||yes|||yes
 [Mibbu](http://mibbu.eu)|yes||yes|||yes||||||yes|yes|||
 [PixieEngine](http://pixieengine.com/)|yes||||yes|yes|yes||||||||
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
