@@ -14,4 +14,8 @@
 * [dsp.js](https://github.com/corbanbrook/dsp.js) for its DSP action, and can work with both APIs
 * [Audiolet](https://github.com/oampo/audiolet) library for synthesis and composition with support for both APIs
 * [music.js](https://github.com/GregJ/music.js) generates notes, intervals, chords, and scales across both APIs
-* [jsmad](https://github.com/nddrylliog/jsmad) pure javascript plugin-less mp3 decoder (or rather, MPEG-1 demuxer + MPEG-1 Layer III decoder + ID3v2 reader). Will eventually be split into io.js/mpeg1.js/mp3.js/id3v2.js
+* [jsmad](https://github.com/nddrylliog/jsmad) mp3 decoder, or rather:
+  * MPEG-1 demuxer
+  * MPEG-1 Layer III decoder
+  * ID3v2 reader
+  * Will eventually be split into io.js, mpeg1.js, mp3.js and id3v2.js
