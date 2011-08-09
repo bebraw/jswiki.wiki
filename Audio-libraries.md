@@ -19,3 +19,4 @@
   * MPEG-1 Layer III decoder
   * ID3v2 reader
   * Will eventually be split into io.js, mpeg1.js, mp3.js and id3v2.js
+* [Buzz](http://buzz.jaysalvat.com/) A Javascript HTML5 Audio library
