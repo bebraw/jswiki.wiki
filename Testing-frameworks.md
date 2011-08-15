@@ -7,6 +7,7 @@
 * [JSpec](http://jspec.info) - Javascript BDD testing framework
 * [Tutti](http://tuttijs.com/) - Test Javascript on different browsers simultaneously.
 * [Hiro](http://hirojs.com/) - Runs in iframe sandbox avoiding global state leaks and conflicts.
+* [JUTE](https://github.com/zzo/JUTE) - Wraps YUI, provides code coverage. Includes both command line and web based interfaces. Provides Selenium, Capture, and V8 testing backends.
 
 ## Mocking
 
