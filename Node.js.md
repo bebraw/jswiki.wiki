@@ -27,3 +27,4 @@
 * [Felix's Node.js Guide](http://nodeguide.com/)
 * [Mastering node.js](http://visionmedia.github.com/masteringnode/)
 * [The Node Beginner Book](http://nodebeginner.org/)
+* [Node Web Development](http://www.packtpub.com/node-javascript-web-development/book)
