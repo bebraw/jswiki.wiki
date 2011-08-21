@@ -29,3 +29,4 @@ These libraries conform to the [AMD module definition](http://wiki.commonjs.org/
 ## Other
 
 * [JavaScript Loader Comparison (Google Doc Document)](https://spreadsheets.google.com/ccc?key=0Aqln2akPWiMIdERkY3J2OXdOUVJDTkNSQ2ZsV3hoWVE#gid=0)
+* [Reddit - How do you guys build your js files for deployment?](http://www.reddit.com/r/javascript/comments/jovqp/how_do_you_guys_build_your_js_files_for_deployment/)
