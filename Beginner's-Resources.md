@@ -2,6 +2,7 @@
 * [JavaScript Reference on MDC](https://developer.mozilla.org/en/JavaScript/Reference)
   * all the "New in JavaScript XX.XX" articles here: [https://developer.mozilla.org/en/JavaScript](https://developer.mozilla.org/en/JavaScript)
 * [JSHint](http://jshint.com/), code analysis tool
+* [Reddit - I need a plan of action for learning JavaScript WELL](http://www.reddit.com/r/javascript/comments/jovnc/i_need_a_plan_of_action_for_learning_javascript/)
 
 # Tutorials
 
