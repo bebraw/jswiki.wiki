@@ -25,6 +25,7 @@ These libraries conform to the [AMD module definition](http://wiki.commonjs.org/
 * [curl](https://github.com/unscriptable/curl)
 * [loader-js](https://github.com/pinf/loader-js)
 * [bdLoad](http://bdframework.org/bdLoad/)
+* [almond](https://github.com/jrburke/almond) - A minimal AMD API implementation for use after optimized builds.
 
 ## Other
 
