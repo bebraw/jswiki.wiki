@@ -1,4 +1,5 @@
 * [color.js](https://github.com/eligrey/color.js) - Color management utilities, MIT
 * [color-js](https://github.com/brehaut/color-js)
 * [colour.js](https://github.com/n3dst4/colour.js)
+* [colorjs](https://github.com/bebraw/colorjs)
 * [RGBColor](http://www.phpied.com/rgb-color-parser-in-javascript/) - RGB color parser (converts CSS color names to something useful)
