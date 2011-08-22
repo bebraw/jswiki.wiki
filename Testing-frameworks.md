@@ -10,6 +10,7 @@
 * [JUTE](https://github.com/zzo/JUTE) - Wraps YUI, provides code coverage. Includes both command line and web based interfaces. Provides Selenium, Capture, and V8 testing backends.
 * [wru](https://github.com/WebReflection/wru)
 * [jsunit](http://www.jsunit.net/) - Port of [JUnit](http://www.junit.org/) to JavaScript. No longer maintained. Succeeded by Jasmine.
+* [bunit.js](https://github.com/bebraw/bunit.js)
 
 ## Mocking
 
