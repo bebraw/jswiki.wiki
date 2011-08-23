@@ -1,0 +1,1 @@
+* [JavaScript sprintf()](http://www.diveintojavascript.com/projects/javascript-sprintf)
