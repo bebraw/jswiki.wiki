@@ -1,0 +1,1 @@
+* [PollJS](https://github.com/mtrpcic/polljs) - JavaScript Timers and Intervals made easy.
