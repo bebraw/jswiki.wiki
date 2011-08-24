@@ -43,6 +43,7 @@
 * [eyeballs.js](https://github.com/paulca/eyeballs.js)
 * [PureMVC](http://puremvc.org/)
 * [Spine](http://maccman.github.com/spine/)
+* [Agility.js](http://agilityjs.com/)
 
 ## Mobile device oriented frameworks
 * [jQuery Mobile](http://jquerymobile.com/)
