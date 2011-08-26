@@ -20,6 +20,7 @@
 * [Support for *nix daemons](https://github.com/indexzero/daemon.node)
 * [Bulletproof node.js coding](http://stella.laurenzo.org/2011/03/bulletproof-node-js-coding/)
 * [A Not Very Short Introduction To Node.js](http://anders.janmyr.com/2011/05/not-very-short-introduction-to-nodejs.html)
+* [Asynchronous Code Design with Node.js](http://shinetech.com/thoughts/thought-articles/139-asynchronous-code-design-with-nodejs-)
 
 ### Books
 
