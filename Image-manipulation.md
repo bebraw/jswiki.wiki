@@ -10,3 +10,9 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 ## Demos & Applications
 
 * [WebGL Filter](https://github.com/evanw/webgl-filter/) - WebGL based image editor
+
+## Resources
+
+* [Making Image Filters with Canvas](http://www.html5rocks.com/en/tutorials/canvas/imagefilters/)
+* [HTML5′s canvas Part II: Pixel Manipulation](http://beej.us/blog/2010/02/html5s-canvas-part-ii-pixel-manipulation/)
+* [HTML5 Canvas and globalCompositeOperation](http://beej.us/blog/2010/11/html5-canvas-and-globalcompositeoperation/)
