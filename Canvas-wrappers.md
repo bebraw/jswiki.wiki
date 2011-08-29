@@ -56,6 +56,7 @@ These applications use Canvas one way or another:
 * [rhyolight's Harmony fork with some mods by bebraw](http://storage.dangertree.net/harmonyStrokes/harmony.html#stringy) - Some extra brushes + mirroring features.
 * [Sketchpad](http://mugtug.com/sketchpad/) - Sketching application.
 * [Pinelo](http://apps.facebook.com/pineloapp/) - Facebook Procedural Drawing App. Needs Facebook account.
+* [Generative Boids](http://tholman.com/experiments/html5/generative/01/)
 
 ## Resources
 
