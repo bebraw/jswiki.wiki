@@ -1,3 +1,4 @@
+* [color](https://github.com/harthur/color)
 * [color.js](https://github.com/eligrey/color.js) - Color management utilities, MIT
 * [Color.js](https://github.com/aaroninfidel/Color.js/)
 * [color-js](https://github.com/brehaut/color-js)
