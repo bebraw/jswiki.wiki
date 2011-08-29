@@ -3,3 +3,4 @@
 * [FuncTools](https://github.com/ShiftSpace/functools) - Functional goodies for MooTools.
 * [functools](https://github.com/azer/functools)
 * [Underscore.js](http://documentcloud.github.com/underscore/)
+* [sugarjs](http://sugarjs.com/)
