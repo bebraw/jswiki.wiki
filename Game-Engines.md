@@ -43,6 +43,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [MelonJS](http://www.melonjs.org/)|||unknown||||[github](https://github.com/obiot/melonJS)|Can use Tiled Map Editor, the engine is declared "lightweight"
 [Mibbu](http://mibbu.eu)|0.1 (odoacer)|4.35KB (gzip 1.81KB)|MIT|micro-framework for fast prototyping||[Mibbu page](http://mibbu.eu)|[github](https://github.com/michalbe/mibbu)|[blog post](http://michalbe.blogspot.com/2011/05/mibbu-javascript-microframework-for.html)
 [PixieEngine](http://pixieengine.com/)|Beta||MIT||Yes|[Docs](http://pixieengine.com/production/projects/6/docs/index.html) [Tutorials](http://blog.pixieengine.com/category/tutorial/)|[Gamelib](https://github.com/STRd6/gamelib) [IDE](https://github.com/STRd6/pixie.strd6.com)|Hosted IDE with easy import and export. CoffeeScript support.
+[Play My Code](http://www.playmycode.com)|31/08/2011||Free to use||No|[Docs](http://www.playmycode.com/docs)||Hosted IDE with asset management. Uses own language, but compiles to JavaScript/HTML5 powered games.
 [PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
 [pp3Diso](http://www.prelude-prod.fr/demo/pp3diso/)|1.06 (2011/08)|37.3KB|CC BY-SA 3.0|2D Isometric|no|||To display and manage an 2D isometric map. JavaScript and HTML. Compatible IE6+, Firefox, Safari, iOS, Android, Chrome, ...
 [Red Locomotive](https://github.com/RobertWHurst/Red-Locomotive)||||2D, 2.5D||
