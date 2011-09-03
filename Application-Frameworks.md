@@ -1,4 +1,4 @@
-* [jQuery](http://jquery.com/) - DOM wrapper. See also [jQuery UI](http://jqueryui.com/)
+* [jQuery](http://jquery.com/) - DOM wrapper
 * [Sammy](http://code.quirkey.com/sammy/) - Built on top of jQuery
 * [Prototype](http://www.prototypejs.org/) - See also [script.aculo.us](http://script.aculo.us/)
 * [MooTools](http://mootools.net/)
@@ -15,7 +15,6 @@
 * [RightJS](http://rightjs.org/)
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
-* [UKI](http://ukijs.org/)
 * [Ender](https://github.com/ded/Ender.js) - Novel, open, next level, modular JavaScript. no-library library
 * [Erbix](http://www.erbix.com/)
 * [Atom](https://github.com/theshock/atomjs) - Atom is compact JavaScript framework oriented on modern browsers, which allows to support quite broad list of features without keeping a lot of cruft necessary to implement them in old browsers. MIT/LGPL.
@@ -48,6 +47,11 @@
 * [Sencha Touch](http://www.sencha.com/products/touch/)
 * [Zepto.js](http://zeptojs.com/)
 * [xui.js](http://xuijs.com/)
+
+## UI
+
+* [jQuery UI](http://jqueryui.com/)
+* [UKI](http://ukijs.org/)
 
 ## Toolkits
 
