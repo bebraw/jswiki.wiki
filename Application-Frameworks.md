@@ -12,10 +12,7 @@
 * [Uize](http://www.uize.com/) - [Source](https://github.com/UIZE/UIZE-JavaScript-Framework)
 * [Archetype](https://launchpad.net/archetype)
 * [Midori](http://www.midorijs.com/)
-* [June](http://june-js.com/)
 * [RightJS](http://rightjs.org/)
-* [SimpleJS](http://simplejs.bleebot.com/)
-* [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?) - [Source](https://github.com/robertkrimen/b9j)
 * [AngularJS](http://angularjs.org)
 * [ActiveJS](http://activejs.org/)
 * [UKI](http://ukijs.org/)
@@ -57,6 +54,12 @@
 * [Dojo](http://dojotoolkit.org/)
 * [fleegix.js](http://js.fleegix.org/)
 * [JS Toolkit](https://github.com/ollym/toolkit)
+
+## Obsolete
+
+* [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?) - [Source](https://github.com/robertkrimen/b9j)
+* [June](http://june-js.com/)
+* [SimpleJS](http://simplejs.bleebot.com/)
 
 ## References
 
