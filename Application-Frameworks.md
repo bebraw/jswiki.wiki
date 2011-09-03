@@ -9,7 +9,6 @@
 * [qooxdoo](http://qooxdoo.org/)
 * [YUI](http://developer.yahoo.com/yui/)
 * [Ojay](http://ojay.othermedia.org/) - YUI wrapper (provides chaining etc.)
-* [Joose](http://joose.it/)
 * [Uize](http://www.uize.com/) - [Source](https://github.com/UIZE/UIZE-JavaScript-Framework)
 * [Archetype](http://archetypejs.org/)
 * [Midori](http://www.midorijs.com/)
