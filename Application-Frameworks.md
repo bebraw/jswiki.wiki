@@ -9,14 +9,12 @@
 * [qooxdoo](http://qooxdoo.org/)
 * [YUI](http://developer.yahoo.com/yui/)
 * [Ojay](http://ojay.othermedia.org/) - YUI wrapper (provides chaining etc.)
-* [Dojo](http://dojotoolkit.org/)
 * [Joose](http://joose.it/)
 * [Uize](http://www.uize.com/) - [Source](https://github.com/UIZE/UIZE-JavaScript-Framework)
 * [Archetype](http://archetypejs.org/)
 * [Midori](http://www.midorijs.com/)
 * [June](http://june-js.com/)
 * [RightJS](http://rightjs.org/)
-* [fleegix.js](http://js.fleegix.org/)
 * [SimpleJS](http://simplejs.bleebot.com/)
 * [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?) - [Source](https://github.com/robertkrimen/b9j)
 * [AngularJS](http://angularjs.org)
@@ -47,6 +45,7 @@
 * [Agility.js](http://agilityjs.com/)
 
 ## Mobile device oriented frameworks
+
 * [jQuery Mobile](http://jquerymobile.com/)
 * [jQTouch](http://www.jqtouch.com/)
 * [Sencha Touch](http://www.sencha.com/products/touch/)
@@ -55,6 +54,8 @@
 
 ## Toolkits
 
+* [Dojo](http://dojotoolkit.org/)
+* [fleegix.js](http://js.fleegix.org/)
 * [JS Toolkit](https://github.com/ollym/toolkit)
 
 ## References
