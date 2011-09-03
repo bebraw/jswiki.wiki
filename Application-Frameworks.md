@@ -53,6 +53,10 @@
 * [Zepto.js](http://zeptojs.com/)
 * [xui.js](http://xuijs.com/)
 
+## Toolkits
+
+* [JS Toolkit](https://github.com/ollym/toolkit)
+
 ## References
 
 * [10 Promising JavaScript Frameworks](http://sixrevisions.com/javascript/promising_javascript_frameworks/)
