@@ -1,8 +1,7 @@
-* [jQuery](http://jquery.com/) - DOM wrapper
+* [jQuery](http://jquery.com/)
 * [Sammy](http://code.quirkey.com/sammy/) - Built on top of jQuery
 * [Prototype](http://www.prototypejs.org/) - See also [script.aculo.us](http://script.aculo.us/)
 * [MooTools](http://mootools.net/)
-* [DOMAssistant](http://www.domassistant.com/)
 * [Spry](http://labs.adobe.com/technologies/spry/)
 * [Glow](http://www.bbc.co.uk/glow/)
 * [Ext JS](http://www.sencha.com/products/js/)
@@ -52,6 +51,10 @@
 
 * [jQuery UI](http://jqueryui.com/)
 * [UKI](http://ukijs.org/)
+
+## DOM
+
+* [DOMAssistant](http://www.domassistant.com/)
 
 ## Toolkits
 
