@@ -10,7 +10,7 @@
 * [YUI](http://developer.yahoo.com/yui/)
 * [Ojay](http://ojay.othermedia.org/) - YUI wrapper (provides chaining etc.)
 * [Uize](http://www.uize.com/) - [Source](https://github.com/UIZE/UIZE-JavaScript-Framework)
-* [Archetype](http://archetypejs.org/)
+* [Archetype](https://launchpad.net/archetype)
 * [Midori](http://www.midorijs.com/)
 * [June](http://june-js.com/)
 * [RightJS](http://rightjs.org/)
