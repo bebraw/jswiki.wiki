@@ -61,6 +61,7 @@
 * [Dojo](http://dojotoolkit.org/)
 * [fleegix.js](http://js.fleegix.org/)
 * [JS Toolkit](https://github.com/ollym/toolkit)
+* [php.js](http://phpjs.org/)
 
 ## Obsolete
 
