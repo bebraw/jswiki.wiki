@@ -50,6 +50,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Strings]]
 * [[Presentation libraries|Presentation-libraries]]
 * [[Keyboard wrappers|Keyboard-wrappers]]
+* [[Code protection|Code-protection]]
 
 ## Applications
 
