@@ -1,3 +1,5 @@
+## JavaScript Based Editors
+
 * [[CodeMirror|http://codemirror.net]]
 * [[ACE|http://ace.ajax.org]]
 * [[Ymacs|http://ymacs.org]]
@@ -11,3 +13,20 @@
 * [[jsbin|http://jsbin.com/]]
 * [[Erbix|http://www.erbix.com/js/]]
 * [[Kodingen|http://kodingen.com/]]
+
+## Editors Supporting JavaScript
+
+* [JetBrains WebStorm](http://www.jetbrains.com/webstorm/)
+* [VWD Express](http://www.microsoft.com/express)
+* [CoffeeCup](http://www.coffeecup.com/html-editor/)
+* [Oracle NetBeans](http://netbeans.org/)
+* [Aptana](http://www.aptana.com/)
+* [Komodo Edit](http://www.activestate.com/komodo-edit)
+* [Edit Rocket](http://www.editrocket.com/features/javascript_editor.html)
+* [Kompozer](http://www.kompozer.net/)
+* [Antechnius JavaScript Editor](http://www.c-point.com/)
+* [1st JavaScript Editor Pro](http://yaldex.com/)
+
+## References
+
+* [Best Tools for Professional JavaScript Development](http://www.misfitgeek.com/2011/09/best-tools-for-professional-javascript-development/)
