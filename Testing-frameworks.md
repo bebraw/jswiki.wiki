@@ -1,22 +1,42 @@
 * [QUnit](http://docs.jquery.com/Qunit) - Designed particularly for jQuery but should work with any JS code
 * [YUI Test](http://developer.yahoo.com/yui/yuitest/)
 * [JsTestDriver](http://code.google.com/p/js-test-driver/)
-* [Jasmine](http://pivotal.github.com/jasmine/) - BDD tool
 * [Zombie.js](http://labnotes.org/2010/12/30/zombie-js-insanely-fast-full-stack-headless-testing/) - Fast, full-stack headless testing. No actual browser needed. Runs on top of node.
 * [Soda](http://sodajs.com/) - Selenium Node adapter.
-* [JSpec](http://jspec.info) - Javascript BDD testing framework
 * [Tutti](http://tuttijs.com/) - Test Javascript on different browsers simultaneously.
 * [Hiro](http://hirojs.com/) - Runs in iframe sandbox avoiding global state leaks and conflicts.
 * [JUTE](https://github.com/zzo/JUTE) - Wraps YUI, provides code coverage. Includes both command line and web based interfaces. Provides Selenium, Capture, and V8 testing backends.
 * [wru](https://github.com/WebReflection/wru)
 * [jsunit](http://www.jsunit.net/) - Port of [JUnit](http://www.junit.org/) to JavaScript. No longer maintained. Succeeded by Jasmine.
 * [bunit.js](https://github.com/bebraw/bunit.js)
+* [FireUnit](http://fireunit.org/)
+* [jsUnity](http://jsunity.com)
+* [JasUnit](http://code.google.com/p/jasproject/wiki/JasUnit)
+* [Chutzpah](http://chutzpah.codeplex.com/)
+* [RhinoUnit](http://code.google.com/p/rhinounit/)
+* [JSUnitTest](https://github.com/drnic/jsunittest/)
+* [JSEvidence](https://github.com/tobie/Evidence/)
+* [jsAssertUnit](http://jsassertunit.sourceforge.net/)
+* [J3Unit](http://j3unit.sourceforge.net/)
+* [JSNUnit](http://www.valleyhighlands.com/testingframeworks/JSNUnit/)
+
+## BDD
+
+* [Jasmine](http://pivotal.github.com/jasmine/) - BDD tool
+* [JSpec](http://jspec.info) - Javascript BDD testing framework
+* [Pavlov](https://github.com/mmonteleone/pavlov)
+* [JSSpec](http://code.google.com/p/jsspec/)
+* [Screw.Unit](https://github.com/nkallen/screw-unit)
 
 ## Mocking
 
 * [Sinon.JS](http://sinonjs.org/) - Spies, stubs and mocks. No dependencies. Works with any JavaScript framework.
 * [JSMock](http://jsmock.sourceforge.net/)
 * [Mock](https://gist.github.com/837988)
+* [jsmockito](http://jsmockito.org/)
+* [MockMe](http://johanneslink.net/projects/mockme.html)
+* [QMock](https://github.com/andybeeching/qmock)
+* [JSHamcrest](http://jshamcrest.destaquenet.com/)
 
 ## Ajax
 
@@ -33,3 +53,7 @@
 ## Books
 
 * [Test-Driven JavaScript Development](http://tddjs.com/)
+
+## References
+
+* [Best Tools for Professional JavaScript Development](http://www.misfitgeek.com/2011/09/best-tools-for-professional-javascript-development/)
