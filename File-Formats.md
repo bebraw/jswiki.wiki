@@ -1,7 +1,7 @@
 JavaScript libraries related to different file types.
 
 * PNG: https://github.com/devongovett/png.js
-* JPG: https://github.com/notmasteryet/jpgjs
+* JPG: https://github.com/notmasteryet/jpgjs , http://www.syntensity.com/static/openjpeg.html
 * GIF: http://slbkbs.org/jsgif
 * BMP: https://github.com/devongovett/bmp.js
 * SVG: http://code.google.com/p/canvg
