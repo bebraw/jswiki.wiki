@@ -19,6 +19,7 @@
 * [jsAssertUnit](http://jsassertunit.sourceforge.net/)
 * [J3Unit](http://j3unit.sourceforge.net/)
 * [JSNUnit](http://www.valleyhighlands.com/testingframeworks/JSNUnit/)
+* [doctestjs](https://github.com/ianb/doctestjs)
 
 ## BDD
 
