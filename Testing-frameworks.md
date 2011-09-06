@@ -20,6 +20,9 @@
 * [J3Unit](http://j3unit.sourceforge.net/)
 * [JSNUnit](http://www.valleyhighlands.com/testingframeworks/JSNUnit/)
 * [doctestjs](https://github.com/ianb/doctestjs)
+* [FuncUnit](http://funcunit.com/)
+* [Watir](http://watir.com/)
+* [Selenium](http://seleniumhq.org/)
 
 ## BDD
 
