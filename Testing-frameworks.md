@@ -42,6 +42,10 @@
 * [QMock](https://github.com/andybeeching/qmock)
 * [JSHamcrest](http://jshamcrest.destaquenet.com/)
 
+## Fuzzing
+
+* [qc.js](https://bitbucket.org/darrint/qc.js/) - Implementation of QuickCheck for JavaScript. See also http://willowbend.cx/2009/12/05/qc-js-quickcheck-javascript/ .
+
 ## Ajax
 
 * [Crawljax](http://crawljax.com/) - Ajax testing and automation.
