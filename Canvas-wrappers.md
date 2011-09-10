@@ -14,6 +14,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [gee.js][gee]                  |
 [gury.js][gury]                ||10||no||||yes|
 [HTML5 Canvas Library][html5cl]||12|
+[KineticJS][kinetic]|
 [Layered Canvas Library][lcl]  ||21|||||||Not maintained anymore
 [Libcanvas][]                  |||||||||Convenience methods
 [libCanvas][lc]|||LGPL||AtomJS|no|no||Canvas library
@@ -35,6 +36,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
   [gee]: https://github.com/georgealways/gee
   [gury]: http://github.com/rsandor/gury/blob/master/gury.js
   [html5cl]: https://canvastoolkit.codeplex.com/
+  [kinetic]: http://www.kineticjs.com/
   [lc]: https://github.com/theshock/libcanvas
   [lcl]: http://code.google.com/p/layered-canvas-library/
   [Libcanvas]: https://github.com/beatgammit/libcanvas
