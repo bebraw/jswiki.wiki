@@ -2,5 +2,6 @@
 * [Big Number](http://jsfromhell.com/classes/bignumber) - High precision math ops
 * [JavaScript Statistics and Math Library](http://pseudosavant.com/blog/2010/12/22/javascript-statistics-and-math-library/)
 * [Sylvester](http://sylvester.jcoglan.com/) - Vector & Matrix API
+* [SylvesterClosure](https://github.com/richardanaya/SylvesterClosure) - Rewrite of Sylvester to support Google Closure Compiler annotations (better perf).
 * [Vitaliy's Math Javascript Library](http://www.javascriptbank.com/vitaliy-math-javascript-library-demo.html)
 * [jStat](http://www.jstat.org/) - statistical library
