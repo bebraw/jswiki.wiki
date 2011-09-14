@@ -38,6 +38,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [MelonJS](http://www.melonjs.org)|yes|no|yes||yes|yes||||yes||yes|||yes
 [Mibbu](http://mibbu.eu)|yes||yes|||yes||||||yes|yes|||
 [PixieEngine](http://pixieengine.com/)|yes||||yes|yes|yes||||||||
+[Play My Code](http://pixieengine.com/)|yes||||yes|yes|||||||||
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
 [Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes||yes
