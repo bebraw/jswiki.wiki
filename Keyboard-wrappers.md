@@ -1,5 +1,6 @@
 * [shortcuts.js](http://www.openjs.com/scripts/events/keyboard_shortcuts/)
 * [keymaster](https://github.com/madrobby/keymaster)
+* [kibo](https://github.com/marquete/kibo)
 * [paging_keys_js](https://github.com/matthutchinson/paging_keys_js)
 * [customizable-shortcuts](https://github.com/ttaubert/customizable-shortcuts)
 * [js-shortcuts](https://github.com/stepanvr/js-shortcuts)
