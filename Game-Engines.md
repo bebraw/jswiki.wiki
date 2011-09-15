@@ -18,6 +18,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [EaselJS](http://easeljs.com/)|0.3.2 (2011/03)|575kb zipped|MIT|2D, Flash-like||[API](http://easeljs.com/docs/)|[github](https://github.com/gskinner/EaselJS)|Developed by Grant Skinner, retained graphics mode for canvas including a full, hierarchical display list.
 [Effect Games](http://www.effectgames.com/effect/)||||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
 [enchant.js](https://github.com/wise9/enchant.js)|0.4.0||GPL, MIT|
+[EntityJS](http://entityjs.com)|0.1 (2011/9)|27kb|MIT|2D|no|[API](http://entityjs.com/api)|[github](https://github.com/bendangelo/entityjs)|Flexible javascript game engine utlizing entity-component design. Supports sprites, animation, collision, keyboard, mouse, math and more.
 [Flax](http://flax.ie/category/flax-game-engine/)|||Apache 2.0|||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [About](http://flax.ie/about/)
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|||MIT|2D|||[github](https://github.com/BillyWM/FlixelJS) |[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0)
 [Float Engine](http://www.isometricplay.com/float-engine)|||Commer-cial|2D, Isometric and Tile Based||||Float Engine is a 2d,isometric and tile based game engine built entirely using existing native web technologies such as HTML5, CSS3 and JavaScript 
