@@ -50,7 +50,7 @@
 ## UI
 
 * [jQuery UI](http://jqueryui.com/)
-* [Kento UI](http://www.kendoui.com/) 
+* [Kendo UI](http://www.kendoui.com/) 
 * [UKI](http://ukijs.org/)
 
 ## DOM
