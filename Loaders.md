@@ -16,6 +16,7 @@
 * [DominateJS](https://github.com/cdata/dominatejs)
 * [BravoJS](http://code.google.com/p/bravojs/)
 * [NBL.js](http://berklee.github.com/nbl/)
+* [Hydra.js](http://tcorral.github.com/Hydra.js/)
 
 ## AMD
 
