@@ -55,7 +55,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Rosewood](http://rosewoodjs.blogspot.com/)||||2D|||[github](https://github.com/vonkow/Rosewood) |Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
 [RPG JS](http://rpgjs.com/)|Alpha 2|
 [Sarien.net interpreter](http://www.sarien.net/source)|||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
-[Spaceport](http://spaceport.io/home)|2.0||Commercial|||[API](http://spaceport.io/documentation/index.html)||Supports multiple targets (iOS, Android, Flash, HTML5). Game servers in the cloud.
+[Spaceport](http://spaceport.io/home)|2.0|spaceport.js is 27K|Commercial|2D, Flash-like|yes, not publicly available|[API](http://spaceport.io/documentation/index.html)||Supports multiple targets (iOS, Android, Flash, HTML5). Same API as ActionScript 3, hardware accelerated vector graphics automatically converted from Flash SWFs
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)||||Online/MUD||||WIP
 [Steppe](https://github.com/andrewjbaker/Steppe)||||2.5D||||Raycast landscape renderer, not full engine (yet). 2D canvas, no WebGL! Includes a PHP port for server-side rendering where the HTML5 canvas element isn't supported.
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|3.0|||Platform|
