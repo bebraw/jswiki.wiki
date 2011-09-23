@@ -39,7 +39,6 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Mibbu](http://mibbu.eu)|yes||yes|||yes||||||yes|yes|||
 [PixieEngine](http://pixieengine.com/)|yes||||yes|yes|yes||||||||
 [Play My Code](http://pixieengine.com/)|yes||||yes|yes|||||||||
-Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI | Net-wor-king | Map Edi-tor | Optimized for Mobile | Canvas | DOM | WebGL | HTML5 
 [PlayN](http://code.google.com/p/playn)|yes|no|no|no|yes|yes|yes|no|no|no|yes|yes|yes|yes|yes
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
