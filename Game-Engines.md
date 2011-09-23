@@ -48,6 +48,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Paladin](https://github.com/alankligman/paladin)|
 [PixieEngine](http://pixieengine.com/)|Beta||MIT||Yes|[Docs](http://pixieengine.com/production/projects/6/docs/index.html) [Tutorials](http://blog.pixieengine.com/category/tutorial/)|[Gamelib](https://github.com/STRd6/gamelib) [IDE](https://github.com/STRd6/pixie.strd6.com)|Hosted IDE with easy import and export. CoffeeScript support.
 [Play My Code](http://www.playmycode.com)|31/08/2011||Free to use||No|[Docs](http://www.playmycode.com/docs)||Hosted IDE with asset management. Uses own language, but compiles to JavaScript/HTML5 powered games.
+[PlayN](http://code.google.com/p/playn)|1.0-SNAPSHOT||Apache 2.0||yes|[Docs](http://code.google.com/p/playn/w/list)|[Google Code](https://code.google.com/p/playn/source/checkout)|HTML5 Canvas and WebGL, plus Flash, Android and JVM backends
 [PropulsionJS](http://www.propulsionjs.com/)|1.1|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
 [pp3Diso](http://www.prelude-prod.fr/demo/pp3diso/)|1.06 (2011/08)|37.3KB|CC BY-SA 3.0|2D Isometric|no|||To display and manage an 2D isometric map. JavaScript and HTML. Compatible IE6+, Firefox, Safari, iOS, Android, Chrome, ...
 [Red Locomotive](https://github.com/RobertWHurst/Red-Locomotive)||||2D, 2.5D||
