@@ -20,6 +20,7 @@
 * [batman.js](http://batmanjs.org/)
 * [Google Closure Library](http://code.google.com/closure/library/)
 * [neon](http://neonjs.com/) - The fat-free open source Javascript framework. Weighs less than 4k minified and gzipped.
+* [Asana Luna](http://asana.com/luna/)
 
 ## Single Page Application Frameworks
 
@@ -39,6 +40,10 @@
 * [PureMVC](http://puremvc.org/)
 * [Spine](http://maccman.github.com/spine/)
 * [Agility.js](http://agilityjs.com/)
+* [Choco](https://github.com/ahe/choco)
+* [Jamal](http://jamal-mvc.com/)
+* [TrimJunction](http://code.google.com/p/trimpath/wiki/TrimJunction)
+* [CorMVC](http://www.bennadel.com/projects/cormvc-jquery-framework.htm)
 
 ## Mobile device oriented frameworks
 
@@ -76,3 +81,4 @@
 * [10 Promising JavaScript Frameworks](http://sixrevisions.com/javascript/promising_javascript_frameworks/)
 * [JavaScript Framework Matrix](http://matthiasschuetz.com/javascript-framework-matrix/en/)
 * [Comparison of JavaScript Frameworks](http://en.wikipedia.org/wiki/Comparison_of_JavaScript_frameworks)
+* [20 JavaScript Frameworks Worth Checking Out](http://net.tutsplus.com/articles/web-roundups/20-javascript-frameworks-worth-checking-out/)
