@@ -5,3 +5,4 @@
 * [SylvesterClosure](https://github.com/richardanaya/SylvesterClosure) - Rewrite of Sylvester to support Google Closure Compiler annotations (better perf).
 * [Vitaliy's Math Javascript Library](http://www.javascriptbank.com/vitaliy-math-javascript-library-demo.html)
 * [jStat](http://www.jstat.org/) - statistical library
+* [numeric](https://github.com/sloisel/numeric) - numerical analysis
