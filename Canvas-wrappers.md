@@ -8,6 +8,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [canto.js][canto]              |0.15 (2010-10-18)|56||yes|
 [canvas_library][]             |||||||||Canvas abstraction
 [canvaScript][]                |
+[drawlib2dv][]                 |||||||||2D vector graphics
 [easel.js][easel]              ||33|MIT|no||no|no|yes|An attempt to create a Flash like DisplayList API for the Canvas element (making it pretty easy to manage a lot of items).
 [fabric.js][fabric]            ||97||yes||yes|yes|yes|[Demo][fabric-demo]. Note that this handles SVG too.
 [fxCanvas][]                   |0.2|||||yes|||Flash based implementation of Canvas for IE.
@@ -29,6 +30,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
   [canto]: http://code.google.com/p/canto-js/
   [canvas_library]: https://github.com/dkln/canvas_library
   [canvaScript]: http://jcscript.com/
+  [drawlib2dv]: https://bitbucket.org/imcdowall/drawlib2dv
   [easel]: http://easeljs.com/
   [fabric]: http://github.com/kangax/fabric.js/
   [fabric-demo]: http://kangax.github.com/fabric.js/test/demo/
