@@ -45,7 +45,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
   [mlc]: http://code.google.com/p/multi-layer-canvas/
   [mcl]: http://forvar.de/js/mcl/
   [oCanvas]: http://ocanvas.org/
-  [webgl-2d]: https://github.com/corbanbrook/webgl-2d
+  [webgl-2d]: https://github.com/gameclosure/webgl-2d
   [kapi]: http://jeremyckahn.github.com/kapi/
 
 ## Applications
