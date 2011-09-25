@@ -17,6 +17,7 @@
 * [BravoJS](http://code.google.com/p/bravojs/)
 * [NBL.js](http://berklee.github.com/nbl/)
 * [Hydra.js](http://tcorral.github.com/Hydra.js/)
+* [includejs](https://github.com/jamon/includejs)
 
 ## AMD
 
