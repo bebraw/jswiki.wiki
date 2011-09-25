@@ -10,7 +10,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [canvaScript][]                |
 [drawlib2dv][]                 |||||||||2D vector graphics
 [easel.js][easel]              ||33|MIT|no||no|no|yes|An attempt to create a Flash like DisplayList API for the Canvas element (making it pretty easy to manage a lot of items).
-[fabric.js][fabric]            ||97||yes||yes|yes|yes|[Demo][fabric-demo]. Note that this handles SVG too.
+[Fabric.js][fabric]            |0.6|76|MIT|yes||yes|yes|yes|[Demo][fabric-demo]. Note that this handles SVG too.
 [fxCanvas][]                   |0.2|||||yes|||Flash based implementation of Canvas for IE.
 [gee.js][gee]                  |
 [gury.js][gury]                ||10||no||||yes|
