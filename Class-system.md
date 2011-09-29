@@ -5,3 +5,4 @@
 * [Proto.js](https://github.com/rauschma/proto-js) - Prototypes as classes, and read this ["prototypes as classes"](http://www.2ality.com/2011/06/prototypes-as-classes.html#more)
 * [Joose](http://joose.it/)
 * [JS.Class](http://jsclass.jcoglan.com/)
+* [ComposeJS](https://github.com/kriszyp/compose)
