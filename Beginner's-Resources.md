@@ -28,3 +28,4 @@
 
 * [JavaScript Reddit: I want to stay current through feeds, who should I subscribe to?](http://www.reddit.com/r/javascript/comments/gqcsg/i_want_to_stay_current_through_feeds_who_should_i/)
 * [JavaScript Reddit: A place to learn JS catered towards people who can already program?](http://www.reddit.com/r/javascript/comments/kblnj/a_place_to_learn_js_catered_towards_people_who/)
+* [JavaScript Reddit: Books for learning JavaScript?](http://www.reddit.com/r/javascript/comments/kuz0j/books_for_learning_javascript/)
