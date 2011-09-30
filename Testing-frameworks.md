@@ -23,6 +23,7 @@
 * [FuncUnit](http://funcunit.com/)
 * [Watir](http://watir.com/)
 * [Selenium](http://seleniumhq.org/)
+* [google-js-test](http://code.google.com/p/google-js-test/)
 
 ## BDD
 
