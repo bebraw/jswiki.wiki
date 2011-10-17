@@ -47,6 +47,7 @@
 
 ## Mobile device oriented frameworks
 
+* [EmbedJS](http://uxebu.github.com/embedjs/)
 * [jQuery Mobile](http://jquerymobile.com/)
 * [jQTouch](http://www.jqtouch.com/)
 * [Sencha Touch](http://www.sencha.com/products/touch/)
