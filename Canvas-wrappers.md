@@ -22,6 +22,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Mootools Canvas Library][mcl] ||8|||Mootools|
 [multi-layer-canvas][mlc]      |
 [oCanvas][]                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
+[Paper.js][paperjs]            |
 [webgl-2d][]                   |||||||||Canvas in WebGL
 [kapi][]                    |1.0.7|20|MIT|no|no|no|no|yes|A keyframing API for the canvas.  Provides a timeline that is similar to Flash.
   [artisan]: http://github.com/davidbrooks/Artisan
@@ -45,6 +46,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
   [mlc]: http://code.google.com/p/multi-layer-canvas/
   [mcl]: http://forvar.de/js/mcl/
   [oCanvas]: http://ocanvas.org/
+  [paperjs]: http://paperjs.org/
   [webgl-2d]: https://github.com/gameclosure/webgl-2d
   [kapi]: http://jeremyckahn.github.com/kapi/
 
