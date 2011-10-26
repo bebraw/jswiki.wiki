@@ -54,6 +54,7 @@
 
 ## Coverage
 
+* [ScriptCover](http://googletesting.blogspot.com/2011/10/scriptcover-makes-javascript-coverage.html)
 * [JSCoverage](http://siliconforks.com/jscoverage/)
 
 ## Asserts
