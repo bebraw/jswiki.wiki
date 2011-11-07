@@ -2,3 +2,4 @@
 * [jaylist](https://github.com/benbscholz/jaylist) - kv-list inspired by Python.
 * [jshashtable](http://code.google.com/p/jshashtable/)
 * [Queue.js](http://code.stephenmorley.org/javascript/queues/) - Simple, efficient queue.
+* [Prefixsearch.js](https://github.com/alexmic/prefix-search-js) - Trie-backed prefix search library.
