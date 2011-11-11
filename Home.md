@@ -34,24 +34,30 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Color libraries]]
 * [[Mapping libraries]]
 
+### Data
+
+* [[Data structures]]
+* [[Date libraries]]
+* [[File Formats]]
+* [[Storage libraries|Storage-libraries]]
+* [[Strings]]
+
+### UI
+
+* [[Keyboard wrappers|Keyboard-wrappers]]
+* [[Notifications]]
+* [[Presentation libraries|Presentation-libraries]]
+* [[Timing]]
+* [[Touch]]
+
 ### Utilities
 
-* [[Math libraries]]
-* [[Storage libraries|Storage-libraries]]
-* [[Date libraries]]
-* [[Touch]]
-* [[Data structures]]
-* [[Notifications]]
-* [[Functional programming]]
-* [[Compilers and Parsers|https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS]]
-* [[HTML5 Cross Browser Polyfills|https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
 * [[Class System]]
-* [[File Formats]]
-* [[Timing]]
-* [[Strings]]
-* [[Presentation libraries|Presentation-libraries]]
-* [[Keyboard wrappers|Keyboard-wrappers]]
 * [[Code protection|Code-protection]]
+* [[Compilers and Parsers|https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS]]
+* [[Functional programming]]
+* [[HTML5 Cross Browser Polyfills|https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
+* [[Math libraries]]
 
 ## Applications
 
