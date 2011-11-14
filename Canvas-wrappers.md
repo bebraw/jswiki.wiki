@@ -69,3 +69,7 @@ These applications use Canvas one way or another:
 * [21 Incredible HTML5 Experiments](http://spyrestudios.com/21-incredible-html5-experiments/)
 * [Improving HTML5 Canvas Performance](http://www.html5rocks.com/en/tutorials/canvas/performance/)
 * [Calculated drop shadows in HTML5 canvas](http://hacks.mozilla.org/2011/08/calculated-drop-shadows-in-html5-canvas/)
+
+## Other
+
+* [html2canvas](http://html2canvas.hertzen.com/) - Screenshots with JavaScript
