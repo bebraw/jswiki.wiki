@@ -44,6 +44,7 @@
 * [Jamal](http://jamal-mvc.com/)
 * [TrimJunction](http://code.google.com/p/trimpath/wiki/TrimJunction)
 * [CorMVC](http://www.bennadel.com/projects/cormvc-jquery-framework.htm)
+* [Derby](http://derbyjs.com/) - Runs in both Node.js and browsers
 
 ## Mobile device oriented frameworks
 
