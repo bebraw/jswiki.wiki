@@ -25,6 +25,7 @@
 * [Selenium](http://seleniumhq.org/)
 * [google-js-test](http://code.google.com/p/google-js-test/)
 * [testling](http://catonmat.net/blog/announcing-testling/) - Automated cross-browser solution
+* [BITE](http://code.google.com/p/bite-project/)
 
 ## BDD
 
