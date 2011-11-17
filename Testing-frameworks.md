@@ -31,7 +31,7 @@
 
 * [Chutzpah](http://chutzpah.codeplex.com/)
 
-# Doctesting
+## Doctesting
 
 * [doctestjs](https://github.com/ianb/doctestjs)
 
