@@ -1,31 +1,39 @@
-* [QUnit](http://docs.jquery.com/Qunit) - Designed particularly for jQuery but should work with any JS code
-* [YUI Test](http://developer.yahoo.com/yui/yuitest/)
 * [JsTestDriver](http://code.google.com/p/js-test-driver/)
 * [Zombie.js](http://labnotes.org/2010/12/30/zombie-js-insanely-fast-full-stack-headless-testing/) - Fast, full-stack headless testing. No actual browser needed. Runs on top of node.
 * [Soda](http://sodajs.com/) - Selenium Node adapter.
 * [Tutti](http://tuttijs.com/) - Test Javascript on different browsers simultaneously.
-* [Hiro](http://hirojs.com/) - Runs in iframe sandbox avoiding global state leaks and conflicts.
-* [JUTE](https://github.com/zzo/JUTE) - Wraps YUI, provides code coverage. Includes both command line and web based interfaces. Provides Selenium, Capture, and V8 testing backends.
-* [wru](https://github.com/WebReflection/wru)
-* [jsunit](http://www.jsunit.net/) - Port of [JUnit](http://www.junit.org/) to JavaScript. No longer maintained. Succeeded by Jasmine.
-* [bunit.js](https://github.com/bebraw/bunit.js)
-* [FireUnit](http://fireunit.org/)
-* [jsUnity](http://jsunity.com)
-* [JasUnit](http://code.google.com/p/jasproject/wiki/JasUnit)
-* [Chutzpah](http://chutzpah.codeplex.com/)
-* [RhinoUnit](http://code.google.com/p/rhinounit/)
-* [JSUnitTest](https://github.com/drnic/jsunittest/)
-* [JSEvidence](https://github.com/tobie/Evidence/)
 * [jsAssertUnit](http://jsassertunit.sourceforge.net/)
-* [J3Unit](http://j3unit.sourceforge.net/)
-* [JSNUnit](http://www.valleyhighlands.com/testingframeworks/JSNUnit/)
-* [doctestjs](https://github.com/ianb/doctestjs)
 * [FuncUnit](http://funcunit.com/)
 * [Watir](http://watir.com/)
 * [Selenium](http://seleniumhq.org/)
 * [google-js-test](http://code.google.com/p/google-js-test/)
 * [testling](http://catonmat.net/blog/announcing-testling/) - Automated cross-browser solution
 * [BITE](http://code.google.com/p/bite-project/)
+
+## Unit Testing
+
+* [QUnit](http://docs.jquery.com/Qunit) - Designed particularly for jQuery but should work with any JS code
+* [YUI Test](http://developer.yahoo.com/yui/yuitest/)
+* [jsunit](http://www.jsunit.net/) - Port of [JUnit](http://www.junit.org/) to JavaScript. No longer maintained. Succeeded by Jasmine.
+* [wru](https://github.com/WebReflection/wru)
+* [bunit.js](https://github.com/bebraw/bunit.js)
+* [FireUnit](http://fireunit.org/)
+* [jsUnity](http://jsunity.com)
+* [JasUnit](http://code.google.com/p/jasproject/wiki/JasUnit)
+* [RhinoUnit](http://code.google.com/p/rhinounit/)
+* [JSUnitTest](https://github.com/drnic/jsunittest/)
+* [Hiro](http://hirojs.com/) - Runs in iframe sandbox avoiding global state leaks and conflicts.
+* [JSEvidence](https://github.com/tobie/Evidence/)
+* [J3Unit](http://j3unit.sourceforge.net/)
+* [JSNUnit](http://www.valleyhighlands.com/testingframeworks/JSNUnit/)
+
+## Test Runners
+
+* [Chutzpah](http://chutzpah.codeplex.com/)
+
+# Doctesting
+
+* [doctestjs](https://github.com/ianb/doctestjs)
 
 ## BDD
 
@@ -58,6 +66,7 @@
 * [JesCov](http://jescov.olabini.com/)
 * [JSCoverage](http://siliconforks.com/jscoverage/)
 * [ScriptCover](http://googletesting.blogspot.com/2011/10/scriptcover-makes-javascript-coverage.html)
+* [JUTE](https://github.com/zzo/JUTE) - Wraps YUI, provides code coverage. Includes both command line and web based interfaces. Provides Selenium, Capture, and V8 testing backends.
 
 ## Asserts
 
