@@ -21,6 +21,7 @@
 * [Google Closure Library](http://code.google.com/closure/library/)
 * [neon](http://neonjs.com/) - The fat-free open source Javascript framework. Weighs less than 4k minified and gzipped.
 * [Asana Luna](http://asana.com/luna/)
+* [lovely.io](http://lovely.io/)
 
 ## Single Page Application Frameworks
 
