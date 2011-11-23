@@ -10,7 +10,6 @@
 * [YUI](http://developer.yahoo.com/yui/)
 * [Ojay](http://ojay.othermedia.org/) - YUI wrapper (provides chaining etc.)
 * [Uize](http://www.uize.com/) - [Source](https://github.com/UIZE/UIZE-JavaScript-Framework)
-* [Archetype](https://launchpad.net/archetype)
 * [Midori](http://www.midorijs.com/)
 * [RightJS](http://rightjs.org/)
 * [AngularJS](http://angularjs.org)
@@ -77,6 +76,7 @@
 
 ## Obsolete
 
+* [Archetype](https://launchpad.net/archetype)
 * [b9j](http://appengine.bravo9.com/b9j/documentation/b9j.html) (not available anymore?) - [Source](https://github.com/robertkrimen/b9j)
 * [June](http://june-js.com/)
 * [SimpleJS](http://simplejs.bleebot.com/)
