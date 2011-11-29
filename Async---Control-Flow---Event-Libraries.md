@@ -1,0 +1,15 @@
+## Libraries
+* [Async.js](https://github.com/caolan/async)
+* [Step](https://github.com/creationix/step)
+* [Futures](http://coolaj86.info/futures/)
+* [Seq](https://github.com/substack/node-seq)
+* [node-each](https://github.com/wdavidw/node-each)
+* [Stepup](https://github.com/crabdude/stepup)
+* [trycatch](https://github.com/crabdude/trycatch)
+* [NodeJS Twisted Deferreds](https://github.com/my8bird/nodejs-twisted-deferreds)
+* [q](https://github.com/kriskowal/q)
+* [TameJS](http://tamejs.org/)
+* [Resistance](https://github.com/jgallen23/resistance)
+
+## Info
+List originally compiled from the following thread on: [DailyJS](http://dailyjs.com/2011/11/14/popular-control-flow/)
