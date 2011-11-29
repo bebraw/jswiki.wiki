@@ -1,6 +1,6 @@
 Hi there! Welcome to jswiki.
 
-This wiki indexes available libraries and resources available for JavaScript. In addition it provides some starting points for newbies in form of [[Beginner's Resources]]. In case you want to contribute, do take a look at [[Meta]] first for some extra pointers. Happy hacking!
+This wiki indexes libraries and resources available for JavaScript. In addition it provides some starting points for newbies in form of [[Beginner's Resources]]. In case you want to contribute, do take a look at [[Meta]] first for some extra pointers. Happy hacking!
 
 In addition to this site, you might want to check out [jsgamewiki](https://github.com/DaRaFF/jsgamewiki/wiki), [Microjs](http://microjs.com/) and [EveryJS](http://www.everyjs.com/) to find more libraries.
 
