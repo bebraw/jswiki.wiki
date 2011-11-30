@@ -1,6 +1,7 @@
 * [http://visionmedia.github.com/dox/](Dox)
 * [JsDoc Toolkit](http://code.google.com/p/jsdoc-toolkit/)
 * [docco.coffee](http://jashkenas.github.com/docco/) - Even though primarily written for CoffeeScript, works with JavaScript too apparently.
+* [Sphinx](http://sphinx.pocoo.org/domains.html#the-javascript-domain) - Uses ReST syntax by default. Supports Python the best but it's adequate for other languages too. No automatic generation based on source, though.
 
 ## Articles
 
