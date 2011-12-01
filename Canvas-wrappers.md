@@ -74,3 +74,4 @@ These applications use Canvas one way or another:
 
 * [html2canvas](http://html2canvas.hertzen.com/) - Screenshots with JavaScript
 * [node-canvas](https://github.com/LearnBoost/node-canvas) - Implementation of Canvas in Node.
+* [$.getImageData](http://www.maxnov.com/getimagedata/)
