@@ -10,6 +10,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [sprite.js](https://github.com/batiste/sprite.js)|||[View](https://github.com/batiste/sprite.js/blob/master/License)|||Created with goal of having common JS framework for desktop and web. [1](http://www.htmlgoodies.com/daily_news/article.php/417990)
 [Shifty](https://github.com/jeremyckahn/shifty)|||MIT||[View](https://github.com/jeremyckahn/shifty/tree/master/doc)|Shifty is a tweening engine designed to be lightweight and flexible.
 [Timeline.js](http://marcinignac.com/blog/timeline-js/)||||||Timeline.js is a compact JavaScript animation library with a GUI timeline for fast editing.
+[tween.js](https://github.com/sole/tween.js)||||||The tweening engine used in [three.js](https://github.com/mrdoob/three.js).
 
 ## Obsolete
 
