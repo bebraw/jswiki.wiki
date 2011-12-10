@@ -11,6 +11,7 @@
 * [Kees](https://github.com/dstokes/Kees)
 * [key-board-short-cuts](https://github.com/pantuza/key-board-short-cuts)
 * [Keyboard JS](http://robertwhurst.github.com/KeyboardJS/)
+* [keycode.js](https://github.com/nostrademons/keycode.js)
 
 ## jQuery
 
