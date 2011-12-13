@@ -6,6 +6,7 @@ Name | Latest Release | Size (KB) | License | Type | Unit Tests | Docs | Reposit
 [Akihabara](http://www.kesiev.com/akihabara/)|1.3.1 (2011/05)|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||Commer-cial|||||Obsolete. Company bought by Zynga. [E3 2010 Aves Engine Prototype "Suburban World"](http://www.youtube.com/watch?v=SmtQOB_KFzU)
 [bdge](https://github.com/Osmose/bdge)|||||||[github](https://github.com/Osmose/bdge)|Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure).
+[BXG](http://www.bluega.com/bxg/)||150|Commercial|2D, Isometric, Orthogonal, Hexagonal
 [CAAT](http://labs.hyperandroid.com/animation)|||MIT|2D, 3D WebGL|||[github](https://github.com/hyperandroid/CAAT)|multi-instance director-based Scene graph manager
 [Canvex](http://canvex.lazyilluminati.com/)||||FPS||||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
 [CasualJS](http://code.google.com/p/casualjs/)|0.1 (2011/02)|215kb zipped|Apache 2.0|2D, Flash-like|no|[API](http://www.riaidea.com/html5/casualjs/doc/)|[google code](http://code.google.com/p/casualjs/)|CasualJS provides seamless transition to HTML5 from ActionScript 3.0. Features include frame-based rendering and object coliisons.
