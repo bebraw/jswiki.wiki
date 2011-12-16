@@ -63,6 +63,7 @@ These applications use Canvas one way or another:
 * [Sketchpad](http://mugtug.com/sketchpad/) - Sketching application.
 * [Pinelo](http://apps.facebook.com/pineloapp/) - Facebook Procedural Drawing App. Needs Facebook account.
 * [Generative Boids](http://tholman.com/experiments/html5/generative/01/)
+* [Walma](https://github.com/opinsys/walma) - Collaborative whiteboard. GPLv2+
 
 ## Resources
 
