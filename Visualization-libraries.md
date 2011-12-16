@@ -10,3 +10,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Protovis](http://vis.stanford.edu/protovis/)|
 [d3.js](http://mbostock.github.com/d3/)|||||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
 [Rickshaw](https://github.com/shutterstock/rickshaw)|
+[jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|
