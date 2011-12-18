@@ -56,6 +56,7 @@
 * [unify](https://github.com/unify/unify)
 * [Zepto.js](http://zeptojs.com/)
 * [xui.js](http://xuijs.com/)
+* [DHTMLX Touch](http://dhtmlx.com/touch/)
 
 ## UI
 
