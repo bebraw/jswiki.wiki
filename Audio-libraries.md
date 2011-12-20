@@ -21,3 +21,4 @@
   * Will eventually be split into io.js, mpeg1.js, mp3.js and id3v2.js
 * [Buzz](http://buzz.jaysalvat.com/) A Javascript HTML5 Audio library
 * [javascript-audio-fx](https://github.com/jakesgordon/javascript-audio-fx/)
+* [Alac.js](https://github.com/ofmlabs/alac.js/) - An Apple Lossless decoder in the browser
