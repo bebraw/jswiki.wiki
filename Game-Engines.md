@@ -1,4 +1,4 @@
-This table contains primarily HTML5 based game engines and frameworks. You might also want to check out these pages: [[Feature Matrix|Game-Engine-Feature-Matrix]], [[Game Resources]].
+This table contains primarily HTML5 based game engines and frameworks. You might also want to check out the [[Feature Matrix|Game-Engine-Feature-Matrix]] and [[Game Resources]].
 
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
