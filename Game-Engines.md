@@ -50,7 +50,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Mibbu](http://mibbu.eu)|4.35KB (gzip 1.81KB)|MIT|micro-framework for fast prototyping||[Mibbu page](http://mibbu.eu)|[github](https://github.com/michalbe/mibbu)|[blog post](http://michalbe.blogspot.com/2011/05/mibbu-javascript-microframework-for.html)
 [Paladin](https://github.com/alankligman/paladin)|
 [PixieEngine](http://pixieengine.com/)||MIT||Yes|[Docs](http://pixieengine.com/production/projects/6/docs/index.html) [Tutorials](http://blog.pixieengine.com/category/tutorial/)|[Gamelib](https://github.com/STRd6/gamelib) [IDE](https://github.com/STRd6/pixie.strd6.com)|Hosted IDE with easy import and export. CoffeeScript support.
-[Play My Code](http://www.playmycode.com)||Free to use||No|[Docs](http://www.playmycode.com/docs)||Hosted IDE with asset management. Uses own language, but compiles to JavaScript/HTML5 powered games.
+[Play My Code](http://www.playmycode.com)||Free to use||No|[Docs](http://www.playmycode.com/docs)||Hosted IDE with asset management and image editing. Uses own language that compiles to JavaScript/HTML5.
 [PlayN](http://code.google.com/p/playn)||Apache 2.0||yes|[Docs](http://code.google.com/p/playn/w/list)|[Google Code](https://code.google.com/p/playn/source/checkout)|HTML5 Canvas and WebGL, plus Flash, Android and JVM backends
 [PropulsionJS](http://www.propulsionjs.com/)|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
 [pp3Diso](http://www.prelude-prod.fr/demo/pp3diso/)|37.3KB|CC BY-SA 3.0|2D Isometric|no|||To display and manage an 2D isometric map. JavaScript and HTML. Compatible IE6+, Firefox, Safari, iOS, Android, Chrome, ...
