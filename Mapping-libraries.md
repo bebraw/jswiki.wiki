@@ -1,11 +1,10 @@
-This post summarizes many different javascript and canvas or svg-based mapping libraries:
+* [Mapstraction](http://mapstraction.com/)
+* [Tile5](http://www.sidelab.com/projects/tile5/)
+* [PolyMaps](http://polymaps.org/)
+* [OpenLayers](http://www.openlayers.org/)
+* [jump](http://eikes.github.com/jump/) - jQuery plugin
+* [Leaflet](http://leaflet.cloudmade.com/)
 
-http://www.distractable.net/business/disillusionment-and-graceful-exits/
+## Other
 
-including:
-
-* Tile5
-* Leaflet
-* PolyMaps
-* OpenLayers
-* jump jQuery plugin
+* http://www.distractable.net/business/disillusionment-and-graceful-exits/ - summarizes many different javascript and canvas or svg-based mapping libraries
