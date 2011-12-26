@@ -64,6 +64,7 @@ These applications use Canvas one way or another:
 * [Pinelo](http://apps.facebook.com/pineloapp/) - Facebook Procedural Drawing App. Needs Facebook account.
 * [Generative Boids](http://tholman.com/experiments/html5/generative/01/)
 * [Walma](https://github.com/opinsys/walma) - Collaborative whiteboard. GPLv2+
+* [Picozu Editor](http://www.picozu.com/editor) - Online photo editor
 
 ## Resources
 
