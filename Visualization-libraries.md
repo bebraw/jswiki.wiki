@@ -1,13 +1,14 @@
-Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
-:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[Highcharts](http://www.highcharts.com/)|v2.1.6 (2011-07-08)||[CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/)||jQuery, MooTools or Prototype|yes|yes|[here](http://www.highcharts.com/ref/)|
-[JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT||None|Supported||[here](http://thejit.org/docs)||
+Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE | SVG | Docs | Notes |
+:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
+[Highcharts](http://www.highcharts.com/)|v2.1.6 (2011-07-08)||[CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/)|[Commercial](http://shop.highsoft.com/highcharts.html)||jQuery, MooTools or Prototype|yes|yes|[here](http://www.highcharts.com/ref/)|
+[Kendo UI DataViz](http://www.kendoui.com/dataviz)||||[Commercial](http://www.kendoui.com/purchase.aspx)||[jQuery 1.7](http://www.kendoui.com/documentation/javascript-dependencies.aspx)|[>=7](http://www.kendoui.com/get-kendo-ui.aspx)|yes|[here](http://www.kendoui.com/documentation/dataviz/chart/overview.aspx)|
+[JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT|||None|Supported||[here](http://thejit.org/docs)||
 [processing.js](http://processingjs.org/)|
-[Raphaël](http://raphaeljs.com/)|||||||||Designed for drawing vector graphics
-[toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1||||||Works great with processing.js.
+[Raphaël](http://raphaeljs.com/)||||||||||Designed for drawing vector graphics
+[toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1|||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|
 [Protovis](http://vis.stanford.edu/protovis/)|
-[d3.js](http://mbostock.github.com/d3/)|||||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
+[d3.js](http://mbostock.github.com/d3/)||||||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
 [Rickshaw](https://github.com/shutterstock/rickshaw)|
 [jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|
