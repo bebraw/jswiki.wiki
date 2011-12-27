@@ -4,3 +4,10 @@
 * [functools](https://github.com/azer/functools)
 * [Underscore.js](http://documentcloud.github.com/underscore/)
 * [sugarjs](http://sugarjs.com/)
+
+# Other
+
+* [Functional Programming in JavaScript](http://srirangan.net/2011-12-functional-programming-in-javascript)
+* [Functional Tools - Map, Filter and Reduce](http://nixtu.blogspot.com/2011/05/functional-tools-map-filter-and-reduce.html)
+* [Introduction to Functional Programming in JavaScript](http://www.slideshare.net/tmont/introduction-to-functional-programming-in-javascript) - Presentation slides.
+* [Eloquent JavaScript - Chapter 6: Functional Programming](http://eloquentjavascript.net/chapter6.html)
