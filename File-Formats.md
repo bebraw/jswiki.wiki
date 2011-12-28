@@ -13,4 +13,4 @@ JavaScript libraries related to different file types.
 * Audio: https://github.com/ofmlabs/projects
 * Java: https://github.com/notmasteryet/jvm-js
 
-In addition you might want to check out Google's [filer](https://github.com/ebidel/filer.js). It wraps [HTML5 Filesystem API](http://dev.w3.org/2009/dap/file-system/pub/FileSystem/).
+In addition you might want to check out [filer](https://github.com/ebidel/filer.js). It wraps [HTML5 Filesystem API](http://dev.w3.org/2009/dap/file-system/pub/FileSystem/). See also [this article](http://ericbidelman.tumblr.com/post/14866798359/introducing-filer-js).
