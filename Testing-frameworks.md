@@ -10,6 +10,7 @@
 * [testling](http://catonmat.net/blog/announcing-testling/) - Automated cross-browser solution
 * [BITE](http://code.google.com/p/bite-project/)
 * [Mocha](http://visionmedia.github.com/mocha/) - Supports both synchronous and asynchronous testing. Node and browser frontends.
+* [Buster](http://busterjs.org/)
 
 ## Unit Testing
 
