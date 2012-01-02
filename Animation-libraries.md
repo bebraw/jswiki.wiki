@@ -12,6 +12,10 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [Timeline.js](http://marcinignac.com/blog/timeline-js/)||||||Timeline.js is a compact JavaScript animation library with a GUI timeline for fast editing.
 [tween.js](https://github.com/sole/tween.js)||||||The tweening engine used in [three.js](https://github.com/mrdoob/three.js).
 
+## Applications
+
+* [HTML5VectorAnimator](https://github.com/feenr/HTML5VectorAnimator)
+
 ## Obsolete
 
 * [doodle.js](https://github.com/billyist/doodle-js). Apparently the user has vanished from GitHub altogether! There's a small [demo](http://www.suburban-glory.com/html5-experiments/doodle.php) available, though.
