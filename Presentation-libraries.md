@@ -4,3 +4,4 @@
 * [html5slides](http://code.google.com/p/html5slides/)
 * [Slider.js](http://greweb.fr/slider/)
 * [impress.js](https://github.com/bartaz/impress.js) - [Demo](http://bartaz.github.com/impress.js/)
+* [scrolldeck.js](http://johnpolacek.github.com/scrolldeck.js/)
