@@ -14,6 +14,7 @@
 * [[jsbin|http://jsbin.com/]]
 * [[Erbix|http://www.erbix.com/js/]]
 * [[Kodingen|http://kodingen.com/]]
+* [[tmpltr|http://rocktronica.github.com/tmpltr/]]
 
 ## Editors Supporting JavaScript
 
