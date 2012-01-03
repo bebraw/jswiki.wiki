@@ -61,7 +61,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Rosewood](http://rosewoodjs.blogspot.com/)|||2D|||[github](https://github.com/vonkow/Rosewood) |Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
 [RPG JS](http://rpgjs.com/)|
 [Sarien.net interpreter](http://www.sarien.net/source)||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
-[Spaceport](http://spaceport.io/home)|spaceport.js is 27K|Commercial|2D, Flash-like|yes, not publicly available|[API](http://docs.spaceport.io)||Supports multiple targets (iOS, Android, Flash, HTML5). Same API as ActionScript 3, hardware accelerated vector graphics automatically converted from Flash SWFs
+[Spaceport](http://spaceport.io/home)|spaceport.js is 30K|Commercial|2D, Flash-like|yes, not publicly available|[API](http://docs.spaceport.io)||Supports multiple targets (iOS, Android, Flash, HTML5). Same API as ActionScript 3, hardware accelerated vector graphics automatically converted from Flash SWFs
 [Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
 [Steppe](https://github.com/andrewjbaker/Steppe)|||2.5D||||Raycast landscape renderer, not full engine (yet). 2D canvas, no WebGL! Includes a PHP port for server-side rendering where the HTML5 canvas element isn't supported.
