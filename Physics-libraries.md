@@ -4,3 +4,4 @@
 * <https://github.com/supereggbert/JigLibJS> - port of JigLib to JS
 * <http://github.com/hapticdata/toxiclibsjs> - port of [Toxiclibs](http://toxiclibs.org)' VerletPhysics to JS
 * <https://github.com/kripken/ammo.js> - port of Bullet to JS
+* <https://github.com/Moerphy/Chipmunk.js> - port of [Chipmunk](http://chipmunk-physics.net) to JS
