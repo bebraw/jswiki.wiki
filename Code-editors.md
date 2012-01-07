@@ -15,6 +15,7 @@
 * [[Erbix|http://www.erbix.com/js/]]
 * [[Kodingen|http://kodingen.com/]]
 * [[tmpltr|http://rocktronica.github.com/tmpltr/]]
+* [[nide|http://coreh.github.com/nide/]] - A web-based IDE for Node.js, designed with simplicity and ease-of-use in mind.
 
 ## Editors Supporting JavaScript
 
