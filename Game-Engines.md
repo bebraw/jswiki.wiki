@@ -16,7 +16,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Crafty](http://craftyjs.com/)|8.7KB|GPL, MIT|||[API](http://craftyjs.com/api)|[github](https://github.com/louisstow/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Javascript Game Engine with CSS. Aimed for beginners
 [Diggy](https://github.com/lostdecade/diggy)||BSD||||[github](https://github.com/lostdecade/diggy) |DHTML-based, abandoned
-[Doodle-js](http://lamberta.org/doodle-js)|17k, gzipped|BSD|2D, Flash-like||[API](http://lamberta.org/doodle-js/doc/api/)|[github](https://github.com/billyist/doodle-js)|JavaScript animation library for Canvas. Features a scene graph and event handling. Easy to add to an existing page element where Flash no longer displays.
+[Doodle-js](http://lamberta.org/doodle-js)|17k, gzipped|BSD|2D, Flash-like|||[github](https://github.com/lamberta/doodle-js)|JavaScript animation library for Canvas. Features a scene graph and event handling. Easy to add to an existing page element where Flash no longer displays.
 [EaselJS](http://easeljs.com/)|575kb zipped|MIT|2D, Flash-like||[API](http://easeljs.com/docs/)|[github](https://github.com/gskinner/EaselJS)|Developed by Grant Skinner, retained graphics mode for canvas including a full, hierarchical display list.
 [Effect Games](http://www.effectgames.com/effect/)|||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
 [enchant.js](https://github.com/wise9/enchant.js)||GPL, MIT|
