@@ -18,6 +18,7 @@
 * [NBL.js](http://berklee.github.com/nbl/)
 * [Hydra.js](http://tcorral.github.com/Hydra.js/)
 * [includejs](https://github.com/jamon/includejs)
+* [yuno](https://github.com/WebReflection/yuno)
 
 ## AMD
 
