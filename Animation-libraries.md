@@ -3,6 +3,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [Burst](https://github.com/osteele/burst)||||||Canvas based. Supports SVGs, Blender3D objects, timelines, easing, command chaining and callbacks.
 [CAAT](https://github.com/hyperandroid/CAAT/)|||MIT|
 [CanvasScript3](https://github.com/arahaya/CanvasScript3)|||MIT|||Javascript sprite library for HTML5 Canvas similar to FLASH/ActionScript3.
+[Émile](https://github.com/madrobby/emile)|
 [Firmin](http://extralogical.net/projects/firmin/)||||||A JavaScript animation library using CSS transforms and transitions.
 [Janis](https://github.com/MikeMcTiernan/Janis)|
 [Kapi](http://jeremyckahn.github.com/kapi/)|||MIT|||A keyframe animation for the Canvas.
