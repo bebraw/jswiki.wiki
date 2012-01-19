@@ -65,7 +65,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
 [Steppe](https://github.com/andrewjbaker/Steppe)|||2.5D||||Raycast landscape renderer, not full engine (yet). 2D canvas, no WebGL! Includes a PHP port for server-side rendering where the HTML5 canvas element isn't supported.
-[Traffic Cone](http://github.com/j03m/trafficcone)||Modified MIT|2D-2.5D|||[github](http://github.com/j03m/trafficcone)|Traffic Cone is a 2D and isometric tile based game engine written for html5. It makes complex animations of sprites and tiles based worlds fairly simple. 
+[Traffic Cone](http://github.com/j03m/trafficcone)||MIT|2D-2.5D|||[github](http://github.com/j03m/trafficcone)|Traffic Cone is a 2D and isometric tile based game engine written for html5. It makes complex animations of sprites and tiles based worlds fairly simple. 
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||Platform|
 [TuteiJS](https://github.com/tutei/tuteijs)||MIT|2D|||[github](https://github.com/tutei/tuteijs) |Demos: 
 [Unity3D](http://unity3d.com/)||Commercial|3D||||JS backend
