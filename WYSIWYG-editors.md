@@ -3,3 +3,5 @@
 * [mfpEditor](https://github.com/mich-a/mfpEditor)
 * [Aloha Editor](http://aloha-editor.org)
 * [JWYSIWYG](https://github.com/akzhan/jwysiwyg)
+* [Create](http://createjs.org/)
+* [Mercury Editor](http://jejacks0n.github.com/mercury/)
