@@ -6,7 +6,6 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [Émile](https://github.com/madrobby/emile)|
 [Firmin](http://extralogical.net/projects/firmin/)||||||A JavaScript animation library using CSS transforms and transitions.
 [Janis](https://github.com/MikeMcTiernan/Janis)|
-[Kapi](http://jeremyckahn.github.com/kapi/)|||MIT|||A keyframe animation for the Canvas.
 [Keanu](https://github.com/wambotron/Keanu)||||||A micro-framework for animation on Canvas.
 [Rekapi](http://jeremyckahn.github.com/rekapi/)|||MIT|[View](https://github.com/jeremyckahn/rekapi/tree/master/tests)|[View](https://github.com/jeremyckahn/rekapi/tree/master/docs)|A rewritten and improved version of Kapi.  Supports both Canvas and DOM animation.
 [sprite.js](https://github.com/batiste/sprite.js)|||[View](https://github.com/batiste/sprite.js/blob/master/License)|||Created with goal of having common JS framework for desktop and web. [1](http://www.htmlgoodies.com/daily_news/article.php/417990)
