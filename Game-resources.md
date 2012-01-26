@@ -3,6 +3,7 @@
 * [Creating 2D Games with JavaScript & HTML5](http://googlecode.blogspot.com/2011/05/creating-2d-games-with-javascript-html5.html)
 * [Javascript Game Development - The Game Loop](http://nokarma.org/2010/02/02/javascript-game-development-the-game-loop/)
 * [Other JavaScript Engines](http://code.google.com/p/renderengine/wiki/OtherEngines). Listed in the Render Engine wiki.
+* [The Reality of HTML5 Game Development and making money from it](http://www.photonstorm.com/archives/2759/the-reality-of-html5-game-development-and-making-money-from-it)
 
 ## Videos
 
