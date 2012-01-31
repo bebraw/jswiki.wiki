@@ -5,6 +5,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [glfx.js](https://github.com/evanw/glfx.js)|||||||||Image effects using WebGL
 [IM.JS](http://tcorral.github.com/IM.js/)|||||||||Fast image comparison pixel to pixel
 [JS-ImageDiff](http://humblesoftware.github.com/js-imagediff/)|||||||||Diff between images
+[PaintbrushJS](https://github.com/mezzoblue/PaintbrushJS)|||||||||A lightweight browser-based image processing library
 [Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
 [Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
 [ube](https://github.com/ian-/ube)|
