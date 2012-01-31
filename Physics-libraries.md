@@ -5,6 +5,7 @@
 * <http://github.com/hapticdata/toxiclibsjs> - port of [Toxiclibs](http://toxiclibs.org)' VerletPhysics to JS
 * <https://github.com/kripken/ammo.js> - port of Bullet to JS
 * <https://github.com/Moerphy/Chipmunk.js> - port of [Chipmunk](http://chipmunk-physics.net) to JS
+* [Chipmunk-js](https://github.com/josephg/Chipmunk-js) - a more complete port of [Chipmunk](http://chipmunk-physics.net) to JS
 * <https://github.com/ChristophPacher/JavaScript-Physics-Library>
 
 ## Other
