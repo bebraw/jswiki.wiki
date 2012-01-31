@@ -4,7 +4,7 @@ JavaScript libraries related to different file types.
 * JPG: https://github.com/notmasteryet/jpgjs , http://www.syntensity.com/static/openjpeg.html
 * GIF: http://slbkbs.org/jsgif
 * BMP: https://github.com/devongovett/bmp.js
-* SVG: http://code.google.com/p/canvg
+* SVG: http://code.google.com/p/canvg, http://github.com/kangax/fabric.js
 * WebP: http://badassjs.com/post/1313384987/weppy , http://webpjs.appspot.com/
 * Flash: https://github.com/tobeytailor/gordon
 * PDF: https://github.com/mozilla/pdf.js
