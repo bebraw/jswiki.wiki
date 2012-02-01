@@ -1,6 +1,6 @@
 * [CKEditor](http://ckeditor.com/)
 * [TinyMCE](http://tinymce.moxiecode.com/)
-* [mfpEditor](https://github.com/mich-a/mfpEditor)
+* [mfpEditor](http://sourceforge.net/projects/mfpeditor/)
 * [Aloha Editor](http://aloha-editor.org)
 * [JWYSIWYG](https://github.com/akzhan/jwysiwyg)
 * [Create](http://createjs.org/)
