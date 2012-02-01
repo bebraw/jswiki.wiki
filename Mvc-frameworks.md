@@ -1,0 +1,18 @@
+* [Cappuccino](http://cappuccino.org/)
+* [SproutCore](http://www.sproutcore.com/)
+* [JavaScriptMVC](http://javascriptmvc.com/)
+* [Backbone.js](http://documentcloud.github.com/backbone/)
+* [eyeballs.js](https://github.com/paulca/eyeballs.js)
+* [PureMVC](http://puremvc.org/)
+* [Spine](http://maccman.github.com/spine/)
+* [Agility.js](http://agilityjs.com/)
+* [Choco](https://github.com/ahe/choco)
+* [Jamal](http://jamal-mvc.com/)
+* [TrimJunction](http://code.google.com/p/trimpath/wiki/TrimJunction)
+* [CorMVC](http://www.bennadel.com/projects/cormvc-jquery-framework.htm)
+* [Derby](http://derbyjs.com/) - Runs in both Node.js and browsers
+* [Serenade.js](https://github.com/elabs/serenade.js) - See also [Why Serenade?](http://elabs.se/blog/33-why-serenade)
+
+## Other
+
+See also [TodoMVC](https://github.com/addyosmani/todomvc).
