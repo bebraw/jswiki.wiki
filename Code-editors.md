@@ -27,7 +27,6 @@
 * [Komodo Edit](http://www.activestate.com/komodo-edit)
 * [Edit Rocket](http://www.editrocket.com/features/javascript_editor.html)
 * [Kompozer](http://www.kompozer.net/)
-* [Antechnius JavaScript Editor](http://www.c-point.com/)
 * [1st JavaScript Editor Pro](http://yaldex.com/)
 * [Sublime Text 2](http://www.sublimetext.com/) - Great support with Sublime and TextMate plug-ins
 
