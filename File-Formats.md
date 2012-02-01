@@ -11,6 +11,7 @@ JavaScript libraries related to different file types.
 * HTML: http://html2canvas.hertzen.com/
 * HTML: https://github.com/bgrins/DrawWindow
 * Audio: https://github.com/ofmlabs/projects
+* MP3: http://jsmad.org/
 * Java: https://github.com/notmasteryet/jvm-js
 * PSD: http://meltingice.github.com/psd.js/
 * ZIP: http://gildas-lormeau.github.com/zip.js/
