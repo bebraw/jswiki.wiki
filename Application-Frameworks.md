@@ -34,17 +34,6 @@
 
 * [Knockout](http://knockoutjs.com/)
 
-## Mobile device oriented frameworks
-
-* [EmbedJS](http://uxebu.github.com/embedjs/)
-* [jQuery Mobile](http://jquerymobile.com/)
-* [jQTouch](http://www.jqtouch.com/)
-* [Sencha Touch](http://www.sencha.com/products/touch/)
-* [unify](https://github.com/unify/unify)
-* [Zepto.js](http://zeptojs.com/)
-* [xui.js](http://xuijs.com/)
-* [DHTMLX Touch](http://dhtmlx.com/touch/)
-
 ## UI
 
 * [jQuery UI](http://jqueryui.com/)
