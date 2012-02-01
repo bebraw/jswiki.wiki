@@ -10,7 +10,7 @@
 * [keytrapjs](https://github.com/brendan/keytrapjs)
 * [Kees](https://github.com/dstokes/Kees)
 * [key-board-short-cuts](https://github.com/pantuza/key-board-short-cuts)
-* [Keyboard JS](http://robertwhurst.github.com/KeyboardJS/)
+* [KeyboardJS](http://robertwhurst.github.com/KeyboardJS/) - Build your app, I'll handle the keys.
 * [keycode.js](https://github.com/nostrademons/keycode.js)
 
 ## jQuery
