@@ -11,6 +11,7 @@ The following lists contain main categories of this site (sorted roughly based o
 ### Essentials
 
 * [[Application Frameworks]]
+* [[MVC Frameworks]]
 * [[ServerSide libraries]]
 * [[Testing frameworks]]
 * [[Templating engines]]
