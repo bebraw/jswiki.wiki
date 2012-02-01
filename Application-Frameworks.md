@@ -1,4 +1,5 @@
 * [jQuery](http://jquery.com/)
+* [dojotoolkit](http://dojotoolkit.org/)
 * [jquip](https://github.com/mythz/jquip) - jQuery in parts
 * [Sammy](http://code.quirkey.com/sammy/) - Built on top of jQuery
 * [Prototype](http://www.prototypejs.org/) - See also [script.aculo.us](http://script.aculo.us/)
