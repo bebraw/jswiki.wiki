@@ -21,7 +21,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [EaselJS](http://easeljs.com/)|575kb zipped|MIT|2D, Flash-like||[API](http://easeljs.com/docs/)|[github](https://github.com/gskinner/EaselJS)|Developed by Grant Skinner, retained graphics mode for canvas including a full, hierarchical display list.
 [Effect Games](http://www.effectgames.com/effect/)|||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
 [enchant.js](https://github.com/wise9/enchant.js)||GPL, MIT|
-[EntityJS](http://entityjs.com)|27kb|MIT|2D|no|[API](http://entityjs.com/api)|[github](https://github.com/bendangelo/entityjs)|Flexible javascript game engine utlizing entity-component design. Supports sprites, animation, collision, keyboard, mouse, math and more.
+[EntityJS](http://entityjs.com)|27kb|MIT|2D|yes|[API](http://entityjs.com/api)|[github](https://github.com/bendangelo/entityjs)|Flexible javascript game engine utlizing entity-component design. Supports sprites, animation, collision, keyboard, mouse, math and more.
 [Flax](http://flax.ie/category/flax-game-engine/)||Apache 2.0|||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [About](http://flax.ie/about/)
 [FlashJS](http://flashjs.com/)||Apache 2.0||||[github](https://github.com/PixelsCommander/FlashJS)|Uses Flash development model that is verified for years. Also good for everybody who knows Flash. [About](http://flashjs.com/)
 [FlixelJS](https://github.com/BillyWM/FlixelJS)||MIT|2D|||[github](https://github.com/BillyWM/FlixelJS) |[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0)
