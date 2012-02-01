@@ -29,6 +29,7 @@
 * [Kompozer](http://www.kompozer.net/)
 * [Antechnius JavaScript Editor](http://www.c-point.com/)
 * [1st JavaScript Editor Pro](http://yaldex.com/)
+* [Sublime Text 2](http://www.sublimetext.com/) - Great support with Sublime and TextMate plug-ins
 
 ## References
 
