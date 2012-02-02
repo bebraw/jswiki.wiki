@@ -13,3 +13,4 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Rickshaw](https://github.com/shutterstock/rickshaw)|
 [jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|
 [ico](http://alexyoung.github.com/ico/)|
+[flotr2](http://humblesoftware.com/flotr2/)|
