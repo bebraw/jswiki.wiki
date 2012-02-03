@@ -31,10 +31,6 @@
 * [scaleApp](https://github.com/flosse/scaleApp) - Uses [jQuery](http://jquery.com/). [Demo application](http://www.scaleapp.org/demo/fast/).
 * [OriginJS](https://github.com/RobertWHurst/OriginJS) - A very simple and flexible yet powerful client side router.
 
-## MVVM
-
-* [Knockout](http://knockoutjs.com/)
-
 ## DOM
 
 * [Bonzo](https://github.com/ded/bonzo)
