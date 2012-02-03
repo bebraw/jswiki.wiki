@@ -31,13 +31,6 @@
 * [scaleApp](https://github.com/flosse/scaleApp) - Uses [jQuery](http://jquery.com/). [Demo application](http://www.scaleapp.org/demo/fast/).
 * [OriginJS](https://github.com/RobertWHurst/OriginJS) - A very simple and flexible yet powerful client side router.
 
-## Toolkits
-
-* [Dojo](http://dojotoolkit.org/)
-* [fleegix.js](https://github.com/mde/fleegix-js-javascript-toolkit)
-* [JS Toolkit](https://github.com/ollym/toolkit)
-* [php.js](http://phpjs.org/)
-
 ## Obsolete
 
 * [Archetype](https://launchpad.net/archetype)
