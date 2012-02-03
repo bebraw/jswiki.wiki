@@ -13,6 +13,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Application Frameworks]]
 * [[Mobile Frameworks]]
 * [[MVC Frameworks]]
+* [[MVVM Frameworks]]
 * [[UI Libraries]]
 * [[ServerSide libraries]]
 * [[Testing frameworks]]
