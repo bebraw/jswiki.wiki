@@ -35,12 +35,6 @@
 
 * [Knockout](http://knockoutjs.com/)
 
-## UI
-
-* [jQuery UI](http://jqueryui.com/)
-* [Kendo UI](http://www.kendoui.com/) 
-* [UKI](http://ukijs.org/)
-
 ## DOM
 
 * [Bonzo](https://github.com/ded/bonzo)
