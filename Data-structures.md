@@ -5,3 +5,4 @@
 * [Queue.js](http://code.stephenmorley.org/javascript/queues/) - Simple, efficient queue.
 * [Prefixsearch.js](https://github.com/alexmic/prefix-search-js) - Trie-backed prefix search library.
 * [ES6 Harmony Collections Fast Polyfill](https://github.com/WebReflection/es6-collections)
+* [Buckets](https://github.com/mauriciosantos/buckets) - A complete, fully tested and documented data structure library written in pure JavaScript.
