@@ -14,7 +14,6 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Mobile Frameworks]]
 * [[MVC Frameworks]]
 * [[MVVM Frameworks]]
-* [[UI Libraries]]
 * [[ServerSide libraries]]
 * [[Testing frameworks]]
 * [[Templating engines]]
@@ -49,6 +48,7 @@ The following lists contain main categories of this site (sorted roughly based o
 
 ### UI
 
+* [[UI Libraries]]
 * [[Keyboard wrappers|Keyboard-wrappers]]
 * [[Notifications]]
 * [[Presentation libraries|Presentation-libraries]]
