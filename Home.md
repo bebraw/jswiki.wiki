@@ -18,6 +18,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[ServerSide libraries]]
 * [[Testing frameworks]]
 * [[Templating engines]]
+* [[Toolkits]]
 * [[Loaders]]
 
 ### Multimedia
