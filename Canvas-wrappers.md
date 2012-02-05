@@ -72,6 +72,7 @@ These applications use Canvas one way or another:
 * [Improving HTML5 Canvas Performance](http://www.html5rocks.com/en/tutorials/canvas/performance/)
 * [Calculated drop shadows in HTML5 canvas](http://hacks.mozilla.org/2011/08/calculated-drop-shadows-in-html5-canvas/)
 * [Understanding the HTML5 Canvas image security rules](http://simonsarris.com/blog/480-understanding-the-html5-canvas-image-security-rules)
+* [Canvas Cycle](http://www.effectgames.com/demos/canvascycle/) - Old Skool color cycling demo
 
 ## Other
 
