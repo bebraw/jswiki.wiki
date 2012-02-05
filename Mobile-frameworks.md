@@ -6,3 +6,4 @@
 * [Zepto.js](http://zeptojs.com/)
 * [xui.js](http://xuijs.com/)
 * [DHTMLX Touch](http://dhtmlx.com/touch/)
+* [Lungojs](http://www.lungojs.com/)
