@@ -7,3 +7,4 @@
 * [xui.js](http://xuijs.com/)
 * [DHTMLX Touch](http://dhtmlx.com/touch/)
 * [Lungojs](http://www.lungojs.com/)
+* [QuoJS](http://quojs.tapquo.com/)
