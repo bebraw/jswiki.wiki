@@ -3,14 +3,13 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [CamanJS](https://github.com/meltingice/CamanJS)|||||||||Basic filtering ops for Canvas
 [canvasfilters](https://github.com/kig/canvasfilters)|||||||||Image filters for ImageData objects
 [glfx.js](https://github.com/evanw/glfx.js)|||||||||Image effects using WebGL
-[fltrr](https://github.com/alexmic/filtrr)|||||||||Instagram-like effects
+[filtrr](https://github.com/alexmic/filtrr)|||||||||Instagram-like effects, [demo](http://alexmic.github.com/filtrr/)
 [IM.JS](http://tcorral.github.com/IM.js/)|||||||||Fast image comparison pixel to pixel
 [JS-ImageDiff](http://humblesoftware.github.com/js-imagediff/)|||||||||Diff between images
 [PaintbrushJS](https://github.com/mezzoblue/PaintbrushJS)|||||||||A lightweight browser-based image processing library
 [Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
 [Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
 [ube](https://github.com/ian-/ube)|
-[filtrr](https://github.com/alexmic/filtrr)|||||||||[Demo](http://alexmic.github.com/filtrr/)
 
 ## Demos & Applications
 
