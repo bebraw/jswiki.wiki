@@ -4,3 +4,4 @@
 * [Kendo UI](http://www.kendoui.com/) 
 * [UKI](http://ukijs.org/)
 * [UIKit](https://github.com/visionmedia/uikit)
+* [UIjet](https://github.com/ydaniv/uijet)
