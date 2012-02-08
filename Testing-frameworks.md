@@ -74,6 +74,10 @@
 
 * [jsassert](https://github.com/bebraw/jsassert) - Chaining assert.
 
+## Type Annotations
+
+* [TypedJS](http://typedjs.com/)
+
 ## Books
 
 * [Test-Driven JavaScript Development](http://tddjs.com/)
