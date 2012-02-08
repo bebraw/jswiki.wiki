@@ -4,4 +4,7 @@
 * [Aloha Editor](http://aloha-editor.org)
 * [JWYSIWYG](https://github.com/akzhan/jwysiwyg)
 * [Create](http://createjs.org/)
+* [Hallo](http://bergie.github.com/hallo/)
+* [WYMeditor](http://www.wymeditor.org/)
+* [jWysiwyg](http://akzhan.github.com/jwysiwyg/)
 * [Mercury Editor](http://jejacks0n.github.com/mercury/)
