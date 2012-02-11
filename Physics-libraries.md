@@ -18,3 +18,4 @@
 
 * <http://dev.opera.com/articles/view/blob-sallad-canvas-tag-and-javascrip/>
 * <http://cvslab.di.unipi.it/blogs/simula/>
+* <http://granular.cs.umu.se/browserphysics/>
