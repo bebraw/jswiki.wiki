@@ -8,3 +8,4 @@
 * [shower](https://github.com/pepelsbey/shower/) - [Demo](http://pepelsbey.github.com/shower/en.htm)
 * [scrolldeck.js](http://johnpolacek.github.com/scrolldeck.js/)
 * [presentr](http://jsantell.com/presentr/)
+* [landslide](https://github.com/adamzap/landslide)
