@@ -18,7 +18,7 @@
 * [[nide|http://coreh.github.com/nide/]] - A web-based IDE for Node.js, designed with simplicity and ease-of-use in mind.
 * [[rendur|http://rendur.com/]]
 
-## Editors Supporting JavaScript
+## Editors / Editor Plugins Supporting JavaScript
 
 * [JetBrains WebStorm](http://www.jetbrains.com/webstorm/)
 * [VWD Express](http://www.microsoft.com/express)
@@ -30,6 +30,8 @@
 * [Kompozer](http://www.kompozer.net/)
 * [1st JavaScript Editor Pro](http://yaldex.com/)
 * [Sublime Text 2](http://www.sublimetext.com/) - Great support with Sublime and TextMate plug-ins
+* [Vim](http://www.vim.org/) - Great support with the [vim-javascript](https://github.com/pangloss/vim-javascript) plugin
+* [Emacs](http://www.gnu.org/s/emacs) - Great support with [js2-mode](https://github.com/mooz/js2-mode)
 
 ## References
 
