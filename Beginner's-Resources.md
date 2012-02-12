@@ -30,3 +30,4 @@
 * [JavaScript Reddit: A place to learn JS catered towards people who can already program?](http://www.reddit.com/r/javascript/comments/kblnj/a_place_to_learn_js_catered_towards_people_who/)
 * [JavaScript Reddit: Books for learning JavaScript?](http://www.reddit.com/r/javascript/comments/kuz0j/books_for_learning_javascript/)
 * [JavaScript Reddit: I want to step up my JS game to the next level. Need resources.](http://www.reddit.com/r/javascript/comments/muhge/i_want_to_step_up_my_js_game_to_the_next_level/)
+* [JavaScript Reddit: Not knowing Javascript is holding me back in my development. What book or resource do you recommend?](http://www.reddit.com/r/javascript/comments/pl3x6/not_knowing_javascript_is_holding_me_back_in_my/)
