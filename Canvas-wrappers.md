@@ -65,6 +65,8 @@ These applications use Canvas one way or another:
 * [Generative Boids](http://tholman.com/experiments/html5/generative/01/)
 * [Walma](https://github.com/opinsys/walma) - Collaborative whiteboard. GPLv2+
 * [Picozu Editor](http://www.picozu.com/editor) - Online photo editor
+* [Pixlr Editor](http://pixlr.com/editor/)
+* [Pixlr O-Matic](http://pixlr.com/o-matic/)
 
 ## Resources
 
