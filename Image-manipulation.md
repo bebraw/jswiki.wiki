@@ -8,6 +8,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [JS-ImageDiff](http://humblesoftware.github.com/js-imagediff/)|||||||||Diff between images
 [PaintbrushJS](https://github.com/mezzoblue/PaintbrushJS)|||||||||A lightweight browser-based image processing library
 [Pixastic](http://www.pixastic.com/)|||||||||Basic image manipulation ops
+[Seriously.js](http://seriouslyjs.org)|||MIT|[View](https://github.com/brianchirls/Seriously.js/tree/master/test)|None|No|No|[View](https://github.com/brianchirls/Seriously.js/wiki)|Node-video effects and compositing for WebGL
 [Stackblur](http://www.quasimondo.com/StackBlurForCanvas/StackBlurDemo.html)|||||||||Fast implementation of blur for Canvas
 [ube](https://github.com/ian-/ube)|
 
