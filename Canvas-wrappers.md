@@ -83,3 +83,4 @@ These applications use Canvas one way or another:
 * [node-canvas](https://github.com/LearnBoost/node-canvas) - Implementation of Canvas in Node.
 * [$.getImageData](http://www.maxnov.com/getimagedata/)
 * [js-imagediff](https://github.com/HumbleSoftware/js-imagediff)
+* [escapes.js](http://atdt.github.com/escapes.js/) - Renders ANSI art
