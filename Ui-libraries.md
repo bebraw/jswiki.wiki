@@ -11,3 +11,4 @@
 ## Individual Components
 
 * [spin.js](http://fgnass.github.com/spin.js/)
+* [VisualSearch](http://documentcloud.github.com/visualsearch/)
