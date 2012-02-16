@@ -68,6 +68,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[HTML5 Cross Browser Polyfills|https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
 * [[Math libraries]]
 * [[ECMAScript language tools|http://clausreinke.github.com/js-tools/resources.html]]
+* [[Routing]]
 
 ## Applications
 
