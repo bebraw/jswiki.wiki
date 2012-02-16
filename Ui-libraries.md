@@ -12,5 +12,5 @@
 
 * [Chosen](http://harvesthq.github.com/chosen/)
 * [spin.js](http://fgnass.github.com/spin.js/)
-* [TinyCon](http://tommoor.github.com/tinycon/)
+* [Tinycon](http://tommoor.github.com/tinycon/)
 * [VisualSearch.js](http://documentcloud.github.com/visualsearch/)
