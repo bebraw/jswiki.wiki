@@ -31,6 +31,10 @@
 * [scaleApp](https://github.com/flosse/scaleApp) - Uses [jQuery](http://jquery.com/). [Demo application](http://www.scaleapp.org/demo/fast/).
 * [OriginJS](https://github.com/RobertWHurst/OriginJS) - A very simple and flexible yet powerful client side router.
 
+## Other
+
+* [AmplifyJS](http://amplifyjs.com/) - a set of components designed to solve common web application problems with a simplistic API
+
 ## Obsolete
 
 * [Archetype](https://launchpad.net/archetype)
