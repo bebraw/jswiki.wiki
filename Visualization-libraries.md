@@ -16,3 +16,4 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [flotr2](http://humblesoftware.com/flotr2/)|
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
+[gRaphaël](http://g.raphaeljs.com/)|
