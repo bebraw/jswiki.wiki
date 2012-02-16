@@ -5,6 +5,7 @@
 * [timezone-js](https://github.com/mde/timezone-js)
 * [XDate](http://arshaw.com/xdate/)
 * [Pretty Date](http://ejohn.org/blog/javascript-pretty-date/)
+* [cromagjs](https://github.com/JerrySievert/cromagjs)
 
 ## Other
 
