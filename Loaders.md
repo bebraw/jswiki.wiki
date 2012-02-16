@@ -19,6 +19,7 @@
 * [Hydra.js](http://tcorral.github.com/Hydra.js/)
 * [includejs](https://github.com/jamon/includejs)
 * [yuno](https://github.com/WebReflection/yuno)
+* [wreq](https://github.com/substack/wreq)
 
 ## AMD
 
