@@ -10,5 +10,6 @@
 
 ## Individual Components
 
+* [Chosen](http://harvesthq.github.com/chosen/)
 * [spin.js](http://fgnass.github.com/spin.js/)
-* [VisualSearch](http://documentcloud.github.com/visualsearch/)
+* [VisualSearch.js](http://documentcloud.github.com/visualsearch/)
