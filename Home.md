@@ -31,7 +31,7 @@ The following lists contain main categories of this site (sorted roughly based o
 #### Graphics
 
 * [[Canvas Wrappers]]
-* [[3d]]
+* [[WebGL]]
 * [[Image manipulation]]
 * [[Visualization libraries]]
 * [[SVG libraries]]
