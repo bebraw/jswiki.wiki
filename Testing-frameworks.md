@@ -29,6 +29,8 @@
 * [J3Unit](http://j3unit.sourceforge.net/)
 * [JSNUnit](http://www.valleyhighlands.com/testingframeworks/JSNUnit/)
 
+See also [Wikipedia](http://en.wikipedia.org/wiki/List_of_unit_testing_frameworks#JavaScript).
+
 ## Test Runners
 
 * [Chutzpah](http://chutzpah.codeplex.com/)
