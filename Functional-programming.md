@@ -11,3 +11,4 @@
 * [Functional Tools - Map, Filter and Reduce](http://nixtu.blogspot.com/2011/05/functional-tools-map-filter-and-reduce.html)
 * [Introduction to Functional Programming in JavaScript](http://www.slideshare.net/tmont/introduction-to-functional-programming-in-javascript) - Presentation slides.
 * [Eloquent JavaScript - Chapter 6: Functional Programming](http://eloquentjavascript.net/chapter6.html)
+* [Functional JavaScript Presentation](http://vimeo.com/35694483) - [Slides](http://functional-javascript.heroku.com/)
