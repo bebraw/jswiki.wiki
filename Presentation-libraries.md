@@ -9,3 +9,4 @@
 * [scrolldeck.js](http://johnpolacek.github.com/scrolldeck.js/)
 * [presentr](http://jsantell.com/presentr/)
 * [landslide](https://github.com/adamzap/landslide)
+* [showoff](https://github.com/schacon/showoff)
