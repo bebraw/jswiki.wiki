@@ -6,3 +6,4 @@ This page should contain good examples of HTML5 applications for inspiration. Fe
 * [Pinelo](http://apps.facebook.com/pineloapp/) - Facebook Procedural Drawing App.
 * [Recursion Toy](https://github.com/soulwire/Recursion-Toy)
 * [Automatoon](http://www.automatoon.com/) - Animation app.
+* [Grooveshark](http://grooveshark.com/) - Music search and stream service
