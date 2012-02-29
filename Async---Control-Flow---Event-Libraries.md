@@ -11,6 +11,7 @@
 * [TameJS](http://tamejs.org/)
 * [Resistance](https://github.com/jgallen23/resistance)
 * [bean](https://github.com/fat/bean)
+* [LucidJS](https://github.com/RobertWHurst/LucidJS) - Decouple components, make them lucid.
 
 ## Info
 List originally compiled from the following thread on: [DailyJS](http://dailyjs.com/2011/11/14/popular-control-flow/)
