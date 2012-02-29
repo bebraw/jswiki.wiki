@@ -8,6 +8,7 @@
 * [trycatch](https://github.com/crabdude/trycatch)
 * [NodeJS Twisted Deferreds](https://github.com/my8bird/nodejs-twisted-deferreds)
 * [q](https://github.com/kriskowal/q)
+* [deferred](https://github.com/medikoo/deferred)
 * [TameJS](http://tamejs.org/)
 * [Resistance](https://github.com/jgallen23/resistance)
 * [bean](https://github.com/fat/bean)
