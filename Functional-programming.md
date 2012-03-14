@@ -4,6 +4,7 @@
 * [functools](https://github.com/azer/functools)
 * [Underscore.js](http://documentcloud.github.com/underscore/)
 * [sugarjs](http://sugarjs.com/)
+* [Fanta.js](http://github.com/yuanyan/fanta)
 
 # Other
 
