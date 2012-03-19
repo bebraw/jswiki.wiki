@@ -57,7 +57,7 @@ The following lists contain main categories of this site (sorted roughly based o
 
 ### Utilities
 
-* [[Async / Control Flow / Event|https://github.com/bebraw/jswiki/wiki/Async---Control-Flow---Event-Libraries]]
+* [[Async / Control Flow / Event|Async---Control-Flow---Event-Libraries]]
 * [[Class System]]
 * [[Code protection|Code-protection]]
 * [[Compilers and Parsers|https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS]]
