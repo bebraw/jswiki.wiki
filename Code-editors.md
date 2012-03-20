@@ -18,6 +18,7 @@
 * [[nide|http://coreh.github.com/nide/]] - A web-based IDE for Node.js, designed with simplicity and ease-of-use in mind.
 * [[rendur|http://rendur.com/]]
 * [[Plunker|http://plunker.no.de/edit]]
+* [[CodeBook|http://danielchasehooper.github.com/CodeBook/]]
 
 ## Editors / Editor Plugins Supporting JavaScript
 
