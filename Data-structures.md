@@ -7,3 +7,4 @@
 * [ES6 Harmony Collections Fast Polyfill](https://github.com/WebReflection/es6-collections)
 * [Buckets](https://github.com/mauriciosantos/buckets) - A complete, fully tested and documented data structure library written in pure JavaScript.
 * [dict](https://github.com/DomenicDenicola/dict) - Easy but safe string-keyed store
+* [bloomfilters](https://github.com/dsummersl/bloomfilters) - Several bloom filter implementations, and an implementation of the CONCISE bitmap.
