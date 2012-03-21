@@ -8,3 +8,4 @@
 * [Buckets](https://github.com/mauriciosantos/buckets) - A complete, fully tested and documented data structure library written in pure JavaScript.
 * [dict](https://github.com/DomenicDenicola/dict) - Easy but safe string-keyed store
 * [bloomfilters](https://github.com/dsummersl/bloomfilters) - Several bloom filter implementations, and an implementation of the CONCISE bitmap.
+* [Google Closure Structures](http://closure-library.googlecode.com/svn/docs/namespace_goog_structs.html)
