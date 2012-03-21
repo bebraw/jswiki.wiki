@@ -3,6 +3,7 @@
 * [mustache.js](https://github.com/janl/mustache.js)
 * [EJS](http://embeddedjs.com/)
 * [Underscore.js](http://documentcloud.github.com/underscore/#template)
+* [Jade](http://github.com/visionmedia/jade)
 
 ## Other
 
