@@ -6,6 +6,7 @@ JavaScript libraries related to different file types.
 * GIF: http://slbkbs.org/jsgif
 * EPUB: https://github.com/augustl/js-epub
 * HTML: http://html2canvas.hertzen.com/ , https://github.com/bgrins/DrawWindow
+* H.264: https://github.com/mbebenita/Broadway
 * Java: https://github.com/notmasteryet/jvm-js, https://github.com/nzakas/props2js (.properties files only)
 * JPEG: https://github.com/notmasteryet/jpgjs , http://www.syntensity.com/static/openjpeg.html
 * MP3: http://jsmad.org/
