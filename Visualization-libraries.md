@@ -18,3 +18,4 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
 [gRaphaël](http://g.raphaeljs.com/)|
 [sigma.js](http://sigmajs.org/)|
+[Envision.js](http://www.humblesoftware.com/envision)|
