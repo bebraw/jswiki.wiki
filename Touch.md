@@ -45,4 +45,5 @@ _Note: these could use some categorization and better detail_
 # touch specific components
 
 * [Swipe JS](http://swipejs.com/) - carousel (aka slider) component that is touch friendly
+* [Swiper](http://www.idangero.us/sliders/swiper/) - mobile touch slider with hardware accelerated transitions
 * [jQuery Mobile Pagination](https://github.com/filamentgroup/jqm-pagination) - touch-drag pagination between separate HTML documents or jQuery Mobile "pages"
