@@ -9,13 +9,13 @@ _Note: these could use some categorization and better detail_
 * [jquery.doubletap](https://github.com/technoweenie/jquery.doubletap) - Custom touch events for jQuery. [Demo](http://techno-weenie.net/jquery.doubletap/).
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
 * [WKTouch](https://github.com/alexgibson/WKTouch) - Hardware accelerated multi-touch drag, scale and rotate plugin for Mobile Webkit.
-* [Hammer.js](http://eightmedia.github.com/hammer.js/) - A 2kb javascript library (only) for multi-touch gestures: Tap, Drag, Pinch, Hold
+* [Hammer.js](http://eightmedia.github.com/hammer.js/) - A javascript library (only 2kb, but depends on jquery) for multi-touch gestures: Tap, Drag, Pinch, Hold
 * http://jgestures.codeplex.com/
 * http://labs.skinkers.com/touchSwipe/
 * https://github.com/max-power/swipeslide
 * [MagicTouch.js](https://github.com/borismus/MagicTouch) - Standards-compatible touch event polyfill to map trackpad touches to touch events. Uses NPAPI plugin.
 * [Touchable](https://github.com/dotmaster/Touchable-jQuery-Plugin) - Unifies touch and mouse events
-* [Touchy](https://github.com/jairajs89/Touchy.js?utm_source=javascriptweekly) - Lightweight multi-touch, models individual fingers
+* [Touchy](https://github.com/jairajs89/Touchy.js?utm_source=javascriptweekly) - Lightweight (no dependencies) multi-touch, models individual fingers
 * [thumbsjs](http://mwbrooks.github.com/thumbs.js) - from the PhoneGap team. Heavily tested on many devices. Mature.
 * [YUI 3 touch abstraction](http://yuilibrary.com/yui/docs/event/touch.html) - support for subscribing to native touch and gesture events
 * [jQuery Mobile vmouse](https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.vmouse.js) - from the jQuery Mobile team. Supports normalized handling of mouse and touch events under one event convention: vclick, vmousedown, vmouseup, vmousemove, etc.
