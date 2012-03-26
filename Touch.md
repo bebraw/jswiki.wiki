@@ -40,6 +40,7 @@ _Note: these could use some categorization and better detail_
 * [AntiScroll](http://iwantaneff.in/repo/plugins/droid-touch/antiscroll/)
 * [Droid Scroll Emulation](http://iwantaneff.in/repo/plugins/droid-touch/droid.scroll/)
 * [jQuery Overscroll](http://iwantaneff.in/repo/plugins/droid-touch/droid.overscroll/)
+* [Zynga Scroller](http://zynga.github.com/scroller/)
 
 # debugging
 
