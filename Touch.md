@@ -19,6 +19,7 @@ _Note: these could use some categorization and better detail_
 * [thumbsjs](http://mwbrooks.github.com/thumbs.js) - from the PhoneGap team. Heavily tested on many devices. Mature.
 * [YUI 3 touch abstraction](http://yuilibrary.com/yui/docs/event/touch.html) - support for subscribing to native touch and gesture events
 * [jQuery Mobile vmouse](https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.vmouse.js) - from the jQuery Mobile team. Supports normalized handling of mouse and touch events under one event convention: vclick, vmousedown, vmouseup, vmousemove, etc.
+* [interact](https://github.com/DamonOehlman/interact) - abstracted mouse and touch events into generic pointer events.  Uses [eve](https://github.com/DmitryBaranovskiy/eve) under the hood.
 
 # gestures
 
