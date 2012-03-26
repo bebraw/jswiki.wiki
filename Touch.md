@@ -20,6 +20,7 @@ _Note: these could use some categorization and better detail_
 * [YUI 3 touch abstraction](http://yuilibrary.com/yui/docs/event/touch.html) - support for subscribing to native touch and gesture events
 * [jQuery Mobile vmouse](https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.vmouse.js) - from the jQuery Mobile team. Supports normalized handling of mouse and touch events under one event convention: vclick, vmousedown, vmouseup, vmousemove, etc.
 * [interact](https://github.com/DamonOehlman/interact) - abstracted mouse and touch events into generic pointer events.  Uses [eve](https://github.com/DmitryBaranovskiy/eve) under the hood.
+* [tap.js](https://github.com/alexgibson/tap.js) - A lightweight 'tap' event JavaScript plugin for mobile browsers (no dependencies)
 
 # gestures
 
@@ -47,3 +48,4 @@ _Note: these could use some categorization and better detail_
 * [Swipe JS](http://swipejs.com/) - carousel (aka slider) component that is touch friendly
 * [Swiper](http://www.idangero.us/sliders/swiper/) - mobile touch slider with hardware accelerated transitions
 * [jQuery Mobile Pagination](https://github.com/filamentgroup/jqm-pagination) - touch-drag pagination between separate HTML documents or jQuery Mobile "pages"
+* [wkslider](https://github.com/alexgibson/WKSlider) - A touch–optimised UI range slider JavaScript plugin (no dependencies)
