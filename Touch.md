@@ -15,7 +15,7 @@ _Note: these could use some categorization and better detail_
 * https://github.com/max-power/swipeslide
 * [MagicTouch.js](https://github.com/borismus/MagicTouch) - Standards-compatible touch event polyfill to map trackpad touches to touch events. Uses NPAPI plugin.
 * [Touchable](https://github.com/dotmaster/Touchable-jQuery-Plugin) - Unifies touch and mouse events
-
+* [Touchy](https://github.com/jairajs89/Touchy.js?utm_source=javascriptweekly) - Lightweight multi-touch, models individual fingers
 
 # gestures
 
