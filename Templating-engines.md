@@ -4,6 +4,7 @@
 * [EJS](http://embeddedjs.com/)
 * [Underscore.js](http://documentcloud.github.com/underscore/#template)
 * [Jade](http://github.com/visionmedia/jade)
+* [eco](http://github.com/sstephenson/eco)
 
 ## Other
 
