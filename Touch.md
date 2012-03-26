@@ -20,6 +20,7 @@ _Note: these could use some categorization and better detail_
 
 # gestures
 
+* [Ember-Touch](https://github.com/emberjs-addons/sproutcore-touch/) - A lightweight library for building and using touch gestures with Ember Applications.
 * [Jester](https://github.com/plainview/Jester) - Easy JavaScript gesture recognition for iPhone and iPad.
 * [Mobile-Web-based-Gesture-Recognition](https://github.com/taitems/Mobile-Web-based-Gesture-Recognition) - Based on [Dollar](http://depts.washington.edu/aimgroup/proj/dollar/). [Demo](http://taitems.github.com/Mobile-Web-based-Gesture-Recognition/).
 
