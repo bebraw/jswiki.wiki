@@ -17,6 +17,7 @@ _Note: these could use some categorization and better detail_
 * [Touchable](https://github.com/dotmaster/Touchable-jQuery-Plugin) - Unifies touch and mouse events
 * [Touchy](https://github.com/jairajs89/Touchy.js?utm_source=javascriptweekly) - Lightweight multi-touch, models individual fingers
 * [thumbsjs](http://mwbrooks.github.com/thumbs.js) - from the PhoneGap team. Heavily tested on many devices. Mature.
+* [YUI 3](http://http://yuilibrary.com/) - support for subscribing to native touch and gesture events
 
 # gestures
 
