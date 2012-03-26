@@ -9,7 +9,7 @@ _Note: these could use some categorization and better detail_
 * [jquery.doubletap](https://github.com/technoweenie/jquery.doubletap) - Custom touch events for jQuery. [Demo](http://techno-weenie.net/jquery.doubletap/).
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
 * [WKTouch](https://github.com/alexgibson/WKTouch) - Hardware accelerated multi-touch drag, scale and rotate plugin for Mobile Webkit.
-* [Hammer.js](http://eightmedia.github.com/hammer.js/) - A javascript library for multi-touch gestures
+* [Hammer.js](http://eightmedia.github.com/hammer.js/) - A 2kb javascript library (only) for multi-touch gestures: Tap, Drag, Pinch, Hold
 * http://jgestures.codeplex.com/
 * http://labs.skinkers.com/touchSwipe/
 * https://github.com/max-power/swipeslide
