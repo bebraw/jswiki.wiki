@@ -18,6 +18,7 @@ _Note: these could use some categorization and better detail_
 * [Touchy](https://github.com/jairajs89/Touchy.js?utm_source=javascriptweekly) - Lightweight multi-touch, models individual fingers
 * [thumbsjs](http://mwbrooks.github.com/thumbs.js) - from the PhoneGap team. Heavily tested on many devices. Mature.
 * [YUI 3 touch abstraction](http://yuilibrary.com/yui/docs/event/touch.html) - support for subscribing to native touch and gesture events
+* [jQuery Mobile vmouse](https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.vmouse.js) - from the jQuery Mobile team. Supports normalized handling of mouse and touch events under one event convention: vclick, vmousedown, vmouseup, vmousemove, etc.
 
 # gestures
 
@@ -30,6 +31,7 @@ _Note: these could use some categorization and better detail_
 * [TouchScroll](http://uxebu.com/blog/2010/04/27/touchscroll-a-scrolling-layer-for-webkit-mobile/)
 * [iScroll](http://cubiq.org/iscroll-4)
 * [Scrollability](http://joehewitt.github.com/scrollability/)
+* [Overthrow](https://github.com/scottjehl/Overthrow)
 
 # debugging
 
@@ -39,3 +41,4 @@ _Note: these could use some categorization and better detail_
 # touch specific components
 
 * [Swipe JS](http://swipejs.com/) - carousel (aka slider) component that is touch friendly
+* [jQuery Mobile Pagination](https://github.com/filamentgroup/jqm-pagination) - touch-drag pagination between separate HTML documents or jQuery Mobile "pages"
