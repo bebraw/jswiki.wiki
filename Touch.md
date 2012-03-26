@@ -22,6 +22,12 @@ _Note: these could use some categorization and better detail_
 * [Jester](https://github.com/plainview/Jester) - Easy JavaScript gesture recognition for iPhone and iPad.
 * [Mobile-Web-based-Gesture-Recognition](https://github.com/taitems/Mobile-Web-based-Gesture-Recognition) - Based on [Dollar](http://depts.washington.edu/aimgroup/proj/dollar/). [Demo](http://taitems.github.com/Mobile-Web-based-Gesture-Recognition/).
 
+# scrolling
+
+* [TouchScroll](http://uxebu.com/blog/2010/04/27/touchscroll-a-scrolling-layer-for-webkit-mobile/)
+* [iScroll](http://cubiq.org/iscroll-4)
+* [Scrollability](http://joehewitt.github.com/scrollability/)
+
 # debugging
 
 * [phantom limb](http://www.vodori.com/blog/phantom-limb.html) - make desktop browsers simulate touch events. with a big hand
