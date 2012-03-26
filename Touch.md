@@ -33,6 +33,9 @@ _Note: these could use some categorization and better detail_
 * [iScroll](http://cubiq.org/iscroll-4)
 * [Scrollability](http://joehewitt.github.com/scrollability/)
 * [Overthrow](https://github.com/scottjehl/Overthrow)
+* [AntiScroll](http://iwantaneff.in/repo/plugins/droid-touch/antiscroll/)
+* [Droid Scroll Emulation](http://iwantaneff.in/repo/plugins/droid-touch/droid.scroll/)
+* [jQuery Overscroll](http://iwantaneff.in/repo/plugins/droid-touch/droid.overscroll/)
 
 # debugging
 
