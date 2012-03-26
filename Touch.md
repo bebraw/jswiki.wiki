@@ -1,3 +1,7 @@
+Javascript libraries for dealing with touch events, multitouch, normalizing across the Webkit/IE touch models, and all that jazz.
+
+<hr>
+
 _Note: these could use some categorization and better detail_
 
 ## touch event stuff
