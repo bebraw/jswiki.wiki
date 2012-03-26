@@ -23,6 +23,7 @@ _Note: these could use some categorization and better detail_
 * [tap.js](https://github.com/alexgibson/tap.js) - A lightweight 'tap' event JavaScript plugin for mobile browsers (no dependencies)
 * [tappable](https://github.com/cheeaun/tappable) - A simple, standalone library to invoke the tap event for touch-friendly web browsers.
 * [jsTouchLayer](https://github.com/andyjamesdavies/jsTouchLayer) - A javascript based touch events library, agnostic of any javascript libraries.
+* [dojo/touch](http://dojotoolkit.org/reference-guide/1.7/dojo/touch.html) - Dojo detection functions for touch events
 
 # gestures
 
@@ -30,6 +31,7 @@ _Note: these could use some categorization and better detail_
 * [Jester](https://github.com/plainview/Jester) - Easy JavaScript gesture recognition for iPhone and iPad.
 * [Mobile-Web-based-Gesture-Recognition](https://github.com/taitems/Mobile-Web-based-Gesture-Recognition) - Based on [Dollar](http://depts.washington.edu/aimgroup/proj/dollar/). [Demo](http://taitems.github.com/Mobile-Web-based-Gesture-Recognition/).
 * [shake.js](https://github.com/alexgibson/shake.js) - A custom 'shake' event plugin for mobile web browsers using device accelerometer. (Okay, not strictly touch, but it does require you to use your hand :P)
+* [dojox/gesture](http://dojotoolkit.org/reference-guide/1.7/dojox/gesture.html) - Dojo detection functions for gesture events
 
 # scrolling
 
