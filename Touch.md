@@ -5,3 +5,7 @@
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
 * [WKTouch](https://github.com/alexgibson/WKTouch) - Hardware accelerated multi-touch drag, scale and rotate plugin for Mobile Webkit.
 * [Hammer.js](http://eightmedia.github.com/hammer.js/) - A javascript library for multi-touch gestures
+
+* http://jgestures.codeplex.com/
+* http://labs.skinkers.com/touchSwipe/
+* https://github.com/max-power/swipeslide
