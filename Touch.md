@@ -26,3 +26,7 @@ _Note: these could use some categorization and better detail_
 
 * [phantom limb](http://www.vodori.com/blog/phantom-limb.html) - make desktop browsers simulate touch events. with a big hand
 * [touche](https://github.com/davidcalhoun/touche)
+
+# touch specific components
+
+* [Swipe JS](http://swipejs.com/) - carousel (aka slider) component that is touch friendly
