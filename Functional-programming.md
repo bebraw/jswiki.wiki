@@ -5,6 +5,7 @@
 * [Underscore.js](http://documentcloud.github.com/underscore/)
 * [sugarjs](http://sugarjs.com/)
 * [Fanta.js](http://github.com/yuanyan/fanta)
+* [Haskell Functions for JavaScript](http://demos.flesler.com/HS/)
 
 # Other
 
