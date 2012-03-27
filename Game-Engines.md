@@ -66,7 +66,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Spaceport](http://spaceport.io/home)|spaceport.js is 30K|Commercial|2D, Flash-like|yes, not publicly available|[API](http://docs.spaceport.io)||Supports multiple targets (iOS, Android, Flash, HTML5). Same API as ActionScript 3, hardware accelerated vector graphics automatically converted from Flash SWFs
 [Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
-[Sprite.js](https://github.com/batiste/sprite.js)|23K|BSD|2D|HTML5 Game framework|[API](http://readthedocs.org/docs/spritejs/en/latest/)|[github] (https://github.com/batiste/sprite.js)
+[Sprite.js](https://github.com/batiste/sprite.js)|23K|BSD|2D|HTML5 Game framework|[API](http://readthedocs.org/docs/spritejs/en/latest/)|[github](https://github.com/batiste/sprite.js)
 [Steppe](https://github.com/andrewjbaker/Steppe)|||2.5D||||Raycast landscape renderer, not full engine (yet). 2D canvas, no WebGL! Includes a PHP port for server-side rendering where the HTML5 canvas element isn't supported.
 [Traffic Cone](http://github.com/j03m/trafficcone)||MIT|2D-2.5D|||[github](http://github.com/j03m/trafficcone)|Traffic Cone is a 2D and isometric tile based game engine written for html5. It makes complex animations of sprites and tiles based worlds fairly simple. 
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||Platform|
