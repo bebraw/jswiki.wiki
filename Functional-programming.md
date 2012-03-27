@@ -14,3 +14,4 @@
 * [Introduction to Functional Programming in JavaScript](http://www.slideshare.net/tmont/introduction-to-functional-programming-in-javascript) - Presentation slides.
 * [Eloquent JavaScript - Chapter 6: Functional Programming](http://eloquentjavascript.net/chapter6.html)
 * [Functional JavaScript Presentation](http://vimeo.com/35694483) - [Slides](http://functional-javascript.heroku.com/)
+* [Translation from Haskell to JavaScript of selected portions of the best introduction to monads I’ve ever read](http://blog.jcoglan.com/2011/03/05/translation-from-haskell-to-javascript-of-selected-portions-of-the-best-introduction-to-monads-ive-ever-read/)
