@@ -5,6 +5,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 _Note: these could use some categorization and better detail_
 
 ## touch event stuff
+* [Touchy](https://github.com/HotStudio/touchy) - Highly configurable jQuery plugin. Exposes event data (velocity, etc) for longpress, drag, pinch, rotate, swipe. Example use cases: prevent conflict between drag and swipe; get pinch abstracted across Android and iOS; create a [single finger rotation](http://hotstudio.github.com/touchy/examples/wheel.html). 
 * [mootools-mobile](https://github.com/cpojer/mootools-mobile) - Wraps click handlers with touch and provides some custom events.
 * [jquery.doubletap](https://github.com/technoweenie/jquery.doubletap) - Custom touch events for jQuery. [Demo](http://techno-weenie.net/jquery.doubletap/).
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
