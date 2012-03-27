@@ -60,3 +60,6 @@ _Note: these could use some categorization and better detail_
 * [Swiper](http://www.idangero.us/sliders/swiper/) - mobile touch slider with hardware accelerated transitions
 * [jQuery Mobile Pagination](https://github.com/filamentgroup/jqm-pagination) - touch-drag pagination between separate HTML documents or jQuery Mobile "pages"
 * [wkslider](https://github.com/alexgibson/WKSlider) - A touch–optimised UI range slider JavaScript plugin (no dependencies)
+
+# multimedia (videos, tutorials, etc.)
+* [Video: "Creating Responsive HTML5 Touch Interfaces" (Stephen Woods, Flickr)](http://www.yuiblog.com/blog/2012/02/23/video-stephen-woods-html5-touch/)
