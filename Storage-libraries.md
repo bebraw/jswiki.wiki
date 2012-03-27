@@ -10,3 +10,4 @@ These libraries allow you to persist data across browser sessions. Usually they 
 * [TaffyDB](http://taffydb.com/)
 * [meelo-store](http://rudasn.github.com/meelo-store/)
 * [Gazel](http://gazeljs.org/)
+* [PouchDB](https://github.com/mikeal/pouchdb) - Portable implementation of CouchDB
