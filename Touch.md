@@ -45,6 +45,10 @@ _Note: these could use some categorization and better detail_
 * [jQuery Overscroll](http://iwantaneff.in/repo/plugins/droid-touch/droid.overscroll/)
 * [Zynga Scroller](http://zynga.github.com/scroller/)
 
+# speeding up click events
+* [FastButton](http://code.google.com/mobile/articles/fast_buttons.html)
+* [energize.js](https://github.com/davidcalhoun/energize.js)
+
 # debugging
 
 * [phantom limb](http://www.vodori.com/blog/phantom-limb.html) - make desktop browsers simulate touch events. with a big hand
