@@ -6,9 +6,7 @@ In addition to this site, you might want to check out [jsgamewiki](https://githu
 
 The following lists contain main categories of this site (sorted roughly based on page quality):
 
-## Libraries
-
-### Essentials
+## Essentials
 
 * [[Application Frameworks]]
 * [[Mobile Frameworks]]
@@ -20,7 +18,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Toolkits]]
 * [[Loaders]]
 
-### Multimedia
+## Multimedia
 
 * [[Game Engines]]
 * [[Physics libraries]]
@@ -28,7 +26,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Audio libraries]]
 * [[Scene graphs]]
 
-#### Graphics
+## Graphics
 
 * [[Canvas Wrappers]]
 * [[WebGL]]
@@ -38,7 +36,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Color libraries]]
 * [[Mapping libraries]]
 
-### Data
+## Data
 
 * [[Data structures]]
 * [[Date libraries]]
@@ -46,7 +44,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Storage libraries|Storage-libraries]]
 * [[Strings]]
 
-### UI
+## UI
 
 * [[UI Libraries]]
 * [[Keyboard wrappers|Keyboard-wrappers]]
@@ -55,7 +53,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Timing]]
 * [[Touch]]
 
-### Utilities
+## Utilities
 
 * [[Async / Control Flow / Event|Async---Control-Flow---Event-Libraries]]
 * [[Class System]]
