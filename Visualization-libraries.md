@@ -13,9 +13,9 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Rickshaw](https://github.com/shutterstock/rickshaw)|||MIT|||||||interactive time series graphs|
 [jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|||MIT & GPL|||||||Gantt Charts|
 [ico](http://alexyoung.github.com/ico/)|||MIT|||||||Graph Library|
-[flotr2](http://humblesoftware.com/flotr2/)|
+[flotr2](http://humblesoftware.com/flotr2/)|||MIT|||||||Graphs and Charts for Canvas|
+[Envision.js](http://www.humblesoftware.com/envision)|||MIT|||||||Dynamic HTML5 visualization|
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
 [gRaphaël](http://g.raphaeljs.com/)|
 [sigma.js](http://sigmajs.org/)|
-[Envision.js](http://www.humblesoftware.com/envision)|
