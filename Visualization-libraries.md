@@ -5,6 +5,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT|||None|Supported||[here](http://thejit.org/docs)||
 [processing.js](http://processingjs.org/)|||MIT|
 [Raphaël](http://raphaeljs.com/)|||MIT|||||||Designed for drawing vector graphics
+[gRaphaël](http://g.raphaeljs.com/)|
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1|||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|||public domain|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|||LGPLv3|||||||Javascript/DOM only, no SVG, VML or Canvas|
@@ -15,7 +16,6 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [ico](http://alexyoung.github.com/ico/)|||MIT|||||||Graph Library|
 [flotr2](http://humblesoftware.com/flotr2/)|||MIT|||||||Graphs and Charts for Canvas|
 [Envision.js](http://www.humblesoftware.com/envision)|||MIT|||||||Dynamic HTML5 visualization|
-[JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|
+[JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|||LGPL|||||||Dynamic Mathematics|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
-[gRaphaël](http://g.raphaeljs.com/)|
 [sigma.js](http://sigmajs.org/)|
