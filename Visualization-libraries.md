@@ -3,7 +3,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Highcharts](http://www.highcharts.com/)|v2.1.6 (2011-07-08)||[CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/)|Free/[Commercial](http://shop.highsoft.com/highcharts.html)||jQuery, MooTools or Prototype|yes|yes|[here](http://www.highcharts.com/ref/)|
 [Kendo UI DataViz](http://www.kendoui.com/dataviz)||||[Commercial](http://www.kendoui.com/purchase.aspx)||[jQuery 1.7](http://www.kendoui.com/documentation/javascript-dependencies.aspx)|[>=7 (the bottom of the page)](http://demos.kendoui.com/)|yes|[here](http://www.kendoui.com/documentation/dataviz/chart/overview.aspx)|
 [JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT|||None|Supported||[here](http://thejit.org/docs)||
-[processing.js](http://processingjs.org/)|
+[processing.js](http://processingjs.org/)|||MIT|
 [Raphaël](http://raphaeljs.com/)||||||||||Designed for drawing vector graphics
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1|||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|
