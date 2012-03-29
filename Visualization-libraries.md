@@ -12,7 +12,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [d3.js](http://mbostock.github.com/d3/)|||BSD-new|||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
 [Rickshaw](https://github.com/shutterstock/rickshaw)|||MIT|||||||interactive time series graphs|
 [jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|||MIT & GPL|||||||Gantt Charts|
-[ico](http://alexyoung.github.com/ico/)|
+[ico](http://alexyoung.github.com/ico/)|||MIT|||||||Graph Library|
 [flotr2](http://humblesoftware.com/flotr2/)|
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
