@@ -6,7 +6,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [processing.js](http://processingjs.org/)|||MIT|
 [Raphaël](http://raphaeljs.com/)|||MIT|||||||Designed for drawing vector graphics
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1|||||||Works great with processing.js.
-[Unveil.js](https://github.com/michael/unveil)|
+[Unveil.js](https://github.com/michael/unveil)|||public domain|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|
 [Protovis](http://vis.stanford.edu/protovis/)|
 [d3.js](http://mbostock.github.com/d3/)||||||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
