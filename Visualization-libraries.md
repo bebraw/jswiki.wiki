@@ -18,4 +18,4 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Envision.js](http://www.humblesoftware.com/envision)|||MIT|||||||Dynamic HTML5 visualization|
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|||LGPL|||||||Dynamic Mathematics|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
-[sigma.js](http://sigmajs.org/)|
+[sigma.js](http://sigmajs.org/)|||MIT|||||||lightweight JavaScript graph drawing library|
