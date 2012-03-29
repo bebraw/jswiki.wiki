@@ -3,11 +3,11 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Highcharts](http://www.highcharts.com/)|v2.1.6 (2011-07-08)||[CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/)|Free/[Commercial](http://shop.highsoft.com/highcharts.html)||jQuery, MooTools or Prototype|yes|yes|[here](http://www.highcharts.com/ref/)|
 [Kendo UI DataViz](http://www.kendoui.com/dataviz)||||[Commercial](http://www.kendoui.com/purchase.aspx)||[jQuery 1.7](http://www.kendoui.com/documentation/javascript-dependencies.aspx)|[>=7 (the bottom of the page)](http://demos.kendoui.com/)|yes|[here](http://www.kendoui.com/documentation/dataviz/chart/overview.aspx)|
 [JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT|||None|Supported||[here](http://thejit.org/docs)||
-[processing.js](http://processingjs.org/)|||MIT|
+[processing.js](http://processingjs.org/)|||MIT|||||||port of the Processing Visualization Language|
 [Raphaël](http://raphaeljs.com/)|||MIT|||||||Designed for drawing vector graphics
 [gRaphaël](http://g.raphaeljs.com/)|||MIT|||||||Charts for Raphaël|
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1|||||||Works great with processing.js.
-[Unveil.js](https://github.com/michael/unveil)|||public domain|
+[Unveil.js](https://github.com/michael/unveil)|||public domain|||||||data-driven visualization toolkit|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|||LGPLv3|||||||Javascript/DOM only, no SVG, VML or Canvas|
 [Protovis](http://vis.stanford.edu/protovis/)|||BSD|||||||Superceded by d3.js|
 [d3.js](http://mbostock.github.com/d3/)|||BSD-new|||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
