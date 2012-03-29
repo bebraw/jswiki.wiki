@@ -5,7 +5,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT|||None|Supported||[here](http://thejit.org/docs)||
 [processing.js](http://processingjs.org/)|||MIT|
 [Raphaël](http://raphaeljs.com/)|||MIT|||||||Designed for drawing vector graphics
-[gRaphaël](http://g.raphaeljs.com/)|
+[gRaphaël](http://g.raphaeljs.com/)|||MIT|||||||Charts for Raphaël|
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1|||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|||public domain|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|||LGPLv3|||||||Javascript/DOM only, no SVG, VML or Canvas|
