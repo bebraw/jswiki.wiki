@@ -11,7 +11,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Protovis](http://vis.stanford.edu/protovis/)|||BSD|||||||Superceded by d3.js|
 [d3.js](http://mbostock.github.com/d3/)|||BSD-new|||||||"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
 [Rickshaw](https://github.com/shutterstock/rickshaw)|||MIT|||||||interactive time series graphs|
-[jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|
+[jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|||MIT & GPL|||||||Gantt Charts|
 [ico](http://alexyoung.github.com/ico/)|
 [flotr2](http://humblesoftware.com/flotr2/)|
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|
