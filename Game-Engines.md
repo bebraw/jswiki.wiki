@@ -71,6 +71,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Traffic Cone](http://github.com/j03m/trafficcone)||MIT|2D-2.5D|||[github](http://github.com/j03m/trafficcone)|Traffic Cone is a 2D and isometric tile based game engine written for html5. It makes complex animations of sprites and tiles based worlds fairly simple. 
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||Platform|
 [TuteiJS](https://github.com/tutei/tuteijs)||MIT|2D|||[github](https://github.com/tutei/tuteijs) |Demos: 
+[UltimateJS](http://www.logicking.com/index.php?page=html5)||Commercial|2D||||Cross-platform, target mobile platforms. Box2D integration. Scene Editor. Cross-platform sounds. 
 [Unity3D](http://unity3d.com/)||Commercial|3D||||JS backend
 [vegalib](http://code.google.com/p/vegalib/)||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/)|
 [xc.js](http://www.getxc.org/)||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) |xc.js is a framework for HTML Canvas games in Javascript
