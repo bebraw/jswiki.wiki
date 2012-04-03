@@ -5,3 +5,4 @@
 * [colour.js](https://github.com/n3dst4/colour.js)
 * [colorjs](https://github.com/bebraw/colorjs)
 * [RGBColor](http://www.phpied.com/rgb-color-parser-in-javascript/) - RGB color parser (converts CSS color names to something useful)
+* [color2color](https://github.com/indyarmy/color2color/)
