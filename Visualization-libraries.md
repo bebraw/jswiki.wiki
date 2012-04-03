@@ -19,3 +19,19 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|||LGPL|||||||Dynamic Mathematics|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
 [sigma.js](http://sigmajs.org/)|||MIT|||||||lightweight JavaScript graph drawing library|
+[jQuery Visualize](http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/)|
+[JS Charts](http://www.jscharts.com/)|
+[dygraphs](http://dygraphs.com/)|
+[Bluff](http://bluff.jcoglan.com/)|
+[milkchart](http://code.google.com/p/milkchart/)|
+[Timeplot](http://www.simile-widgets.org/timeplot/)|
+[Style Chart](http://chart.inetsoft.com/)|
+[jqPlot](http://www.jqplot.com/)|
+[jQuery Sparklines](http://omnipotent.net/jquery.sparkline/)|
+[jQuery Google Charts](http://www.maxb.net/scripts/jgcharts/include/demo/)|
+[TufteGraph](http://xaviershay.github.com/tufte-graph/)|
+[SIMILE Widgets Timeline](http://www.simile-widgets.org/timeline/)|
+
+## Other
+
+* [20 Fresh JavaScript Data Visualization Libraries](http://sixrevisions.com/javascript/20-fresh-javascript-data-visualization-libraries/)
