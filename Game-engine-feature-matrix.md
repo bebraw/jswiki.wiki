@@ -48,6 +48,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Sarien.net interpreter](http://www.sarien.net/source)|yes||||||||||||||
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||||||||||||||
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||||||||||||||
+[UltimateJS](http://www.logicking.com/index.php?page=html5)|yes|no|||yes|yes|yes|yes|yes|yes|yes|no|yes|no|yes
 [Unity3D](http://unity3d.com/)||yes|||||||||||||
 [vegalib](http://code.google.com/p/vegalib/)|||||||||||||||
 [xc.js](http://www.getxc.org/)|yes|||||||||||yes|||
