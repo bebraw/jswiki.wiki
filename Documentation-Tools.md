@@ -1,4 +1,4 @@
-* [http://visionmedia.github.com/dox/](Dox)
+* [http://visionmedia.github.com/dox/](http://visionmedia.github.com/dox/)
 * [JsDoc Toolkit](http://code.google.com/p/jsdoc-toolkit/)
 * [jsDuck](https://github.com/senchalabs/jsduck) - Simple JavaScript Duckumentation generator.
 * [docco.coffee](http://jashkenas.github.com/docco/) - Even though primarily written for CoffeeScript, works with JavaScript too apparently.
