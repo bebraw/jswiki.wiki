@@ -26,6 +26,7 @@ _Note: these could use some categorization and better detail_
 * [jsTouchLayer](https://github.com/andyjamesdavies/jsTouchLayer) - A javascript based touch events library, agnostic of any javascript libraries.
 * [dojo/touch](http://dojotoolkit.org/reference-guide/1.7/dojo/touch.html) - Dojo detection functions for touch events
 * [jQuery UI Interactions](http://wiki.jqueryui.com/Interaction) - Rewrite of the existing jQuery UI interactions, now with mouse, touche and pointer (aka MSPointer) support. Work in progress, but draggable already works great for all three event APIs.
+* [jquery-ui-touch-punch](https://github.com/furf/jquery-ui-touch-punch) - A duck punch for adding touch events to jQuery UI
 
 # gestures
 
