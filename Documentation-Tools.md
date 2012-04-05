@@ -4,6 +4,9 @@
 * [docco.coffee](http://jashkenas.github.com/docco/) - Even though primarily written for CoffeeScript, works with JavaScript too apparently.
 * [Sphinx](http://sphinx.pocoo.org/domains.html#the-javascript-domain) - Uses ReST syntax by default. Supports Python the best but it's adequate for other languages too. No automatic generation based on source, though.
 * [YUIDoc](https://github.com/davglass/yuidocjs)
+* [doctor](https://github.com/jdeal/doctor) - A documentation parser built around an AST parser.  Need to have a bit more of a look at it, but it looks pretty interesting.
+* [dr.js](https://github.com/DmitryBaranovskiy/dr.js)
+* [joDoc](https://github.com/davebalmer/joDoc) & [jodoc-js](https://github.com/azakus/jodoc-js)
 
 ## Articles
 
