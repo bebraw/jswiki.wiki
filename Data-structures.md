@@ -1,3 +1,4 @@
+* [reified](https://github.com/Benvie/reified) - Recursively automagically convert binary data to JavaScript objects. StructType, ArrayType, BitfieldType, NumericTypes, PointerTypes, and Opaque types. Works anywhere ArrayBuffers do.
 * [Data.js](http://substance.io/#michael/data-js) - Data Manipulation and Graph Persistence for Node.js and the Browser.
 * [Hash, OrderedHash and other goodies](http://jsclass.jcoglan.com/hash.html)
 * [jaylist](https://github.com/benbscholz/jaylist) - kv-list inspired by Python.
