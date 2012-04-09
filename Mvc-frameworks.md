@@ -14,6 +14,7 @@
 * [Serenade.js](https://github.com/elabs/serenade.js) - See also [Why Serenade?](http://elabs.se/blog/33-why-serenade)
 * [RailwayJS](http://railwayjs.com/)
 * [TowerJS](http://towerjs.org/)
+* [Mojito](https://github.com/yahoo/mojito/)
 
 ## Other
 
