@@ -6,6 +6,7 @@
 * [colorjs](https://github.com/bebraw/colorjs)
 * [RGBColor](http://www.phpied.com/rgb-color-parser-in-javascript/) - RGB color parser (converts CSS color names to something useful)
 * [color2color](https://github.com/indyarmy/color2color/)
+* [repl-rainbow](https://github.com/Benvie/repl-rainbow) - Convert between RGB-HSL-Ansi256, creates functions to auto escape terminal text. Targeted at trivializing incredible rainbows in the console.
 
 ## Other
 
