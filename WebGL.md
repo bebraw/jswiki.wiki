@@ -39,10 +39,13 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 
 ## WebGL Related Resources
 
+* [webgl.com](http://webgl.com) - webgl demos and overviews
 * [WebGL standalone example](http://tehmou.github.com/WebGL-from-Scratch/)
 * [learningwebgl.com](http://learningwebgl.com/blog/) - WebGL tutorials and overviews
+* [learningthreejs.com](http://learningthreejs.com/) - [Three.js](https://github.com/mrdoob/three.js) tutorials
 * [The Status of WebGL in Relation to 3D Game Development](http://area.autodesk.com/blogs/chris/the_status_of_webgl_in_relation_to_3d_game_development)
 * [Various WebGL tutorials](http://games.greggman.com/game/tag/webgl/)
+* [chromeexperiments.com](http://www.chromeexperiments.com/tag/webgl/) - webgl demos
 
 ## WebGL Applications
 
