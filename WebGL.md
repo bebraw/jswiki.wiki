@@ -4,21 +4,21 @@ These libraries focus only on 3D. You may need to combine them with other libs t
 
 Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 :-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|
-[C3DL](http://www.c3dl.org/)|2.1 (?)||MIT|
+[C3DL](http://www.c3dl.org/)|2.2||MIT|
 [Curve3D](http://www.curve3d.com/)|1.0||BSD|
-[CopperLicht](http://www.ambiera.com/copperlicht/)|1.3.2 (?)|||
+[CopperLicht](http://www.ambiera.com/copperlicht/)|1.4.2|||
 [CubicVR.js](https://github.com/cjcliffe/CubicVR.js/)||~200 minified|MIT||[API](https://github.com/cjcliffe/CubicVR.js/wiki/CubicVR.js-API-Reference), [WIKI](https://github.com/cjcliffe/CubicVR.js/wiki)
-[GLGE](http://www.glge.org/)|0.8||BSD||[API](http://www.glge.org/api-docs/)
+[GLGE](http://www.glge.org/)|0.9||BSD||[API](http://www.glge.org/api-docs/)
 [J3D](https://github.com/drojdjou/J3D)|
 [JS3D](http://www.wxs.ca/js3d/)|0.1a (2007-02-05)||GPL|
 [SceneJS](http://scenejs.org)|0.8.0b (2011-06-13)|353|MIT or GPL V2||[API](http://scenejs.org/api-docs.html), [WIKI](http://scenejs.wikispaces.com/Wiki+Home)|[EXAMPLES](http://scenejs.org/dist/curr/extr/examples/index.html)
 [O3D](http://code.google.com/p/o3d/)|||BSD|
 [Origami](http://projects.mariusgundersen.net/Origami3D/examples/)|
-[PhiloGL](http://senchalabs.github.com/philogl/)|1.4.2||MIT||[API](http://senchalabs.github.com/philogl/doc/)|[Demos and tutorials](http://senchalabs.github.com/philogl/demos.html)||
+[PhiloGL](http://senchalabs.github.com/philogl/)|1.4.3||MIT||[API](http://senchalabs.github.com/philogl/doc/)|[Demos and tutorials](http://senchalabs.github.com/philogl/demos.html)||
 [Pre3d](http://deanm.github.com/pre3d/)||||||[Demo](http://www.chromeexperiments.com/detail/monster/)
 [Sandy 3D](http://www.flashsandy.org/)||||||Apparently compiles to JS via Haxe
 [SpiderGL](http://spidergl.org/)|
-[three.js](https://github.com/mrdoob/three.js)|r47(2012 01 14)|~96 gzipped|MIT||[API](https://github.com/mrdoob/three.js/wiki/API-Reference), [WIKI](https://github.com/mrdoob/three.js/wiki)| [Examples](http://mrdoob.github.com/three.js/)
+[three.js](https://github.com/mrdoob/three.js)|r48(2012 03 04)|~99 gzipped|MIT||[API](https://github.com/mrdoob/three.js/wiki/API-Reference), [WIKI](https://github.com/mrdoob/three.js/wiki)| [Examples](http://mrdoob.github.com/three.js/)
 [lightgl.js](https://github.com/evanw/lightgl.js)|||||[Annotated Source](http://evanw.github.com/lightgl.js/docs/main.html)
 
 ## 2D
