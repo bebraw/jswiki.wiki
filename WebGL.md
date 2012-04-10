@@ -39,7 +39,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 
 ## WebGL Related Resources
 
-* [webgl.com](http://webgl.com) - webgl demos and overviews
+* [webgl.com](http://webgl.com/) - webgl demos and overviews
 * [WebGL standalone example](http://tehmou.github.com/WebGL-from-Scratch/)
 * [learningwebgl.com](http://learningwebgl.com/blog/) - WebGL tutorials and overviews
 * [learningthreejs.com](http://learningthreejs.com/) - [Three.js](https://github.com/mrdoob/three.js) tutorials
