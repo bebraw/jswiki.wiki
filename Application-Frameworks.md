@@ -34,6 +34,7 @@
 ## Other
 
 * [AmplifyJS](http://amplifyjs.com/) - a set of components designed to solve common web application problems with a simplistic API
+* [Meteor](http://meteor.com/main)
 
 ## Obsolete
 
