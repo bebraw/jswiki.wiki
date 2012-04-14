@@ -12,3 +12,7 @@
 * [showoff](https://github.com/schacon/showoff)
 * [reveal.js](https://github.com/hakimel/reveal.js) - [Demo](http://lab.hakim.se/reveal-js/)
 * [Awwation](https://github.com/adityab/Awwation)
+
+## Other
+
+* [Slideshow with Jmpress.js](http://tympanus.net/codrops/2012/04/05/slideshow-with-jmpress-js/)
