@@ -11,3 +11,4 @@
 * [bloomfilters](https://github.com/dsummersl/bloomfilters) - Several bloom filter implementations, and an implementation of the CONCISE bitmap.
 * [Google Closure Structures](http://closure-library.googlecode.com/svn/docs/namespace_goog_structs.html)
 * [HashMap](https://github.com/flesler/hashmap)
+* [js_cols](http://code.google.com/p/jscols/) - A complete, fully tested and documented data structure library written in pure JavaScript. Balanced Tree sets, maps, bags, double ended priority queue and Hash Maps taking arbitrary JS objects as keys. 
