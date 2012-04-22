@@ -7,3 +7,4 @@
 * [JS.Class](http://jsclass.jcoglan.com/)
 * [ComposeJS](https://github.com/kriszyp/compose)
 * [Clasico](https://github.com/davidjbeveridge/clasico)
+* [self](https://github.com/munro/self)
