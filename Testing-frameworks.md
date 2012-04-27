@@ -59,7 +59,9 @@ See also [Wikipedia](http://en.wikipedia.org/wiki/List_of_unit_testing_framework
 
 ## Fuzzing
 
+* [JSCheck](https://github.com/douglascrockford/JSCheck)
 * [qc.js](https://bitbucket.org/darrint/qc.js/) - Implementation of QuickCheck for JavaScript. See also http://willowbend.cx/2009/12/05/qc-js-quickcheck-javascript/ .
+* [suite.js](https://github.com/bebraw/suite.js)
 
 ## Ajax
 
