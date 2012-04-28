@@ -50,6 +50,7 @@ _Note: these could use some categorization and better detail_
 # speeding up click events
 * [FastButton](http://code.google.com/mobile/articles/fast_buttons.html)
 * [energize.js](https://github.com/davidcalhoun/energize.js)
+* [Lightning Touch](https://github.com/ucsf-ckm/LightningTouch)
 
 # debugging
 
