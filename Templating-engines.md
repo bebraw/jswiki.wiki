@@ -6,6 +6,7 @@
 * [Jade](http://github.com/visionmedia/jade)
 * [eco](http://github.com/sstephenson/eco)
 * [Dust](http://github.com/linkedin/dustjs)
+* [Transparency](https://github.com/leonidas/transparency)
 
 ## Other
 
