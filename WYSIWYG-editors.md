@@ -24,6 +24,7 @@
 * [mfpEditor](http://sourceforge.net/projects/mfpeditor/)
 * [Create](http://createjs.org/)
 * [Hallo](http://bergie.github.com/hallo/)
+* [WYSIWYG](http://maccman.github.com/wysiwyg/) (jQuery)
 
 ## Heavyweights
 
