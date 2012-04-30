@@ -7,7 +7,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [Firmin](http://extralogical.net/projects/firmin/)||||||A JavaScript animation library using CSS transforms and transitions.
 [Janis](https://github.com/MikeMcTiernan/Janis)|
 [Keanu](https://github.com/wambotron/Keanu)||||||A micro-framework for animation on Canvas.
-[Rekapi](http://jeremyckahn.github.com/rekapi/)|||MIT|[View](https://github.com/jeremyckahn/rekapi/tree/master/tests)|[View](https://github.com/jeremyckahn/rekapi/tree/master/docs)|A rewritten and improved version of Kapi.  Supports both Canvas and DOM animation.
+[Rekapi](http://jeremyckahn.github.com/rekapi/)|||MIT|[View](https://github.com/jeremyckahn/rekapi/tree/master/tests)|[View](https://github.com/jeremyckahn/rekapi/tree/master/docs)|A keyframe API.  Supports JavaScript and CSS `@keyframes` on DOM and canvas.
 [sprite.js](https://github.com/batiste/sprite.js)|||[View](https://github.com/batiste/sprite.js/blob/master/License)|||Created with goal of having common JS framework for desktop and web. [1](http://www.htmlgoodies.com/daily_news/article.php/417990)
 [Shifty](https://github.com/jeremyckahn/shifty)|||MIT||[View](https://github.com/jeremyckahn/shifty/tree/master/doc)|Shifty is a tweening engine designed to be lightweight and flexible.
 [Timeline.js](http://marcinignac.com/blog/timeline-js/)||||||Timeline.js is a compact JavaScript animation library with a GUI timeline for fast editing.
