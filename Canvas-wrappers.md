@@ -24,7 +24,6 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [oCanvas](http://ocanvas.org/)                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
 [Paper.js](http://paperjs.org/)            |
 [webgl-2d](https://github.com/gameclosure/webgl-2d)                   |||||||||Canvas in WebGL
-[kapi](http://jeremyckahn.github.com/kapi/)                    |1.0.7|20|MIT|no|no|no|no|yes|A keyframing API for the canvas.  Provides a timeline that is similar to Flash.
 
 ## Applications
 
