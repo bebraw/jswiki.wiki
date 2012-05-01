@@ -28,8 +28,8 @@ _Note: these could use some categorization and better detail_
 * [jQuery UI Interactions](http://wiki.jqueryui.com/Interaction) - Rewrite of the existing jQuery UI interactions, now with mouse, touche and pointer (aka MSPointer) support. Work in progress, but draggable already works great for all three event APIs.
 * [jquery-ui-touch-punch](https://github.com/furf/jquery-ui-touch-punch) - A duck punch for adding touch events to jQuery UI
 * [pep.jquery.js](http://pep.briangonzalez.org) - A lightweight plugin for kinetic-drag on mobile & desktop
-* [jQuery.event.move](http://github.com/stephband/jquery.event.move/) - jQuery special events <b>movestart</b>, <b>move</b> and <b>moveend</b> for tracking touch and mouse moves, throttled to browser animation frames, and exposing information about distance and velocity of fingers. Demo: [stephband.info/jquery.event.move/](http://stephband.info/jquery.event.move/)
-* [jQuery.event.swipe](http://github.com/stephband/jquery.event.swipe/) - jQuery special events for the gestures <b>swipeleft</b>, <b>swiperight</b>, <b>swipeup</b> and <b>swipedown</b>. Demo: [stephband.info/jquery.event.swipe/](http://stephband.info/jquery.event.swipe/)
+* [jQuery.event.move](http://github.com/stephband/jquery.event.move/) - jQuery special events <b>movestart</b>, <b>move</b> and <b>moveend</b> for tracking touch and mouse moves, throttled to browser animation frames, and exposing information about distance and velocity of fingers. Demo at [stephband.info/jquery.event.move/](http://stephband.info/jquery.event.move/).
+* [jQuery.event.swipe](http://github.com/stephband/jquery.event.swipe/) - jQuery special events for the gestures <b>swipeleft</b>, <b>swiperight</b>, <b>swipeup</b> and <b>swipedown</b>, built on top of jQuery.event.move. Demo at [stephband.info/jquery.event.swipe/](http://stephband.info/jquery.event.swipe/).
 # gestures
 
 * [Ember-Touch](https://github.com/emberjs-addons/sproutcore-touch/) - A lightweight library for building and using touch gestures with Ember Applications.
