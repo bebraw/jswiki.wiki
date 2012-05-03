@@ -1,3 +1,8 @@
+* [Crossroads.js](http://millermedeiros.github.com/crossroads.js/) - A powerful and flexible routing system
 * [Davis.js](http://davisjs.com/) - Simple, degradable JavaScript routing using HTML5 pushState.
-* [URI.js](http://medialize.github.com/URI.js/)
+* [leviroutes](https://github.com/PaulKinlan/leviroutes/) - A basic routes framework for JS that hooks in to HTML5 history
 * [OriginJS](https://github.com/RobertWHurst/OriginJS) - Every route begins with an origin.
+* [pathjs](http://mtrpcic.github.com/pathjs/)
+* [router.js](https://github.com/dperrymorrow/router.js)
+* [Sammy.js](http://sammyjs.org/) - A small web framework with class
+* [URI.js](http://medialize.github.com/URI.js/)
