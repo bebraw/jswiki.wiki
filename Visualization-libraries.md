@@ -10,12 +10,12 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Unveil.js](https://github.com/michael/unveil)|||public domain|||||||data-driven visualization toolkit|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|||LGPLv3|||||||Javascript/DOM only, no SVG, VML or Canvas|
 [Protovis](http://vis.stanford.edu/protovis/)|||BSD|||||yes||Superceded by d3.js|
-[d3.js](http://mbostock.github.com/d3/)|2.9.1|111KB|BSD-new||||IE9+|canvas|[here](https://github.com/mbostock/d3/wiki/API-Reference)|"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
+[d3.js](http://mbostock.github.com/d3/)|2.9.1|111KB|BSD-new||Vows||IE9+|canvas|[here](https://github.com/mbostock/d3/wiki/API-Reference)|"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
 [Rickshaw](https://github.com/shutterstock/rickshaw)|||MIT|||||||interactive time series graphs|
 [jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|||MIT & GPL|||||||Gantt Charts|
 [ico](http://alexyoung.github.com/ico/)|||MIT|||||||Graph Library|
 [flotr2](http://humblesoftware.com/flotr2/)|||MIT|||||||Graphs and Charts for Canvas|
-[Envision.js](http://www.humblesoftware.com/envision)|||MIT|||||||Dynamic HTML5 visualization|
+[Envision.js](http://www.humblesoftware.com/envision)|||MIT|||underscore.js, bean, bonzo, fltor2|IE6+|canvas|[here](http://www.humblesoftware.com/envision/documentation)|Dynamic HTML5 visualization|
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|||LGPL|||||||Dynamic Mathematics|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
 [sigma.js](http://sigmajs.org/)|||MIT|||||||lightweight JavaScript graph drawing library|
