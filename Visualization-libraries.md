@@ -31,6 +31,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [jQuery Google Charts](http://www.maxb.net/scripts/jgcharts/include/demo/)|
 [TufteGraph](http://xaviershay.github.com/tufte-graph/)|
 [SIMILE Widgets Timeline](http://www.simile-widgets.org/timeline/)|
+[RGraph](http://www.rgraph.net/)|
 
 ## Other
 
