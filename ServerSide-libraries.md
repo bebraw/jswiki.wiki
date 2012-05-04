@@ -5,6 +5,7 @@
 * [RingoJs](http://ringojs.org). See also [[this page|Ringo.js]] for more information.
 * [SilkJS](http://silkjs.org/)
 * [Narwhal](http://narwhaljs.org/)
+* [vert.x](http://vertx.io/)
 
 ## Articles
 
