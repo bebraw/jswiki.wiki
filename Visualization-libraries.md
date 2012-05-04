@@ -15,7 +15,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|||MIT & GPL|||||||Gantt Charts|
 [ico](http://alexyoung.github.com/ico/)|||MIT|||||||Graph Library|
 [flotr2](http://humblesoftware.com/flotr2/)|||MIT|||||||Graphs and Charts for Canvas|
-[Envision.js](http://www.humblesoftware.com/envision)|||MIT|||underscore.js, bean, bonzo, fltor2|IE6+|canvas|[here](http://www.humblesoftware.com/envision/documentation)|Dynamic HTML5 visualization|
+[Envision.js](http://www.humblesoftware.com/envision)||105KB|MIT|||[underscore.js](http://documentcloud.github.com/underscore/), [bean](http://github.com/fat/bean), [bonzo](http://github.com/ded/bonzo), [Flotr2](http://humblesoftware.com/flotr2/)|IE6+|canvas|[here](http://www.humblesoftware.com/envision/documentation)|Dynamic HTML5 visualization|
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|||LGPL|||||||Dynamic Mathematics|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
 [sigma.js](http://sigmajs.org/)|||MIT|||||||lightweight JavaScript graph drawing library|
