@@ -10,7 +10,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Unveil.js](https://github.com/michael/unveil)|||public domain|||||||data-driven visualization toolkit|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|||LGPLv3|||||||Javascript/DOM only, no SVG, VML or Canvas|
 [Protovis](http://vis.stanford.edu/protovis/)|||BSD|||||yes||Superceded by d3.js|
-[d3.js](http://mbostock.github.com/d3/)|||BSD-new||||IE9+|yes|[here](https://github.com/mbostock/d3/wiki/API-Reference)|"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
+[d3.js](http://mbostock.github.com/d3/)|2.9.1|111KB|BSD-new||||IE9+|yes|[here](https://github.com/mbostock/d3/wiki/API-Reference)|"D3 allows you to bind arbitrary data to a Document Object Model (DOM), and then apply data-driven transformations to the document."
 [Rickshaw](https://github.com/shutterstock/rickshaw)|||MIT|||||||interactive time series graphs|
 [jQuery.Gantt](https://github.com/taitems/jQuery.Gantt)|||MIT & GPL|||||||Gantt Charts|
 [ico](http://alexyoung.github.com/ico/)|||MIT|||||||Graph Library|
