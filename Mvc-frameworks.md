@@ -15,6 +15,7 @@
 * [RailwayJS](http://railwayjs.com/)
 * [TowerJS](http://towerjs.org/)
 * [Mojito](https://github.com/yahoo/mojito/)
+* [AngularJS](http://angularjs.org)
 
 ## Other
 
