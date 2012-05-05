@@ -2,6 +2,7 @@
 * [Data.js](http://substance.io/#michael/data-js) - Data Manipulation and Graph Persistence for Node.js and the Browser.
 * [Hash, OrderedHash and other goodies](http://jsclass.jcoglan.com/hash.html)
 * [jaylist](https://github.com/benbscholz/jaylist) - kv-list inspired by Python.
+* [jParser](https://github.com/vjeux/jParser) — Parsing binary files made easy and flexible. (Works in Node.js and browsers.)
 * [jshashtable](http://code.google.com/p/jshashtable/)
 * [Queue.js](http://code.stephenmorley.org/javascript/queues/) - Simple, efficient queue.
 * [Prefixsearch.js](https://github.com/alexmic/prefix-search-js) - Trie-backed prefix search library.
