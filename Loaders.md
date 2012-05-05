@@ -1,3 +1,4 @@
+* [LMD](https://github.com/azproduction/lmd) - Lazy Module Declaration. Tiny and flexible loader+builder
 * [html5-preloader](http://code.google.com/p/html5-preloader/)
 * [JSL](http://www.andresvidal.com/jsl)
 * [LABjs](http://labjs.com/)
