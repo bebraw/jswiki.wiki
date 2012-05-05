@@ -7,6 +7,7 @@
 * [eco](http://github.com/sstephenson/eco)
 * [Dust](http://github.com/linkedin/dustjs)
 * [Transparency](https://github.com/leonidas/transparency)
+* [JUST](https://github.com/baryshev/just)
 
 ## Other
 
