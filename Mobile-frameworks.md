@@ -5,3 +5,6 @@
 * [DHTMLx Touch](http://dhtmlx.com/touch/)
 * [Jo Mobile](http://joapp.com/)
 * [Dojo Mobile](http://dojotoolkit.org/features/mobile)
+
+***
+[also view touch frameworks](https://github.com/bebraw/jswiki/wiki/Touch)
