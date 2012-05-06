@@ -21,6 +21,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [libCanvas](https://github.com/theshock/libcanvas)|||LGPL||AtomJS|no|no||Canvas library
 [Mootools Canvas Library](http://forvar.de/js/mcl/) ||8|||Mootools|
 [multi-layer-canvas](http://code.google.com/p/multi-layer-canvas/)      |
+[NeonCanvas](https://github.com/Solovei95/neon)|
 [oCanvas](http://ocanvas.org/)                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
 [Paper.js](http://paperjs.org/)            |
 [webgl-2d](https://github.com/gameclosure/webgl-2d)                   |||||||||Canvas in WebGL
