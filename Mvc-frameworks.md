@@ -16,6 +16,7 @@
 * [TowerJS](http://towerjs.org/)
 * [Mojito](https://github.com/yahoo/mojito/)
 * [AngularJS](http://angularjs.org)
+* [Ember.js](http://emberjs.com)
 
 ## Other
 
