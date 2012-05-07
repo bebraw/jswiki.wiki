@@ -3,9 +3,9 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [Highcharts](http://www.highcharts.com/)|v2.1.6 (2011-07-08)||[CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/)|Free/[Commercial](http://shop.highsoft.com/highcharts.html)||jQuery, MooTools or Prototype|yes|yes|[here](http://www.highcharts.com/ref/)|line, spline, area, areaspline, column, bar, pie and scatter chart types|
 [Kendo UI DataViz](http://www.kendoui.com/dataviz)||||[Commercial](http://www.kendoui.com/purchase.aspx)||[jQuery 1.7](http://www.kendoui.com/documentation/javascript-dependencies.aspx)|[>=7 (the bottom of the page)](http://demos.kendoui.com/)|yes|[here](http://www.kendoui.com/documentation/dataviz/chart/overview.aspx)|
 [JavaScript InfoVis Toolkit](http://thejit.org/)|||MIT|||None|Supported||[here](http://thejit.org/docs)|Interactive Data Visualizations|
-[processing.js](http://processingjs.org/)|||MIT|||||||port of the Processing Visualization Language|
-[Raphaël](http://raphaeljs.com/)|||MIT|||||||Designed for drawing vector graphics
-[gRaphaël](http://g.raphaeljs.com/)|||MIT|||||||Charts for Raphaël|
+[processing.js](http://processingjs.org/)|v1.3.6 (2011-10-13)|227 KiB|MIT|||||||port of the Processing Visualization Language|
+[Raphaël](http://raphaeljs.com/)|v2.1.0 (2012-05-7)|89KiB|MIT|||JQuery|>=6|yes|[here](http://raphaeljs.com/reference.html)|Designed for drawing vector graphics
+[gRaphaël](http://g.raphaeljs.com/)|v0.5.0|10KiB|MIT|||JQuery, Raphaël|>=6|yes||Charts for Raphaël|
 [toxiclibsjs](http://github.com/hapticdata/toxiclibsjs)|||LPGL2.1|||||||Works great with processing.js.
 [Unveil.js](https://github.com/michael/unveil)|||public domain|||||||data-driven visualization toolkit|
 [jsDraw2D](http://jsdraw2d.jsfiction.com/)|||LGPLv3|||||||Javascript/DOM only, no SVG, VML or Canvas|
