@@ -21,6 +21,7 @@
 * [includejs](https://github.com/jamon/includejs)
 * [yuno](https://github.com/WebReflection/yuno)
 * [wreq](https://github.com/substack/wreq)
+* [Helios Kernel](http://home.gna.org/helios/kernel/)
 
 ## AMD
 
