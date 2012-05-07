@@ -21,7 +21,7 @@
 * [includejs](https://github.com/jamon/includejs)
 * [yuno](https://github.com/WebReflection/yuno)
 * [wreq](https://github.com/substack/wreq)
-* [Helios Kernel](http://home.gna.org/helios/kernel/)
+* [Helios Kernel](http://home.gna.org/helios/kernel/) - traditional **include**-way of declaring dependences (also features dynamic modules (un)loading and progress report)
 
 ## AMD
 
