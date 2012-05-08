@@ -16,6 +16,7 @@
 * [Eloquent JavaScript](http://eloquentjavascript.net/), free book.
 * [Best JavaScript Books](http://www.goodreads.com/list/show/10757.Best_JavaScript_Books)
 * [6 Free JavaScript eBooks Worth Reading](http://www.queness.com/post/11020/6-free-javascript-e-book-worth-reading)
+* [JavaScript Enlightenment](http://javascriptenlightenment.com/)
 
 # Blogs
 
