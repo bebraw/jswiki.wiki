@@ -13,3 +13,4 @@
 
 * [Templating engine shootout](http://jsperf.com/dom-vs-innerhtml-based-templating/64)
 * [Architect - Javascript Template Editor](http://rowno.github.com/architect/)
+* [LinkedIn Templating Shootout](http://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more)
