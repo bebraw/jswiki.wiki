@@ -45,6 +45,7 @@ These applications use Canvas one way or another:
 * [Pixlr O-Matic](http://pixlr.com/o-matic/)
 * [Drawmore](https://github.com/kig/scribble)
 * [Kleki](http://kleki.com/)
+* [Recursive Drawing](http://recursivedrawing.com/)
 
 ## Resources
 
