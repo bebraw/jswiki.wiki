@@ -83,6 +83,10 @@ See also [Wikipedia](http://en.wikipedia.org/wiki/List_of_unit_testing_framework
 
 * [TypedJS](http://typedjs.com/)
 
+## Continuous Integration
+
+* [Travis CI](http://travis-ci.org/)
+
 ## Books
 
 * [Test-Driven JavaScript Development](http://tddjs.com/)
