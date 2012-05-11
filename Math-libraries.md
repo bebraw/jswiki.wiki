@@ -7,3 +7,4 @@
 * [jStat](http://www.jstat.org/) - statistical library
 * [numeric](https://github.com/sloisel/numeric) - numerical analysis
 * [science.js](https://github.com/jasondavies/science.js/) - science and math library
+* [mathjax.js](http://www.mathjax.org/) - library for displaying mathematical equations using LaTeX math and MathML markup
