@@ -8,7 +8,7 @@
 
 * [JavaScript Tutorial](http://ejohn.org/apps/learn/#1), by Mr. Resig (author of jQuery) himself!
 * [JavaScript Garden](http://bonsaiden.github.com/JavaScript-Garden/) - a growing collection of documentation about the most quirky parts of the JavaScript
-* [JavaScript in Ten Minutes](http://javascript.infogami.com/Javascript_in_Ten_Minutes/), for experienced folks only. Might look a bit cryptic otherwise. :)
+* [JavaScript in Ten Minutes](http://javascript.infogami.com/Javascript_in_Ten_Minutes/), for experienced folks only. Might look a bit cryptic otherwise. :) **404 - Not Found**
 * [The JavaScript Tutorial*](http://javascript.info/)
 
 # Books
