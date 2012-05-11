@@ -16,3 +16,4 @@
 * [Tinycon](http://tommoor.github.com/tinycon/)
 * [turn.js](http://www.turnjs.com/)
 * [VisualSearch.js](http://documentcloud.github.com/visualsearch/)
+* [tiler.js](https://github.com/borbit/tiler)
