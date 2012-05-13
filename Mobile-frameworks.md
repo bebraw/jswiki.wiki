@@ -5,6 +5,13 @@
 * [DHTMLx Touch](http://dhtmlx.com/touch/)
 * [Jo Mobile](http://joapp.com/)
 * [Dojo Mobile](http://dojotoolkit.org/features/mobile)
+* [EmbedJS](http://uxebu.github.com/embedjs/)
+* [Lungojs](http://www.lungojs.com/)
+* [PhoneGap](http://phonegap.com/)
+* [QuoJS](http://quojs.tapquo.com/)
+* [unify](https://github.com/unify/unify)
+* [Zepto.js](http://zeptojs.com/)
+* [Mobify](http://www.mobify.com/)
 
 ***
-[also view touch frameworks](https://github.com/bebraw/jswiki/wiki/Touch)
+See also [touch frameworks](https://github.com/bebraw/jswiki/wiki/Touch)
