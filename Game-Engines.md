@@ -6,7 +6,6 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Akihabara](http://www.kesiev.com/akihabara/)|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
 [AllBinary Platform](https://www.ohloh.net/p/AllBinary-Platform)|Platform Dependent|AllBinary|2D/2.5D/3D|no|[API](https://github.com/AllBinary/AllBinary-Platform)|[github](https://github.com/AllBinary/AllBinary-Platform) |J2ME, Android, J2SE, HTML5, and more in 2013 (Adobe/Flash and Native)
 [atom](https://github.com/nornagon/atom)|2.8|BSD|2D, minimal|||[github](https://github.com/nornagon/atom)|A tiny game library intended to get out of the way and let you write your game.
-[Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)||Commercial|||||Obsolete. Company bought by Zynga. [E3 2010 Aves Engine Prototype "Suburban World"](http://www.youtube.com/watch?v=SmtQOB_KFzU)
 [bdge](https://github.com/Osmose/bdge)||||||[github](https://github.com/Osmose/bdge)|Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure).
 [BXG](http://www.bluega.com/bxg/)|150|Commercial|2D, Isometric, Orthogonal, Hexagonal
 [CAAT](http://labs.hyperandroid.com/animation)||MIT|2D, 3D WebGL|||[github](https://github.com/hyperandroid/CAAT)|multi-instance director-based Scene graph manager
@@ -57,7 +56,6 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [QuarkJS](https://github.com/quark-dev-team/quarkjs)|||2D||||Successor of CasualJS.
 [Red Locomotive](https://github.com/RobertWHurst/Red-Locomotive)|||2D, 2.5D||
 [The Render Engine](http://renderengine.com/)||MIT|2D||[API](http://renderengine.googlecode.com/svn/api/index.html). [Tutorials](http://renderengine.com/tutorials.php)|[google code](http://code.google.com/p/renderengine/source/browse/) |Object oriented. Cross-browser. Extensive API. Open-source. Supports canvas and DOM rendering. Support for Touch Input. Box2DJS Physics Engine [Features](http://renderengine.com/features.php)
-[Rocket Engine](http://rocketpack.fi/engine/)||Commercial|||||Obsolete. Company bought by Disney. Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
 [Rosewood](http://rosewoodjs.blogspot.com/)|||2D|||[github](https://github.com/vonkow/Rosewood) |Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
 [RPG JS](http://rpgjs.com/)|
 [Sarien.net interpreter](http://www.sarien.net/source)||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
@@ -85,3 +83,10 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [FlixelJS](https://github.com/BillyWM/FlixelJS)||MIT|2D|||[github](https://github.com/BillyWM/FlixelJS) |[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0)
 [IvanK](http://lib.ivank.net/)|60k|Free software, original source not open|
 [Spaceport](http://spaceport.io/home)|spaceport.js is 30K|Commercial|2D, Flash-like|yes, not publicly available|[API](http://docs.spaceport.io)||Supports multiple targets (iOS, Android, Flash, HTML5). Same API as ActionScript 3, hardware accelerated vector graphics automatically converted from Flash SWFs
+
+## Obsolete
+
+Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
+:-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
+[Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)||Commercial|||||Obsolete. Company bought by Zynga. [E3 2010 Aves Engine Prototype "Suburban World"](http://www.youtube.com/watch?v=SmtQOB_KFzU)
+[Rocket Engine](http://rocketpack.fi/engine/)||Commercial|||||Obsolete. Company bought by Disney. Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
