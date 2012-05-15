@@ -15,7 +15,6 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [gee.js](https://github.com/georgealways/gee)                  |
 [gury.js](http://github.com/rsandor/gury/blob/master/gury.js)                ||10||no||||yes|
 [HTML5 Canvas Library](https://canvastoolkit.codeplex.com/)||12|
-[IvanK](http://lib.ivank.net/)|0.50||Free software, original source not open|
 [KineticJS](http://www.kineticjs.com/)|
 [Layered Canvas Library](http://code.google.com/p/layered-canvas-library/)  ||21|||||||Not maintained anymore
 [Libcanvas](https://github.com/beatgammit/libcanvas)                  |||||||||Convenience methods
@@ -25,7 +24,6 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [NeonCanvas](https://github.com/Solovei95/neon)|||AGPLv3|
 [oCanvas](http://ocanvas.org/)                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
 [Paper.js](http://paperjs.org/)            |
-[webgl-2d](https://github.com/gameclosure/webgl-2d)                   |||||||||Canvas in WebGL
 
 ## Applications
 
