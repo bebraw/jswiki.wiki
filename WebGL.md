@@ -23,7 +23,10 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 
 ## 2D
 
-* [IvanK](http://lib.ivank.net/)
+Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Docs | Notes |
+:-----------|:------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|
+[IvanK](http://lib.ivank.net/)|0.50||Free software, original source not open|
+[webgl-2d](https://github.com/gameclosure/webgl-2d)|||||||||Canvas in WebGL
 
 ## WebGL Helpers
 
