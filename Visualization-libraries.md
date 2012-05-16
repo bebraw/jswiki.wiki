@@ -32,6 +32,8 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [TufteGraph](http://xaviershay.github.com/tufte-graph/)|
 [SIMILE Widgets Timeline](http://www.simile-widgets.org/timeline/)|
 [RGraph](http://www.rgraph.net/)|
+[Dracula](https://github.com/strathausen/dracula)|
+[VivaGraphJS](https://github.com/anvaka/VivaGraphJS)|
 
 ## Other
 
