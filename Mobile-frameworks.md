@@ -12,6 +12,7 @@
 * [unify](https://github.com/unify/unify)
 * [Zepto.js](http://zeptojs.com/)
 * [Mobify](http://www.mobify.com/)
+* [Trigger.io](https://trigger.io/)
 
 ***
 See also [touch frameworks](https://github.com/bebraw/jswiki/wiki/Touch)
