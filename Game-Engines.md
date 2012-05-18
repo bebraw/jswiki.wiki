@@ -16,7 +16,6 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Construct 2](http://www.scirra.com/construct2)||Commercial (early adopter, $32 or $169) + Free Version|2D||||Construct 2 is a visual HTML5 game development tool for Windows. Aimed for both beginners and advanced users. 
 [Crafty](http://craftyjs.com/)|8.7KB|GPL, MIT|||[API](http://craftyjs.com/api)|[github](https://github.com/craftyjs/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Javascript Game Engine with CSS. Aimed for beginners
-[Diggy](https://github.com/lostdecade/diggy)||BSD||||[github](https://github.com/lostdecade/diggy) |DHTML-based, abandoned
 [Effect Games](http://www.effectgames.com/effect/)|||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
 [enchant.js](https://github.com/wise9/enchant.js)||GPL, MIT|
 [EntityJS](http://entityjs.com)|27kb|MIT|2D|yes|[API](http://entityjs.com/api)|[github](https://github.com/bendangelo/entityjs)|Flexible javascript game engine utlizing entity-component design. Supports sprites, animation, collision, keyboard, mouse, math and more.
@@ -89,4 +88,5 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)||Commercial|||||Obsolete. Company bought by Zynga. [E3 2010 Aves Engine Prototype "Suburban World"](http://www.youtube.com/watch?v=SmtQOB_KFzU)
+[Diggy](https://github.com/lostdecade/diggy)||BSD||||[github](https://github.com/lostdecade/diggy) |DHTML-based, abandoned
 [Rocket Engine](http://rocketpack.fi/engine/)||Commercial|||||Obsolete. Company bought by Disney. Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
