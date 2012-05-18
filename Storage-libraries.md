@@ -13,3 +13,4 @@ These libraries allow you to persist data across browser sessions. Usually they 
 * [PouchDB](https://github.com/mikeal/pouchdb) - Portable implementation of CouchDB
 * [BankersBox](https://github.com/twilio/BankersBox) - A redis-like wrapper for javascript data storage using localStorage as the default persistent data-store.
 * [lostorage.js](https://github.com/js-coder/lostorage.js)
+* [sql.js](https://github.com/kripken/sql.js) - SQLite realisation on JS
