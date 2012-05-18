@@ -9,6 +9,7 @@
 * [Transparency](https://github.com/leonidas/transparency)
 * [JUST](https://github.com/baryshev/just)
 * [jQote2](https://github.com/aefxx/jQote2) - [Blog post](http://aefxx.com/jquery-plugins/jqote2/)
+* [JsRender](https://github.com/BorisMoore/jsrender)
 
 ## Other
 
