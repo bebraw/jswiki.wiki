@@ -1,37 +1,37 @@
-* [LMD](https://github.com/azproduction/lmd) - Lazy Module Declaration. Tiny and flexible loader+builder
-* [html5-preloader](http://code.google.com/p/html5-preloader/)
-* [JSL](http://www.andresvidal.com/jsl)
-* [LABjs](http://labjs.com/)
-* [yepnope.js](http://yepnopejs.com/)
-* [head.js](http://headjs.com/)
-* [ControlJS](http://stevesouders.com/controljs/)
-* [load.js](https://github.com/chriso/load.js)
 * [$script.js](http://www.dustindiaz.com/scriptjs/)
-* [lazyload](https://github.com/rgrove/lazyload/)
-* [DeferJS](https://github.com/BorisMoore/DeferJS) - Contains also a jQuery specific version.
-* [jQI](https://github.com/Cerdic/jQl)
-* [YUI 3: Get](http://developer.yahoo.com/yui/3/get/)
-* [dominatejs](https://github.com/cdata/dominatejs)
+* [AJILE](http://ajile.net/) - Compatible with a wide range of modern and ancient browsers.
 * [bootstrap](https://bitbucket.org/scott_koon/bootstrap/src/a94d219da3e9/README)
-* [StealJS](http://jupiterjs.com/news/stealjs-script-manager)
-* [DominateJS](https://github.com/cdata/dominatejs)
 * [BravoJS](http://code.google.com/p/bravojs/)
-* [NBL.js](http://berklee.github.com/nbl/)
+* [ControlJS](http://stevesouders.com/controljs/)
+* [DeferJS](https://github.com/BorisMoore/DeferJS) - Contains also a jQuery specific version.
+* [DominateJS](https://github.com/cdata/dominatejs)
+* [head.js](http://headjs.com/)
+* [Helios Kernel](http://home.gna.org/helios/kernel/) - traditional **include**-way of declaring dependences (also features dynamic modules (un)loading and progress report)
+* [html5-preloader](http://code.google.com/p/html5-preloader/)
 * [Hydra.js](http://tcorral.github.com/Hydra.js/)
 * [includejs](https://github.com/jamon/includejs)
-* [yuno](https://github.com/WebReflection/yuno)
+* [jQI](https://github.com/Cerdic/jQl)
+* [JSL](http://www.andresvidal.com/jsl)
+* [LABjs](http://labjs.com/)
+* [lazyload](https://github.com/rgrove/lazyload/)
+* [LMD](https://github.com/azproduction/lmd) - Lazy Module Declaration. Tiny and flexible loader+builder
+* [load.js](https://github.com/chriso/load.js)
+* [NBL.js](http://berklee.github.com/nbl/)
+* [StealJS](http://jupiterjs.com/news/stealjs-script-manager)
 * [wreq](https://github.com/substack/wreq)
-* [Helios Kernel](http://home.gna.org/helios/kernel/) - traditional **include**-way of declaring dependences (also features dynamic modules (un)loading and progress report)
+* [yepnope.js](http://yepnopejs.com/)
+* [YUI 3: Get](http://developer.yahoo.com/yui/3/get/)
+* [yuno](https://github.com/WebReflection/yuno)
 
 ## AMD
 
 These libraries conform to the [AMD module definition](http://wiki.commonjs.org/wiki/Modules/AsynchronousDefinition).
 
-* [RequireJS](http://requirejs.org/)
+* [almond](https://github.com/jrburke/almond) - A minimal AMD API implementation for use after optimized builds.
+* [bdLoad](http://bdframework.org/bdLoad/)
 * [curl](https://github.com/unscriptable/curl)
 * [loader-js](https://github.com/pinf/loader-js)
-* [bdLoad](http://bdframework.org/bdLoad/)
-* [almond](https://github.com/jrburke/almond) - A minimal AMD API implementation for use after optimized builds.
+* [RequireJS](http://requirejs.org/)
 
 ## Other
 
