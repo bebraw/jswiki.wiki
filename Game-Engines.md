@@ -52,7 +52,6 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [RPG JS](http://rpgjs.com/)|
 [Sarien.net interpreter](http://www.sarien.net/source)||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
 [Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
-[SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
 [Sprite.js](https://github.com/batiste/sprite.js)|23K|BSD|2D|HTML5 Game framework|[API](http://readthedocs.org/docs/spritejs/en/latest/)|[github](https://github.com/batiste/sprite.js)
 [Steppe](https://github.com/andrewjbaker/Steppe)|||2.5D||||Raycast landscape renderer, not full engine (yet). 2D canvas, no WebGL! Includes a PHP port for server-side rendering where the HTML5 canvas element isn't supported.
 [Traffic Cone](http://github.com/j03m/trafficcone)||MIT|2D-2.5D|||[github](http://github.com/j03m/trafficcone)|Traffic Cone is a 2D and isometric tile based game engine written for html5. It makes complex animations of sprites and tiles based worlds fairly simple. 
@@ -95,3 +94,4 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)||Commercial|||||Obsolete. Company bought by Zynga. [E3 2010 Aves Engine Prototype "Suburban World"](http://www.youtube.com/watch?v=SmtQOB_KFzU)
 [Diggy](https://github.com/lostdecade/diggy)||BSD||||[github](https://github.com/lostdecade/diggy) |DHTML-based, abandoned
 [Rocket Engine](http://rocketpack.fi/engine/)||Commercial|||||Obsolete. Company bought by Disney. Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
+[SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
