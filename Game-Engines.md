@@ -2,7 +2,6 @@ This table contains primarily HTML5 based game engines and frameworks. You might
 
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
-[ActionJS](https://github.com/neoziro/actionJS)||||no||[github](https://github.com/neoziro/actionJS)|AS3 like in Javascript
 [Akihabara](http://www.kesiev.com/akihabara/)|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
 [AllBinary Platform](https://www.ohloh.net/p/AllBinary-Platform)|Platform Dependent|AllBinary|2D/2.5D/3D|no|[API](https://github.com/AllBinary/AllBinary-Platform)|[github](https://github.com/AllBinary/AllBinary-Platform) |J2ME, Android, J2SE, HTML5, and more in 2013 (Adobe/Flash and Native)
 [atom](https://github.com/nornagon/atom)|2.8|BSD|2D, minimal|||[github](https://github.com/nornagon/atom)|A tiny game library intended to get out of the way and let you write your game.
@@ -75,6 +74,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
+[ActionJS](https://github.com/neoziro/actionJS)||||no||[github](https://github.com/neoziro/actionJS)|AS3 like in Javascript
 [CasualJS](http://code.google.com/p/casualjs/)|215kb zipped|Apache 2.0|2D, Flash-like|no|[API](http://www.riaidea.com/html5/casualjs/doc/)|[google code](http://code.google.com/p/casualjs/)|CasualJS provides seamless transition to HTML5 from ActionScript 3.0. Features include frame-based rendering and object collisions.
 [Doodle-js](http://lamberta.org/doodle-js)|17k, gzipped|BSD|2D, Flash-like|||[github](https://github.com/lamberta/doodle-js)|JavaScript animation library for Canvas. Features a scene graph and event handling. Easy to add to an existing page element where Flash no longer displays.
 [EaselJS](http://easeljs.com/)|575kb zipped|MIT|2D, Flash-like||[API](http://easeljs.com/docs/)|[github](https://github.com/gskinner/EaselJS)|Developed by Grant Skinner, retained graphics mode for canvas including a full, hierarchical display list.
