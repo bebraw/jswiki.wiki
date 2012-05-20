@@ -6,32 +6,26 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [AllBinary Platform](https://www.ohloh.net/p/AllBinary-Platform)|Platform Dependent|AllBinary|2D/2.5D/3D|no|[API](https://github.com/AllBinary/AllBinary-Platform)|[github](https://github.com/AllBinary/AllBinary-Platform) |J2ME, Android, J2SE, HTML5, and more in 2013 (Adobe/Flash and Native)
 [atom](https://github.com/nornagon/atom)|2.8|BSD|2D, minimal|||[github](https://github.com/nornagon/atom)|A tiny game library intended to get out of the way and let you write your game.
 [bdge](https://github.com/Osmose/bdge)||||||[github](https://github.com/Osmose/bdge)|Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure).
-[BXG](http://www.bluega.com/bxg/)|150|Commercial|2D, Isometric, Orthogonal, Hexagonal
 [CAAT](http://labs.hyperandroid.com/animation)||MIT|2D, 3D WebGL|||[github](https://github.com/hyperandroid/CAAT)|multi-instance director-based Scene graph manager
 [Canvex](http://canvex.lazyilluminati.com/)|||FPS||||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
 [ChesterGL](http://github.com/funkaster/ChesterGL/)||MIT|2D (WebGL/Canvas),iso,ortho||[tests](http://funkaster.github.com/ChesterGL/test/)|[github](http://github.com/funkaster/ChesterGL/)|ChesterGL is a simple scene-based 2d rendering engine, with full support for WebGL and a simple (automatic) fallback to canvas when there's no WebGL support. Support time-based actions and animations as well as TMX files and spritesheets.
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||Tile based||||clanfx is a 2D, tile-based Javascript game engine developed using Javascript and CSS. It currently works in Firefox, Epiphany and Opera browsers. Features include many animated sprites, spell effects, buildings, tiles/textures and basic game AI.
 [Cocos2D](http://cocos2d-javascript.org)||MIT|2D||[API](http://cocos2d-javascript.org/documentation/)|[github](https://github.com/RyanWilliams/cocos2d-javascript) |Cocos2d-javascript is a 2D game/graphics engine based on cocos2d-iphone but designed to run in the web browser. It uses the latest features available in HTML 5 allowing real-time rendering of 2D graphics without the need for plug-ins such as Adobe Flash
-[Construct 2](http://www.scirra.com/construct2)||Commercial (early adopter, $32 or $169) + Free Version|2D||||Construct 2 is a visual HTML5 game development tool for Windows. Aimed for both beginners and advanced users. 
 [Crafty](http://craftyjs.com/)|8.7KB|GPL, MIT|||[API](http://craftyjs.com/api)|[github](https://github.com/craftyjs/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Javascript Game Engine with CSS. Aimed for beginners
 [Effect Games](http://www.effectgames.com/effect/)|||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
 [enchant.js](https://github.com/wise9/enchant.js)||GPL, MIT|
 [EntityJS](http://entityjs.com)|27kb|MIT|2D|yes|[API](http://entityjs.com/api)|[github](https://github.com/bendangelo/entityjs)|Flexible javascript game engine utlizing entity-component design. Supports sprites, animation, collision, keyboard, mouse, math and more.
 [Flax](http://flax.ie/category/flax-game-engine/)||Apache 2.0|||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [About](http://flax.ie/about/)
-[Float Engine](http://www.isometricplay.com/float-engine)||Commercial|2D, Isometric and Tile Based||||Float Engine is a 2d,isometric and tile based game engine built entirely using existing native web technologies such as HTML5, CSS3 and JavaScript 
 [GameJs](http://gamejs.org/)|20-80KB|MIT|2D|yes|[API](http://gamejs.org/api/). [Tutorial](https://github.com/oberhamsi/gamejs/blob/master/docs/how-to-get-something-on-the-screen-and-move-it.md)|[github](https://github.com/oberhamsi/gamejs) | similar to PyGame (easy) for Canvas only. CommonJs modules. Comes with development server (only Java needed).
 [gameQuery](http://gamequeryjs.com/)||MIT|||[API](http://gamequeryjs.com/documentation/api). [Docs](http://gamequeryjs.com/documentation)|[github](https://github.com/onaluf/gameQuery) |gameQuery is a jQuery plug-in to help make javascript game development easier by adding some simple game-related classes. It's still in an early stage of development and may change a lot in future versions.
 [GammaJS](http://gammajs.org/)||MIT|2.5D Platform|[Tests](http://example.gammajs.org/)|[API](http://gammajs.org/api/docs/gma.html). [Tutorials](http://gammajs.org/intro/tutorials.html). [Topics](http://gammajs.org/topics/index.html)|[github](https://github.com/Royce/GammaJS) |Gamma is a new Javascript library which can be used to create 2.5D platform games for a web browser using the power of HTML, JavaScript, CSS and WebGL.
-[Geom](http://www.pelisali.net/geom/)|| Commercial ($69)|2D||[Docs](http://www.pelisali.net/geom/documention)||Javascript / HTML5 Game and Content Engine with Pro Editor.
 [Gladius](https://github.com/gladiusjs/gladius-core)||MIT|3D|yes||[github](https://github.com/gladiusjs/gladius-core)|Modular 3D engine, w/ entity/component system, event system, extension framework
 [gTile](http://game.tyler-dewitt.com/)|||Tile based|
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)||GPL2, MIT|||[API](http://gogomakeplay.com/gmp/api). [Manual](http://gogomakeplay.com/gmp/manual)||Emphasis on speed and simplicity, "easy to learn and use"
 [Hydra](http://github.com/aduros/hydra)||MIT||||[github](http://github.com/aduros/hydra) |Geared towards mobile, powering a few small commercial games. There's no documentation at all, so I wouldn't recommend it to users, but some pieces may be of interest to other engine developers, such as: How to build a library compatible with Closure Compiler's advanced optimizations, using CSS3 transitions for game animation in a sane way, and abstracting touch events to allow the use of a mouse when playing mobile games on the desktop
 [Hydrax](https://github.com/dionjwa/Hydrax)||MIT||||[github](https://github.com/dionjwa/Hydrax) |Haxe port of the PushButton Engine, works with js (css and canvas), flash, and soon C++.  
 [ingenioJS](http://github.com/martensms/ingenioJS)| <2KB | GPL | 2D/2.5D RPG Engine || yes,included |[github](http://github.com/martensms/ingenioJS) | JavaScript / HTML5 RPG Game Engine. Its structure allows independent rendering methods, such as WebGL, Canvas or DOM Elements. By default it makes usage of DOM Elements and a 2D environment. Currently Tile-Based and 2D, can be easily used for 2.5D and other Rendering Methods.
-[Impact](http://impactjs.com/)|| Commercial ($99)|2D||[Docs](http://impactjs.com/documentation). [API](http://impactjs.com/documentation/class-reference)||Javascript / HTML5 Game Engine with world editor. [Video tutorial](http://impactjs.com/documentation/video-tutorial-create-a-game)
-[Isogenic Engine](http://www.isogenicengine.com)||Commercial + Free Version|Isometric & 2D||[Docs & API](http://www.isogenicengine.com/documentation/)||HTML5 Isometric & 2D Game Engine. Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based hosting. Realtime networking. Support for canvas and HTML-based output, Node.js + MongoDB. Physics support using Box2D.
 [j5g3](http://hackerhosting.com/j5g3/www/)||GPLv3||||[github](https://github.com/giancarlo/j5g3)|Still WIP
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)||GPL|||||Emphasis on gravity/physics/collision detection; uses HTML5 Canvas and ExplorerCanvas for IE support. Focus on limiting CPU usage. 
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||GPL|||||Abandoned. Provides relatively simple routines for animation, sprites, collision detection and control.
@@ -64,11 +58,22 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Traffic Cone](http://github.com/j03m/trafficcone)||MIT|2D-2.5D|||[github](http://github.com/j03m/trafficcone)|Traffic Cone is a 2D and isometric tile based game engine written for html5. It makes complex animations of sprites and tiles based worlds fairly simple. 
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||Platform|
 [TuteiJS](https://github.com/tutei/tuteijs)||MIT|2D|||[github](https://github.com/tutei/tuteijs) |Demos: 
-[UltimateJS](http://www.logicking.com/index.php?page=html5)||Commercial|2D|||[github](https://github.com/logicking/UltimateJS)|Cross-platform, target mobile platforms. Box2D integration. Scene Editor. Cross-platform sounds. 
-[Unity3D](http://unity3d.com/)||Commercial|3D||||JS backend
 [vegalib](http://code.google.com/p/vegalib/)||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/)|
 [xc.js](http://www.getxc.org/)||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) |xc.js is a framework for HTML Canvas games in Javascript
 [WebSonic](https://github.com/coreh/WebSonic/)||BSD|3D||[Docs](https://github.com/Coreh/WebSonic/blob/master/README.md)|[github](https://github.com/Coreh/WebSonic/) | WebSonic is a Sonic engine showcased on Sonic Retro in 2010
+
+## Commercial
+
+Name | Size (KB) | Pricing | Type | Docs | Notes |
+:-----------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
+[BXG](http://www.bluega.com/bxg/)|150||2D, Isometric, Orthogonal, Hexagonal|
+[Construct 2](http://www.scirra.com/construct2)||Early adopter, $32 or $169 + Free Version|2D||Construct 2 is a visual HTML5 game development tool for Windows. Aimed for both beginners and advanced users.
+[Float Engine](http://www.isometricplay.com/float-engine)||2D, Isometric and Tile Based|||Float Engine is a 2d,isometric and tile based game engine built entirely using existing native web technologies such as HTML5, CSS3 and JavaScript
+[Geom](http://www.pelisali.net/geom/)||$69|2D|[Docs](http://www.pelisali.net/geom/documention)|Javascript / HTML5 Game and Content Engine with Pro Editor.
+[Impact](http://impactjs.com/)||$99|2D|[Docs](http://impactjs.com/documentation). [API](http://impactjs.com/documentation/class-reference)|Javascript / HTML5 Game Engine with world editor. [Video tutorial](http://impactjs.com/documentation/video-tutorial-create-a-game)
+[Isogenic Engine](http://www.isogenicengine.com)||Commercial + Free Version|Isometric & 2D|[Docs & API](http://www.isogenicengine.com/documentation/)|HTML5 Isometric & 2D Game Engine. Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based hosting. Realtime networking. Support for canvas and HTML-based output, Node.js + MongoDB. Physics support using Box2D.
+[UltimateJS](http://www.logicking.com/index.php?page=html5)|||2D||Cross-platform, target mobile platforms. Box2D integration. Scene Editor. Cross-platform sounds. [github](https://github.com/logicking/UltimateJS)
+[Unity3D](http://unity3d.com/)|||3D||JS backend
 
 ## Inspired by Flash
 
