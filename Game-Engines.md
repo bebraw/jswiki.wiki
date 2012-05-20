@@ -4,14 +4,12 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
 [Akihabara](http://www.kesiev.com/akihabara/)|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
 [AllBinary Platform](https://www.ohloh.net/p/AllBinary-Platform)|Platform Dependent|AllBinary|2D/2.5D/3D|no|[API](https://github.com/AllBinary/AllBinary-Platform)|[github](https://github.com/AllBinary/AllBinary-Platform) |J2ME, Android, J2SE, HTML5, and more in 2013 (Adobe/Flash and Native)
-[atom](https://github.com/nornagon/atom)|2.8|BSD|2D, minimal|||[github](https://github.com/nornagon/atom)|A tiny game library intended to get out of the way and let you write your game.
 [bdge](https://github.com/Osmose/bdge)||||||[github](https://github.com/Osmose/bdge)|Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure).
 [CAAT](http://labs.hyperandroid.com/animation)||MIT|2D, 3D WebGL|||[github](https://github.com/hyperandroid/CAAT)|multi-instance director-based Scene graph manager
 [Canvex](http://canvex.lazyilluminati.com/)|||FPS||||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
 [ChesterGL](http://github.com/funkaster/ChesterGL/)||MIT|2D (WebGL/Canvas),iso,ortho||[tests](http://funkaster.github.com/ChesterGL/test/)|[github](http://github.com/funkaster/ChesterGL/)|ChesterGL is a simple scene-based 2d rendering engine, with full support for WebGL and a simple (automatic) fallback to canvas when there's no WebGL support. Support time-based actions and animations as well as TMX files and spritesheets.
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||Tile based||||clanfx is a 2D, tile-based Javascript game engine developed using Javascript and CSS. It currently works in Firefox, Epiphany and Opera browsers. Features include many animated sprites, spell effects, buildings, tiles/textures and basic game AI.
 [Cocos2D](http://cocos2d-javascript.org)||MIT|2D||[API](http://cocos2d-javascript.org/documentation/)|[github](https://github.com/RyanWilliams/cocos2d-javascript) |Cocos2d-javascript is a 2D game/graphics engine based on cocos2d-iphone but designed to run in the web browser. It uses the latest features available in HTML 5 allowing real-time rendering of 2D graphics without the need for plug-ins such as Adobe Flash
-[Crafty](http://craftyjs.com/)|8.7KB|GPL, MIT|||[API](http://craftyjs.com/api)|[github](https://github.com/craftyjs/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Javascript Game Engine with CSS. Aimed for beginners
 [Effect Games](http://www.effectgames.com/effect/)|||||||Effect Games provides free, online tools for building, sharing and playing your own browser based games.
 [enchant.js](https://github.com/wise9/enchant.js)||GPL, MIT|
@@ -36,7 +34,6 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [js-verge](https://github.com/mcgrue/js-verge)||MIT|2D|||[github](https://github.com/mcgrue/js-verge) |A javascript game engine largely based on (and importing file assets from) the VERGE game engine. [Demo](http://spriteright.com/)
 [LimeJS](http://www.limejs.com/)||Apache License|||[API](http://limejs.digitalfruit.ee/docs/)|[github](https://github.com/digitalfruit/limejs) |Special attention to touchscreen devices. HTML5 game framework for fast, native-experience games for all modern touchscreens and desktop browsers.
 [MelonJS](http://www.melonjs.org/)||unknown||||[github](https://github.com/obiot/melonJS)|Can use Tiled Map Editor, the engine is declared "lightweight"
-[Mibbu](http://mibbu.eu)|4.35KB (gzip 1.81KB)|MIT|micro-framework for fast prototyping||[Mibbu page](http://mibbu.eu)|[github](https://github.com/michalbe/mibbu)|[blog post](http://michalbe.blogspot.com/2011/05/mibbu-javascript-microframework-for.html)
 [Monwarp](https://github.com/monteslu/monwarp)||||||[github](https://github.com/monteslu/monwarp)|Simple game engine based on using dojo toolkit with box2dweb integration.
 [Paladin](https://github.com/alankligman/paladin)|
 [PixieEngine](http://pixieengine.com/)||MIT||Yes|[Docs](http://pixieengine.com/production/projects/6/docs/index.html) [Tutorials](http://blog.pixieengine.com/category/tutorial/)|[PixieDust](https://github.com/PixieEngine/PixieDust) [IDE](https://github.com/PixieEngine/pixieengine.com)|Hosted IDE with easy import and export. CoffeeScript support.
@@ -51,15 +48,23 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Rosewood](http://rosewoodjs.blogspot.com/)|||2D|||[github](https://github.com/vonkow/Rosewood) |Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
 [RPG JS](http://rpgjs.com/)|
 [Sarien.net interpreter](http://www.sarien.net/source)||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
-[Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
 [Sprite.js](https://github.com/batiste/sprite.js)|23K|BSD|2D|HTML5 Game framework|[API](http://readthedocs.org/docs/spritejs/en/latest/)|[github](https://github.com/batiste/sprite.js)
 [Steppe](https://github.com/andrewjbaker/Steppe)|||2.5D||||Raycast landscape renderer, not full engine (yet). 2D canvas, no WebGL! Includes a PHP port for server-side rendering where the HTML5 canvas element isn't supported.
 [Traffic Cone](http://github.com/j03m/trafficcone)||MIT|2D-2.5D|||[github](http://github.com/j03m/trafficcone)|Traffic Cone is a 2D and isometric tile based game engine written for html5. It makes complex animations of sprites and tiles based worlds fairly simple. 
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||Platform|
-[TuteiJS](https://github.com/tutei/tuteijs)||MIT|2D|||[github](https://github.com/tutei/tuteijs) |Demos: 
+[TuteiJS](https://github.com/tutei/tuteijs)||MIT|2D|||[github](https://github.com/tutei/tuteijs)|
 [vegalib](http://code.google.com/p/vegalib/)||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/)|
 [xc.js](http://www.getxc.org/)||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) |xc.js is a framework for HTML Canvas games in Javascript
 [WebSonic](https://github.com/coreh/WebSonic/)||BSD|3D||[Docs](https://github.com/Coreh/WebSonic/blob/master/README.md)|[github](https://github.com/Coreh/WebSonic/) | WebSonic is a Sonic engine showcased on Sonic Retro in 2010
+
+## Lightweight
+
+Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
+:-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
+[atom](https://github.com/nornagon/atom)|2.8|BSD|2D, minimal|||[github](https://github.com/nornagon/atom)|A tiny game library intended to get out of the way and let you write your game.
+[Crafty](http://craftyjs.com/)|8.7KB|GPL, MIT|||[API](http://craftyjs.com/api)|[github](https://github.com/craftyjs/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
+[Mibbu](http://mibbu.eu)|4.35KB (gzip 1.81KB)|MIT|micro-framework for fast prototyping||[Mibbu page](http://mibbu.eu)|[github](https://github.com/michalbe/mibbu)|[blog post](http://michalbe.blogspot.com/2011/05/mibbu-javascript-microframework-for.html)
+[Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
 
 ## Commercial
 
