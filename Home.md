@@ -57,10 +57,6 @@ The following lists contain main categories of this site (sorted roughly based o
 
 * [[Async / Control Flow / Event|Async---Control-Flow---Event-Libraries]]
 * [[Class System]]
-* [[Code protection|Code-protection]]
-* [[Compilers and Parsers|https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS]]
-* [[Debugging Tools]]
-* [[Documentation Tools]]
 * [[DOM]]
 * [[Functional programming]]
 * [[HTML5 Cross Browser Polyfills|https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
@@ -69,7 +65,14 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Routing]]
 * [[Session]]
 * [[Selector libraries]]
+
+## Development
+
 * [[Build Utilities]]
+* [[Code protection|Code-protection]]
+* [[Compilers and Parsers|https://github.com/jashkenas/coffee-script/wiki/List-of-languages-that-compile-to-JS]]
+* [[Debugging Tools]]
+* [[Documentation Tools]]
 
 ## Applications
 
