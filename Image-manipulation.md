@@ -22,3 +22,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 * [HTML5′s canvas Part II: Pixel Manipulation](http://beej.us/blog/2010/02/html5s-canvas-part-ii-pixel-manipulation/)
 * [HTML5 Canvas and globalCompositeOperation](http://beej.us/blog/2010/11/html5-canvas-and-globalcompositeoperation/)
 * [Faster Canvas Pixel Manipulation with Typed Arrays](http://hacks.mozilla.org/2011/12/faster-canvas-pixel-manipulation-with-typed-arrays/)
+* [The pxl effect with javascript and canvas (and maths)](http://revdancatt.com/2012/03/31/the-pxl-effect-with-javascript-and-canvas-and-maths/)
