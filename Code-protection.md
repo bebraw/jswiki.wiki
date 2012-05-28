@@ -18,6 +18,7 @@
 * [JavaScript Scrambler](http://www.quadhead.de/jss.html)
 * [HTML Protect](http://java-applets.org/javascript-obfuscator-linux.html)
 * [IonCube HTML Obfuscator](http://www.ioncube.com/html_encoder.php)
+* [Horrible.js](https://github.com/TShadwell/Horrible.js)
 
 ## References
 
