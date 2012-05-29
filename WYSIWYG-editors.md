@@ -25,6 +25,7 @@
 * [Create](http://createjs.org/)
 * [Hallo](http://bergie.github.com/hallo/)
 * [WYSIWYG](http://maccman.github.com/wysiwyg/) (jQuery)
+* [Redactor](http://redactorjs.com/) (jQuery)
 
 ## Heavyweights
 
