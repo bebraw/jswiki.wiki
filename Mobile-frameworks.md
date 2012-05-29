@@ -14,6 +14,7 @@
 * [Mobify](http://www.mobify.com/)
 * [Trigger.io](https://trigger.io/)
 * [AppGyver](http://www.appgyver.com/)
+* [QuipoJS](http://quipojs.quipoapps.com/)
 
 ***
 See also [touch frameworks](https://github.com/bebraw/jswiki/wiki/Touch)
