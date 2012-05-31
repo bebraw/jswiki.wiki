@@ -14,6 +14,7 @@
 * [reveal.js](https://github.com/hakimel/reveal.js) - [Demo](http://lab.hakim.se/reveal-js/)
 * [Awwation](https://github.com/adityab/Awwation)
 * [Fathom](http://markdalgleish.com/projects/fathom/)
+* [perkele.js](https://github.com/kpuputti/perkele.js)
 
 ## Other
 
