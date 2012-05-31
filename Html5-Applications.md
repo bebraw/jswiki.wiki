@@ -3,7 +3,7 @@ This page should contain good examples of HTML5 applications for inspiration. Fe
 * [Muro](http://muro.deviantart.com/) - Sketching application for DeviantArt.
 * [Pixie](http://pixieengine.com/pixel-editor) - HTML5 based pixel editor. [Source](https://github.com/STRd6/pixie.strd6.com)
 * [Sketchpad](http://mugtug.com/sketchpad/) - Sketching application.
-* [Pinelo](http://apps.facebook.com/pineloapp/) - Facebook Procedural Drawing App.
+* [Pinelo](http://apps.facebook.com/pineloapp/) - Facebook Procedural Drawing App. **Not Available**
 * [Recursion Toy](https://github.com/soulwire/Recursion-Toy)
 * [Automatoon](http://www.automatoon.com/) - Animation app.
 * [Grooveshark](http://grooveshark.com/) - Music search and stream service
