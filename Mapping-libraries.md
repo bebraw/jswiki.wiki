@@ -4,6 +4,7 @@
 * [OpenLayers](http://www.openlayers.org/)
 * [jump](http://eikes.github.com/jump/) - jQuery plugin
 * [Leaflet](http://leaflet.cloudmade.com/)
+* [gmaps.js](http://hpneo.github.com/gmaps/)
 
 ## Other
 
