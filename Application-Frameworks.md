@@ -20,6 +20,7 @@
 * [Erbix](http://www.erbix.com/)
 * [Atom](https://github.com/theshock/atomjs) - Atom is compact JavaScript framework oriented on modern browsers, which allows to support quite broad list of features without keeping a lot of cruft necessary to implement them in old browsers. MIT/LGPL.
 * [batman.js](http://batmanjs.org/)
+* [Chaplin](https://github.com/chaplinjs/chaplin): great application structure on top of backbone.js.
 * [Google Closure Library](http://code.google.com/closure/library/)
 * [neon](http://neonjs.com/) - The fat-free open source Javascript framework. Weighs less than 4k minified and gzipped.
 * [Asana Luna](http://asana.com/luna/)
