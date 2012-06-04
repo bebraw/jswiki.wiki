@@ -24,6 +24,7 @@
 
 * [Pixie](https://github.com/STRd6/pixie.strd6.com) - HTML5 based pixel editor. [Demo](http://pixie.strd6.com/) Editor's note: This might have to go to an "applications" page.
 * [Stick Portal](https://github.com/glinden/stick-portal)
+* [Liberated Pixel Cup Demo](http://lpc.opengameart.org/static/lpc-style-guide/demo.html)
 
 ## Other
 
