@@ -14,3 +14,6 @@ These libraries allow you to persist data across browser sessions. Usually they 
 * [BankersBox](https://github.com/twilio/BankersBox) - A redis-like wrapper for javascript data storage using localStorage as the default persistent data-store.
 * [lostorage.js](https://github.com/js-coder/lostorage.js)
 * [sql.js](https://github.com/kripken/sql.js) - SQLite realisation on JS
+
+
+In addition you might want to check out [filer](https://github.com/ebidel/filer.js). It wraps [HTML5 Filesystem API](http://dev.w3.org/2009/dap/file-system/pub/FileSystem/). See also [this article](http://ericbidelman.tumblr.com/post/14866798359/introducing-filer-js).
