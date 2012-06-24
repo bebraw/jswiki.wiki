@@ -17,6 +17,7 @@
 * [Mojito](https://github.com/yahoo/mojito/)
 * [AngularJS](http://angularjs.org)
 * [Ember.js](http://emberjs.com)
+* [Chaplin](https://github.com/chaplinjs/chaplin) — MVP framework on top of Backbone.js.
 
 ## Other
 
