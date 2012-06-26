@@ -2,6 +2,7 @@ JavaScript libraries related to different file types.
 
 * Audio: https://github.com/ofmlabs/projects
 * BMP: https://github.com/devongovett/bmp.js
+* FLAC: https://github.com/ofmlabs/flac.js
 * Flash: https://github.com/tobeytailor/gordon
 * GIF: http://slbkbs.org/jsgif
 * EPUB: https://github.com/augustl/js-epub
@@ -10,10 +11,10 @@ JavaScript libraries related to different file types.
 * Java: https://github.com/notmasteryet/jvm-js, https://github.com/nzakas/props2js (.properties files only)
 * JPEG: https://github.com/notmasteryet/jpgjs , http://www.syntensity.com/static/openjpeg.html
 * MP3: http://jsmad.org/
+* OGG: https://github.com/jsantell/ogg.js
 * PDF: https://github.com/mozilla/pdf.js
 * PNG: https://github.com/devongovett/png.js , https://github.com/pkrumins/node-png
 * PSD: http://meltingice.github.com/psd.js/
 * SVG: http://code.google.com/p/canvg, http://github.com/kangax/fabric.js
 * WebP: http://badassjs.com/post/1313384987/weppy , http://webpjs.appspot.com/
 * ZIP: http://gildas-lormeau.github.com/zip.js/
-
