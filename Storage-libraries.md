@@ -1,6 +1,7 @@
 These libraries allow you to persist data across browser sessions. Usually they use HTML5 Local Storage and some other tech as fallback.
 
 * [AmplifyJS](http://amplifyjs.com/api/store/) - supports IE 5+, Firefox 2+, Safari 4+, Chrome, Opera 10.5+, iPhone 2+, Android 2+ and provides a consistent API to handle storage cross-browser.
+* [Store.js](https://github.com/marcuswestin/store.js) - supports IE6+, Firefox 2+, Safari 4+, Chrome 4+, Opera 10.5+ and has a consistent, simple API for handling storage on different browsers.
 * [Data.js](http://substance.io/#michael/data-js) - Data Manipulation and Graph Persistence for Node.js and the Browser.
 * [Kizzy](https://github.com/ded/Kizzy)
 * [PersistJS](http://pablotron.org/software/persist-js/)
