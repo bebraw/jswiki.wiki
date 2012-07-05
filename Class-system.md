@@ -8,3 +8,4 @@
 * [ComposeJS](https://github.com/kriszyp/compose)
 * [Clasico](https://github.com/davidjbeveridge/clasico)
 * [self](https://github.com/munro/self)
+* [jsface](https://github.com/tnhu/jsface) - a small and fast Class system
