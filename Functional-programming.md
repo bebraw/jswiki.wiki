@@ -7,6 +7,7 @@
 * [Fanta.js](http://github.com/yuanyan/fanta)
 * [Haskell Functions for JavaScript](http://demos.flesler.com/HS/)
 * [Udon](http://extralogical.net/projects/udon/)
+* [Interlude](https://github.com/clux/interlude) - ES5 JavaScript with Haskell inspired enhancements
 
 # Other
 
