@@ -8,6 +8,7 @@
 * [Haskell Functions for JavaScript](http://demos.flesler.com/HS/)
 * [Udon](http://extralogical.net/projects/udon/)
 * [Interlude](https://github.com/clux/interlude) - ES5 JavaScript with Haskell inspired enhancements
+* [prelude.ls](http://gkz.github.com/prelude-ls/) - is a JavaScript functional programming library. It is the recommended base library for, and is written in, LiveScript. It is based in part off of Haskell's Prelude module.
 
 # Other
 
