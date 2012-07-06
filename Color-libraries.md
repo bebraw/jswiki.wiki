@@ -8,6 +8,7 @@
 * [color2color](https://github.com/indyarmy/color2color/)
 * [repl-rainbow](https://github.com/Benvie/repl-rainbow) - Convert between RGB-HSL-Ansi256, creates functions to auto escape terminal text. Targeted at trivializing incredible rainbows in the console.
 * [jQuery xColor](http://www.xarg.org/project/jquery-color-plugin-xcolor/) - plugin for jQuery
+* [one-color](https://github.com/One-com/one-color)
 
 ## Other
 
