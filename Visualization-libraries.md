@@ -34,6 +34,7 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [RGraph](http://www.rgraph.net/)|
 [Dracula](https://github.com/strathausen/dracula)|
 [VivaGraphJS](https://github.com/anvaka/VivaGraphJS)|
+[dc.js](http://nickqizhu.github.com/dc.js/)|
 
 ## Other
 
