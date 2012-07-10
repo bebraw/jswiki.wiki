@@ -15,7 +15,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [gee.js](https://github.com/georgealways/gee)                  |
 [gury.js](http://github.com/rsandor/gury/blob/master/gury.js)                ||10||no||||yes|
 [HTML5 Canvas Library](https://canvastoolkit.codeplex.com/)||12|
-[KineticJS](http://www.kineticjs.com/)||52|MIT|yes||no|no|yes|An attempt to creat
+[KineticJS](http://www.kineticjs.com/)||52|MIT|yes||yes|yes|yes|Object oriented, node nesting, event driven, animation, transitions, and more
 [Layered Canvas Library](http://code.google.com/p/layered-canvas-library/)  ||21|||||||Not maintained anymore
 [Libcanvas](https://github.com/beatgammit/libcanvas)                  |||||||||Convenience methods
 [libCanvas](https://github.com/theshock/libcanvas)|||LGPL||AtomJS|no|no||Canvas library
