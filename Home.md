@@ -60,6 +60,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[DOM]]
 * [[Functional programming]]
 * [[HTML5 Cross Browser Polyfills|https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
+* [[i18n and l10n]]
 * [[Math libraries]]
 * [[ECMAScript language tools|http://clausreinke.github.com/js-tools/resources.html]]
 * [[Routing]]
