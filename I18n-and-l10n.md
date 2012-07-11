@@ -2,6 +2,8 @@
 
 * [i18n-js](https://github.com/fnando/i18n-js/)
 * [u18next](http://jamuhl.github.com/i18next/)
+* [Jed](http://slexaxton.github.com/Jed/)
+* [jsIn](http://www.zomeoff.com/jsin/)
 
 ## l10n
 
