@@ -1,6 +1,5 @@
 * [big](https://github.com/tmcw/big) - presentations for busy messy hackers
 * [deck.js](https://github.com/imakewebthings/deck.js)
-* [Flips.io](https://github.com/epeli/flips.io)
 * [html5slides](http://code.google.com/p/html5slides/)
 * [Presenteer.js](https://github.com/willemmulder/presenteer.js) - [Demo](http://willemmulder.github.com/Presenteer.js/)
 * [Slider.js](http://greweb.fr/slider/)
