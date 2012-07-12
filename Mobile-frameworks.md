@@ -17,6 +17,7 @@
 * [QuipoJS](http://quipojs.quipoapps.com/)
 * [Mobello](http://mobello.github.com/)
 * [Moobile](http://moobilejs.com/)
+* [montage](https://github.com/Motorola-Mobility/montage)
 
 ***
 See also [touch frameworks](https://github.com/bebraw/jswiki/wiki/Touch)
