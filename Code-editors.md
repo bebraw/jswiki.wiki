@@ -20,6 +20,7 @@
 * [[Plunker|http://plunker.no.de/edit]]
 * [[CodeBook|http://danielchasehooper.github.com/CodeBook/]]
 * [[TheCodePlayer|http://thecodeplayer.com/]]
+* [[brackets|https://github.com/adobe/brackets]]
 
 ## Editors / Editor Plugins Supporting JavaScript
 
