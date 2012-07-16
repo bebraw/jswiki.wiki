@@ -28,6 +28,10 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 
 * [YUI 3 touch abstraction](http://yuilibrary.com/yui/docs/event/touch.html) - support for subscribing to native touch and gesture events
 
+### Zepto
+
+* https://github.com/max-power/swipeslide - Provides iOS like swipe navigation. WebKit only.
+
 ### Other
 
 * [jsTouchLayer](https://github.com/andyjamesdavies/jsTouchLayer) - A javascript based touch events library, agnostic of any javascript libraries. Missing pinch/spread atm.
@@ -39,7 +43,6 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
 * [WKTouch](https://github.com/alexgibson/WKTouch) - Hardware accelerated multi-touch drag, scale and rotate plugin for Mobile Webkit.
 * [Hammer.js](http://eightmedia.github.com/hammer.js/) - A javascript library (only 2kb) for multi-touch gestures: Tap, Drag, Pinch, Hold
-* https://github.com/max-power/swipeslide
 * [MagicTouch.js](https://github.com/borismus/MagicTouch) - Standards-compatible touch event polyfill to map trackpad touches to touch events. Uses NPAPI plugin.
 
 ## Gestures
