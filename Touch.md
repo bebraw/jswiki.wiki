@@ -17,6 +17,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [jQuery.event.swipe](http://github.com/stephband/jquery.event.swipe/) - jQuery special events for the gestures <b>swipeleft</b>, <b>swiperight</b>, <b>swipeup</b> and <b>swipedown</b>, built on top of jQuery.event.move. Demo at [stephband.info/jquery.event.swipe/](http://stephband.info/jquery.event.swipe/).
 * [jQuery Mobile vmouse](https://github.com/jquery/jquery-mobile/blob/master/js/jquery.mobile.vmouse.js) - from the jQuery Mobile team. Supports normalized handling of mouse and touch events under one event convention: vclick, vmousedown, vmouseup, vmousemove, etc.
 * [Touchable](https://github.com/dotmaster/Touchable-jQuery-Plugin) - Unifies touch and mouse events
+* http://jgestures.codeplex.com/
 
 ### MooTools
 
@@ -37,7 +38,6 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
 * [WKTouch](https://github.com/alexgibson/WKTouch) - Hardware accelerated multi-touch drag, scale and rotate plugin for Mobile Webkit.
 * [Hammer.js](http://eightmedia.github.com/hammer.js/) - A javascript library (only 2kb) for multi-touch gestures: Tap, Drag, Pinch, Hold
-* http://jgestures.codeplex.com/
 * http://labs.skinkers.com/touchSwipe/
 * https://github.com/max-power/swipeslide
 * [MagicTouch.js](https://github.com/borismus/MagicTouch) - Standards-compatible touch event polyfill to map trackpad touches to touch events. Uses NPAPI plugin.
