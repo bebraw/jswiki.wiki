@@ -23,7 +23,7 @@
 * [wysihtml5](https://github.com/xing/wysihtml5)
 * [mfpEditor](http://sourceforge.net/projects/mfpeditor/)
 * [Create](http://createjs.org/)
-* [Hallo](http://bergie.github.com/hallo/)
+* [Hallo](http://hallojs.org/)
 * [WYSIWYG](http://maccman.github.com/wysiwyg/) (jQuery)
 * [Redactor](http://redactorjs.com/) (jQuery)
 
