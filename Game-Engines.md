@@ -76,6 +76,7 @@ Name | Size (KB) | Pricing | Type | Docs | Notes |
 [Geom](http://www.pelisali.net/geom/)||$69|2D|[Docs](http://www.pelisali.net/geom/documention)|Javascript / HTML5 Game and Content Engine with Pro Editor.
 [Impact](http://impactjs.com/)||$99|2D|[Docs](http://impactjs.com/documentation). [API](http://impactjs.com/documentation/class-reference)|Javascript / HTML5 Game Engine with world editor. [Video tutorial](http://impactjs.com/documentation/video-tutorial-create-a-game)
 [Isogenic Engine](http://www.isogenicengine.com)||Commercial + Free Version|Isometric & 2D|[Docs & API](http://www.isogenicengine.com/documentation/)|HTML5 Isometric & 2D Game Engine. Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based hosting. Realtime networking. Support for canvas and HTML-based output, Node.js + MongoDB. Physics support using Box2D.
+[Playcraft](http://getplaycraft.com/)|
 [UltimateJS](http://www.logicking.com/index.php?page=html5)|||2D||Cross-platform, target mobile platforms. Box2D integration. Scene Editor. Cross-platform sounds. [github](https://github.com/logicking/UltimateJS)
 [Unity3D](http://unity3d.com/)|||3D||JS backend
 
