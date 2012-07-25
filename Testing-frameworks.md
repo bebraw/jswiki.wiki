@@ -78,6 +78,7 @@ See also [Wikipedia](http://en.wikipedia.org/wiki/List_of_unit_testing_framework
 
 ## Asserts
 
+* [Chai](http://chaijs.com/)
 * [jsassert](https://github.com/bebraw/jsassert) - Chaining assert.
 
 ## Type Annotations
