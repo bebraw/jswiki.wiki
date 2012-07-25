@@ -19,6 +19,7 @@
 * [Moobile](http://moobilejs.com/)
 * [montage](https://github.com/Motorola-Mobility/montage)
 * [Enyo](http://enyojs.com/)
+* [jqmobi](http://jqmobi.com/)
 
 ***
 See also [touch frameworks](https://github.com/bebraw/jswiki/wiki/Touch)
