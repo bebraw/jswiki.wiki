@@ -94,4 +94,5 @@ See also [Wikipedia](http://en.wikipedia.org/wiki/List_of_unit_testing_framework
 
 ## References
 
+* [AMD Testing](https://github.com/geddesign/amd-testing)
 * [Best Tools for Professional JavaScript Development](http://www.misfitgeek.com/2011/09/best-tools-for-professional-javascript-development/)
