@@ -3,6 +3,7 @@
 * [Bootstrap](http://twitter.github.com/bootstrap/)
 * [Foundation](http://foundation.zurb.com/)
 * [jQuery UI](http://jqueryui.com/)
+* [jQuery TOOLS](http://jquerytools.org/)
 * [Kendo UI](http://www.kendoui.com/) 
 * [UKI](http://ukijs.org/)
 * [UIKit](https://github.com/visionmedia/uikit)
