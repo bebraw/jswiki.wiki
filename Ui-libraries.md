@@ -8,7 +8,7 @@
 * [UKI](http://ukijs.org/)
 * [UIKit](https://github.com/visionmedia/uikit)
 * [UIjet](https://github.com/ydaniv/uijet)
-* [Enyou](http://enyojs.com/)
+* [Enyo](http://enyojs.com/)
 
 ## Individual Components
 
