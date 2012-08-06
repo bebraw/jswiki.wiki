@@ -31,7 +31,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 
 * [WebGLU](https://github.com/onegeek/webglu) - WebGL helpers
 * [mjs](http://code.google.com/p/webgl-mjs/) - vector and matrix math library optimized for WebGL
-* [glMatrix](http://code.google.com/p/glmatrix/) - "stupidly fast" matrix/vertex math library for WebGL, 0.9.4, BSD
+* [glMatrix](https://github.com/toji/gl-matrix/) - "stupidly fast" matrix/vertex math library for WebGL, 0.9.4, BSD
 * [ewgl-matrices](http://code.google.com/p/ewgl-matrices/) - matrix lib for WebGL
 * [TDL](https://github.com/greggman/tdl) - low-level library for WebGL apps. It focuses on speed of rendering rather than ease of use
 * [GLOW](http://i-am-glow.com/) - a just-above-low-level WebGL API.
