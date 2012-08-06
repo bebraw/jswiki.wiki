@@ -18,6 +18,7 @@
 * [AngularJS](http://angularjs.org)
 * [Ember.js](http://emberjs.com)
 * [Chaplin](https://github.com/chaplinjs/chaplin) — MVP framework on top of Backbone.js.
+* [Batman.js](http://batmanjs.org/) – Rails-influenced MVC framework written in CoffeeScript
 
 ## Other
 
