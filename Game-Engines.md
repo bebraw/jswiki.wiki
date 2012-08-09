@@ -3,6 +3,7 @@ This table contains primarily HTML5 based game engines and frameworks. You might
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
 [Akihabara](http://www.kesiev.com/akihabara/)|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
+[Irenic](https://github.com/Yannbane/Irenic)|46|MIT|2D|no|[Wiki](http://vidyadev.com/wiki/Irenic)|[GitHub](https://github.com/Yannbane/Irenic)|General purpose Javascript engine both for the server side (Node.js) and the client side (HTML5).|
 [AllBinary Platform](https://www.ohloh.net/p/AllBinary-Platform)|Platform Dependent|AllBinary|2D/2.5D/3D|no|[API](https://github.com/AllBinary/AllBinary-Platform)|[github](https://github.com/AllBinary/AllBinary-Platform) |J2ME, Android, J2SE, HTML5, and more in 2013 (Adobe/Flash and Native)
 [bdge](https://github.com/Osmose/bdge)||||||[github](https://github.com/Osmose/bdge)|Badly Design Game Engine, an HTML5 Javascript game engine [Demo](https://github.com/Osmose/Sub-C-Adventure).
 [Canvex](http://canvex.lazyilluminati.com/)|||FPS||||An experimental browser-based FPS game engine in the HTML <canvas> tag. Created in 2006
