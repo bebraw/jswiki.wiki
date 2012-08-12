@@ -66,6 +66,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Crafty](http://craftyjs.com/)|8.7KB|GPL, MIT|||[API](http://craftyjs.com/api)|[github](https://github.com/craftyjs/Crafty) |A lightweight, modular JavaScript game engine to easily produce high quality games. Includes a large variety of components such as animation, event management, redraw regions, collision detection, sprites and more
 [Mibbu](http://mibbu.eu)|4.35KB (gzip 1.81KB)|MIT|micro-framework for fast prototyping||[Mibbu page](http://mibbu.eu)|[github](https://github.com/michalbe/mibbu)|[blog post](http://michalbe.blogspot.com/2011/05/mibbu-javascript-microframework-for.html)
 [Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
+[gamecore.js](https://github.com/playcraft/gamecore.js)||Apache 2.0||||[github](https://github.com/playcraft/gamecore.js)|gamecore.js is a framework to help build high-performance (and large) games.
 
 ## Commercial
 
