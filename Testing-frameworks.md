@@ -80,6 +80,7 @@ See also [Wikipedia](http://en.wikipedia.org/wiki/List_of_unit_testing_framework
 
 * [Chai](http://chaijs.com/)
 * [jsassert](https://github.com/bebraw/jsassert) - Chaining assert.
+* [should](https://github.com/visionmedia/should.js) - BDD style assertions for node.js -- test framework agnostic
 
 ## Type Annotations
 
