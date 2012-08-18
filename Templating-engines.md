@@ -11,6 +11,7 @@
 * [jQote2](https://github.com/aefxx/jQote2) - [Blog post](http://aefxx.com/jquery-plugins/jqote2/)
 * [JsRender](https://github.com/BorisMoore/jsrender)
 * [ICanHaz.js](http://icanhazjs.com/)
+* [t.js](https://github.com/jasonmoo/t.js)
 
 ## Other
 
