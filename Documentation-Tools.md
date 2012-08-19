@@ -10,6 +10,7 @@
 * [joDoc](https://github.com/davebalmer/joDoc) & [jodoc-js](https://github.com/azakus/jodoc-js)
 * [AutoObjectDocumentation](https://github.com/vladocar/AutoObjectDocumentation)
 * [NDoc](https://github.com/nodeca/ndoc) - Based on PDoc
+* [DocumentUp](http://documentup.com/)
 
 ## Articles
 
