@@ -26,6 +26,10 @@
 * [Asana Luna](http://asana.com/luna/)
 * [lovely.io](http://lovely.io/)
 
+## Full-stack frameworks (both client- and server-side)
+* [Meteor](http://meteor.com/main)
+* [Nowjs](http://nowjs.org)
+
 ## Single Page Application Frameworks
 
 * [faux](https://github.com/unspace/faux) - Uses [Backbone.js](http://documentcloud.github.com/backbone/). [Demo application](http://unspace.github.com/faux/examples/misadventure/).
@@ -35,7 +39,6 @@
 ## Other
 
 * [AmplifyJS](http://amplifyjs.com/) - a set of components designed to solve common web application problems with a simplistic API
-* [Meteor](http://meteor.com/main)
 
 ## Obsolete
 
