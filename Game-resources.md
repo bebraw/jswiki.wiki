@@ -19,6 +19,7 @@
 
 * [Tutorial: No Tears Guide to HTML5 Games](http://www.html5rocks.com/tutorials/canvas/notearsgame/)
 * [Simple canvas game tutorial](http://michalbe.blogspot.com/2010/09/simple-game-with-html5-canvas-part-1.html) - Doodle jump on canvas in 6KB of code by [Michal Budzynski](https://profiles.google.com/michal.budzynski.js/about).
+* [Create a Mobile HTML5 RPG](http://www.binpress.com/tutorial/create-a-mobile-rpg-for-beginners/1)
 
 ## Games
 
