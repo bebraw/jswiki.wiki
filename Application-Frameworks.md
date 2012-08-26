@@ -25,6 +25,7 @@
 * [neon](http://neonjs.com/) - The fat-free open source Javascript framework. Weighs less than 4k minified and gzipped.
 * [Asana Luna](http://asana.com/luna/)
 * [lovely.io](http://lovely.io/)
+* [Vanilla JS](http://vanilla-js.com/)
 
 ## Full-stack frameworks (both client- and server-side)
 * [Meteor](http://meteor.com/main)
