@@ -9,3 +9,5 @@
 * [Clasico](https://github.com/davidjbeveridge/clasico)
 * [self](https://github.com/munro/self)
 * [jsface](https://github.com/tnhu/jsface) - a small and fast Class system
+
+P.S. http://habrahabr.ru/post/132698/#comment_4404597
