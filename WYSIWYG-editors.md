@@ -26,6 +26,7 @@
 * [Hallo](http://hallojs.org/)
 * [WYSIWYG](http://maccman.github.com/wysiwyg/) (jQuery)
 * [Redactor](http://redactorjs.com/) (jQuery)
+* [WysiBB](http://wysibb.com/) - BBcode editor (jQuery)
 
 ## Heavyweights
 
