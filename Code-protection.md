@@ -5,6 +5,7 @@
 * [AntiSoft HTML Protector](http://www.antssoft.com/order.htm)
 * [Closure Compiler](http://code.google.com/closure/)
 * [JSMin](http://www.crockford.com/javascript/jsmin.html)
+* [JS Minifier](http://www.fmarcia.info/jsmin/test.html)
 * [Digua](http://digua.sourceforge.net/)
 * [ObfuscateJS](http://tools.2vi.nl/)
 * [Stunnix](http://www.stunnix.com/prod/jo/)
