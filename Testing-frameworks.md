@@ -12,6 +12,7 @@
 * [Mocha](http://visionmedia.github.com/mocha/) - Supports both synchronous and asynchronous testing. Node and browser frontends.
 * [Buster](http://busterjs.org/)
 * [Tree](https://github.com/Wizek/Tree)
+* [Bunyip](http://ryanseddon.github.com/bunyip/)
 
 ## Unit Testing
 
