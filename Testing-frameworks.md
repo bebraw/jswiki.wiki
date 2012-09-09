@@ -76,6 +76,7 @@ See also [Wikipedia](http://en.wikipedia.org/wiki/List_of_unit_testing_framework
 * [JSCoverage](http://siliconforks.com/jscoverage/)
 * [ScriptCover](http://googletesting.blogspot.com/2011/10/scriptcover-makes-javascript-coverage.html)
 * [JUTE](https://github.com/zzo/JUTE) - Wraps YUI, provides code coverage. Includes both command line and web based interfaces. Provides Selenium, Capture, and V8 testing backends.
+* [JCov](https://github.com/yp-engineering/jcov)
 
 ## Asserts
 
