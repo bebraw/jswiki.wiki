@@ -4,6 +4,8 @@
 * [u18next](http://jamuhl.github.com/i18next/)
 * [Jed](http://slexaxton.github.com/Jed/)
 * [jsIn](http://www.zomeoff.com/jsin/)
+* [messageformat.js](https://github.com/SlexAxton/messageformat.js)
+* [numberformat.js](https://github.com/owiber/numberformat.js)
 
 ## l10n
 
