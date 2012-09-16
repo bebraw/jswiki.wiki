@@ -22,7 +22,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Mootools Canvas Library](http://forvar.de/js/mcl/) ||8|||Mootools|
 [multi-layer-canvas](http://code.google.com/p/multi-layer-canvas/)      |
 [NeonCanvas](https://github.com/Solovei95/neon)|||AGPLv3|
-[oCanvas](http://ocanvas.org/)                    |1.0|55|MIT|no||no|no|yes|Object-based canvas drawing
+[oCanvas](http://ocanvas.org/)                    |2.2.1|70|MIT|no||yes|no|yes|Object-based canvas drawing
 [Paper.js](http://paperjs.org/)            |
 
 ## Applications
