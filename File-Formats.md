@@ -16,6 +16,7 @@ JavaScript libraries related to different file types.
 * PNG: https://github.com/devongovett/png.js , https://github.com/pkrumins/node-png
 * PSD: http://meltingice.github.com/psd.js/
 * SVG: http://code.google.com/p/canvg, http://github.com/kangax/fabric.js
+* TTF: http://fontificate.samlecuyer.com/
 * WebP: http://badassjs.com/post/1313384987/weppy , http://webpjs.appspot.com/
 * XLSX: https://github.com/stephen-hardy/xlsx.js
 * ZIP: http://gildas-lormeau.github.com/zip.js/ , https://github.com/Stuk/jszip/tree
