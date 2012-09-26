@@ -19,6 +19,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [Touchable](https://github.com/dotmaster/Touchable-jQuery-Plugin) - Unifies touch and mouse events
 * http://jgestures.codeplex.com/
 * http://labs.skinkers.com/touchSwipe/
+* [TipTap](https://github.com/marcbourlon/TipTap)
 
 ### MooTools
 
