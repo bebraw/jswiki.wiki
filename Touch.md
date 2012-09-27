@@ -60,10 +60,10 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [TouchScroll](http://uxebu.com/blog/2010/04/27/touchscroll-a-scrolling-layer-for-webkit-mobile/)
 * [iScroll](http://cubiq.org/iscroll-4)
 * [Scrollability](http://joehewitt.github.com/scrollability/)
-* [Overthrow](https://github.com/scottjehl/Overthrow)
-* [AntiScroll](http://iwantaneff.in/repo/plugins/droid-touch/antiscroll/)
+* [Overthrow](https://github.com/filamentgroup/Overthrow)
+* [AntiScroll](http://learnboost.github.com/antiscroll/)
 * [Droid Scroll Emulation](http://iwantaneff.in/repo/plugins/droid-touch/droid.scroll/)
-* [jQuery Overscroll](http://iwantaneff.in/repo/plugins/droid-touch/droid.overscroll/)
+* [jQuery Overscroll](http://www.azoffdesign.com/overscroll)
 * [Zynga Scroller](http://zynga.github.com/scroller/)
 
 ## Speeding Up Click Events
