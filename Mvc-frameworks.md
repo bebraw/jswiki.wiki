@@ -4,7 +4,7 @@
 * [Backbone.js](http://documentcloud.github.com/backbone/)
 * [eyeballs.js](https://github.com/paulca/eyeballs.js)
 * [PureMVC](http://puremvc.org/)
-* [Spine](http://maccman.github.com/spine/)
+* [Spine](http://spinejs.com/)
 * [Agility.js](http://agilityjs.com/)
 * [Choco](https://github.com/ahe/choco)
 * [Jamal](http://jamal-mvc.com/)
