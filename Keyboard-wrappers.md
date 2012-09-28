@@ -13,6 +13,7 @@
 * [KeyboardJS](http://robertwhurst.github.com/KeyboardJS/) - Build your app, I'll handle the keys.
 * [keycode.js](https://github.com/nostrademons/keycode.js)
 * [Mousetrap](http://craig.is/killing/mice)
+* [Keypress](http://dmauro.github.com/Keypress/)
 
 ## jQuery
 
