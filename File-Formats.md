@@ -19,4 +19,5 @@ JavaScript libraries related to different file types.
 * TTF: http://fontificate.samlecuyer.com/
 * WebP: http://badassjs.com/post/1313384987/weppy , http://webpjs.appspot.com/
 * XLSX: https://github.com/stephen-hardy/xlsx.js
+* X3D: http://www.x3dom.org
 * ZIP: http://gildas-lormeau.github.com/zip.js/ , https://github.com/Stuk/jszip/tree
