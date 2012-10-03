@@ -54,7 +54,6 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||Platform|
 [TuteiJS](https://github.com/tutei/tuteijs)||MIT|2D|||[github](https://github.com/tutei/tuteijs)|
 [vegalib](http://code.google.com/p/vegalib/)||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/)|
-[xc.js](http://www.getxc.org/)||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) |xc.js is a framework for HTML Canvas games in Javascript
 [WebSonic](https://github.com/coreh/WebSonic/)||BSD|3D||[Docs](https://github.com/Coreh/WebSonic/blob/master/README.md)|[github](https://github.com/Coreh/WebSonic/) | WebSonic is a Sonic engine showcased on Sonic Retro in 2010
 
 ## Lightweight
@@ -105,3 +104,4 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||GPL|||||Abandoned. Provides relatively simple routines for animation, sprites, collision detection and control.
 [Rocket Engine](http://rocketpack.fi/engine/)||Commercial|||||Obsolete. Company bought by Disney. Canvas support. WebGL support. Supports IE8, Mobile. Orthographic and isometric tile rendering. Collision detection. Pathfinding. Real-time multi-user Level editor. Common services required by MMOs. [Demo](http://www.warimals.com/)
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||Online/MUD||||WIP
+[xc.js](http://www.getxc.org/)||BSD|2D||[Docs](http://www.getxc.org/tutorials.html)|[github](https://github.com/fairfieldt/xcjs) |xc.js is a framework for HTML Canvas games in Javascript
