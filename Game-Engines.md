@@ -36,7 +36,6 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [LimeJS](http://www.limejs.com/)||Apache License|||[API](http://limejs.digitalfruit.ee/docs/)|[github](https://github.com/digitalfruit/limejs) |Special attention to touchscreen devices. HTML5 game framework for fast, native-experience games for all modern touchscreens and desktop browsers.
 [MelonJS](http://www.melonjs.org/)||unknown||||[github](https://github.com/obiot/melonJS)|Can use Tiled Map Editor, the engine is declared "lightweight"
 [Monwarp](https://github.com/monteslu/monwarp)||||||[github](https://github.com/monteslu/monwarp)|Simple game engine based on using dojo toolkit with box2dweb integration.
-[Paladin](https://github.com/alankligman/paladin)|
 [PixieEngine](http://pixieengine.com/)||MIT||Yes|[Docs](http://pixieengine.com/production/projects/6/docs/index.html) [Tutorials](http://blog.pixieengine.com/category/tutorial/)|[PixieDust](https://github.com/PixieEngine/PixieDust) [IDE](https://github.com/PixieEngine/pixieengine.com)|Hosted IDE with easy import and export. CoffeeScript support.
 [Play My Code](http://www.playmycode.com)||Free to use||No|[Docs](http://www.playmycode.com/docs)||Hosted IDE with asset management and image editing. Uses own language that compiles to JavaScript/HTML5.
 [PlayN](http://code.google.com/p/playn)||Apache 2.0||yes|[Docs](http://code.google.com/p/playn/w/list)|[Google Code](https://code.google.com/p/playn/source/checkout)|HTML5 Canvas and WebGL, plus Flash, Android and JVM backends
