@@ -24,6 +24,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [gTile](http://game.tyler-dewitt.com/)|||yes||||||||||||
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|||||||||||||||
 [Hydra](http://github.com/aduros/hydra)|||||||||||yes||||
+**Name** | **2D** | **3D** | **Tile-based** | **Iso-metric** | **Sound** | **Colli-sions** | **Phy-sics** | **AI** | **Net-wor-king** | **Map Edi-tor** | **Optimized for Mobile** | **Canvas** | **DOM** | **WebGL** | **HTML5** 
 [Hydrax](https://github.com/dionjwa/Hydrax)||||||||||||yes|||
 [ingenioJS](http://github.com/martensms/ingenioJS)|yes||yes|||||||||yes|yes|yes|yes
 [Impact](http://impactjs.com/)|yes||||yes|yes|yes|||yes|||||yes
@@ -41,7 +42,9 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Mibbu](http://mibbu.eu)|yes||yes|||yes||||||yes|yes|||
 [PixieEngine](http://pixieengine.com/)|yes||||yes|yes|yes||||||||
 [Play My Code](http://pixieengine.com/)|yes||||yes|yes|||||||||
+[PlayCanvas](http://playcanvas.com/)||yes|||yes|soon|soon|||yes||no|no|yes|no|
 [PlayN](http://code.google.com/p/playn)|yes|no|no|no|yes|yes|yes|no|no|no|yes|yes|yes|yes|yes
+**Name** | **2D** | **3D** | **Tile-based** | **Iso-metric** | **Sound** | **Colli-sions** | **Phy-sics** | **AI** | **Net-wor-king** | **Map Edi-tor** | **Optimized for Mobile** | **Canvas** | **DOM** | **WebGL** | **HTML5**
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
 [Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes||yes
