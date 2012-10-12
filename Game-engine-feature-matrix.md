@@ -46,6 +46,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [PlayN](http://code.google.com/p/playn)|yes|no|no|no|yes|yes|yes|no|no|no|yes|yes|yes|yes|yes
 **Name** | **2D** | **3D** | **Tile-based** | **Iso-metric** | **Sound** | **Colli-sions** | **Phy-sics** | **AI** | **Net-wor-king** | **Map Edi-tor** | **Optimized for Mobile** | **Canvas** | **DOM** | **WebGL** | **HTML5**
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
+[Turbulenz](http://biz.turbulenz.com/developers)|yes|yes|||yes|yes|yes||yes|||yes||yes|yes
 [The Render Engine](http://renderengine.com/)|yes||||||yes|||||yes|yes||
 [Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes||yes
 [Rosewood](http://rosewoodjs.blogspot.com/)|yes||||||||||||||
