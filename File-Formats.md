@@ -14,7 +14,7 @@ JavaScript libraries related to different file types.
 * OGG: https://github.com/jsantell/ogg.js
 * PDF: https://github.com/mozilla/pdf.js
 * PNG: https://github.com/devongovett/png.js , https://github.com/pkrumins/node-png
-* PSD: http://meltingice.github.com/psd.js/
+* PSD: http://meltingice.github.com/psd.js/, https://github.com/ericduran/psdJs
 * SVG: http://code.google.com/p/canvg, http://github.com/kangax/fabric.js
 * TTF: http://fontificate.samlecuyer.com/
 * WebP: http://badassjs.com/post/1313384987/weppy , http://webpjs.appspot.com/
