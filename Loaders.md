@@ -16,6 +16,7 @@
 * [lazyload](https://github.com/rgrove/lazyload/)
 * [LMD](https://github.com/azproduction/lmd) - Lazy Module Declaration. Tiny and flexible loader+builder
 * [load.js](https://github.com/chriso/load.js)
+* [module.js](https://github.com/jkalbhenn/module.js) - A module system for Javascript with optional automatic loading of dependencies
 * [NBL.js](http://berklee.github.com/nbl/)
 * [StealJS](http://jupiterjs.com/news/stealjs-script-manager)
 * [wreq](https://github.com/substack/wreq)
