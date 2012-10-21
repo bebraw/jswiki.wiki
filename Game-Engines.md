@@ -37,6 +37,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [MelonJS](http://www.melonjs.org/)||unknown||||[github](https://github.com/obiot/melonJS)|Can use Tiled Map Editor, the engine is declared "lightweight"
 [Monwarp](https://github.com/monteslu/monwarp)||||||[github](https://github.com/monteslu/monwarp)|Simple game engine based on using dojo toolkit with box2dweb integration.
 [PixieEngine](http://pixieengine.com/)||MIT||Yes|[Docs](http://pixieengine.com/production/projects/6/docs/index.html) [Tutorials](http://blog.pixieengine.com/category/tutorial/)|[PixieDust](https://github.com/PixieEngine/PixieDust) [IDE](https://github.com/PixieEngine/pixieengine.com)|Hosted IDE with easy import and export. CoffeeScript support.
+[Playcraft Engine](http://www.playcraftlabs/)|402|Commercial/Free Indie|iOS,Android,Web - 2D,2.5D,Tile|Yes|Guides, Tutorials, API|Private|Professional HTML5 game engine featuring: multiplayer, tiling, physics, sprites/animation, sound, input handling, entity systems, native acceleration wrapper (allows HTML5 games to be run as native apps with performance acceleration), scenes and layers and AI.
 [Play My Code](http://www.playmycode.com)||Free to use||No|[Docs](http://www.playmycode.com/docs)||Hosted IDE with asset management and image editing. Uses own language that compiles to JavaScript/HTML5.
 [PlayN](http://code.google.com/p/playn)||Apache 2.0||yes|[Docs](http://code.google.com/p/playn/w/list)|[Google Code](https://code.google.com/p/playn/source/checkout)|HTML5 Canvas and WebGL, plus Flash, Android and JVM backends
 [PropulsionJS](http://www.propulsionjs.com/)|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
@@ -65,6 +66,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Mibbu](http://mibbu.eu)|4.35KB (gzip 1.81KB)|MIT|micro-framework for fast prototyping||[Mibbu page](http://mibbu.eu)|[github](https://github.com/michalbe/mibbu)|[blog post](http://michalbe.blogspot.com/2011/05/mibbu-javascript-microframework-for.html)
 [Squarepig](http://squarepig.aeonofdiscord.com/)|8K|zlib|2D|no||[github](https://github.com/aeonofdiscord/squarepig)|A simple framework for learning and jamming.
 [gamecore.js](https://github.com/playcraft/gamecore.js)||Apache 2.0||||[github](https://github.com/playcraft/gamecore.js)|gamecore.js is a framework to help build high-performance (and large) games.
+[Playcraft Engine](http://www.playcraftlabs/)||Commercial/Free Indie|iOS,Android,Web - 2D,2.5D,Tile|Yes|Guides, Tutorials, API|Private|Professional HTML5 game engine featuring: multiplayer, tiling, physics, sprites/animation, sound, input handling, entity systems, native acceleration wrapper (allows HTML5 games to be run as native apps with performance acceleration), scenes and layers and AI.
 
 ## Commercial
 
@@ -76,7 +78,7 @@ Name | Size (KB) | Pricing | Type | Docs | Notes |
 [Impact](http://impactjs.com/)||$99|2D|[Docs](http://impactjs.com/documentation). [API](http://impactjs.com/documentation/class-reference)|Javascript / HTML5 Game Engine with world editor. [Video tutorial](http://impactjs.com/documentation/video-tutorial-create-a-game)
 [Isogenic Engine](http://www.isogenicengine.com)||Commercial + Free Version|Isometric & 2D|[Docs & API](http://www.isogenicengine.com/documentation/)|HTML5 Isometric & 2D Game Engine. Emphasis on real-time persistent worlds, MMO games & plugin architecture, micro-transactions, cloud-based hosting. Realtime networking. Support for canvas and HTML-based output, Node.js + MongoDB. Physics support using Box2D.
 [PlayCanvas](http://playcanvas.com/)||Commercial + Free Version|3D||Cloud-based 3D HTML5 engine and toolset. Full JS engine, real-time collaborative designer tools. Support for 3D art packages.
-[Playcraft](http://getplaycraft.com/)|
+[Playcraft Engine](http://www.playcraftlabs/)|402|Commercial/Free Indie|iOS,Android,Web - 2D,2.5D,Tile|Guides, Tutorials, API|Large-scale, professional HTML5 game engine featuring: multiplayer, tiling, physics, sprites/animation, sound, input handling, entity systems, native acceleration wrapper (allows HTML5 games to be run as native apps with performance acceleration), scenes/layers and AI.
 [Turbulenz](http://biz.turbulenz.com/developers)||Free Version + Revenue sharing|2D & 3D|[Docs](http://docs.turbulenz.com/)|Turbulenz offers the ability to build, publish and monetise high-quality games that react like no others, with immersive 2D and 3D effects and real-time physics that open up a whole new world of unprecedented and extraordinary web content.
 [UltimateJS](http://www.logicking.com/index.php?page=html5)|||2D||Cross-platform, target mobile platforms. Box2D integration. Scene Editor. Cross-platform sounds. [github](https://github.com/logicking/UltimateJS)
 [Unity3D](http://unity3d.com/)|||3D||JS backend
