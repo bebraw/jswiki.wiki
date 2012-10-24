@@ -19,3 +19,4 @@
 * [turn.js](http://www.turnjs.com/)
 * [VisualSearch.js](http://documentcloud.github.com/visualsearch/)
 * [tiler.js](https://github.com/borbit/tiler)
+* [Handsontable](http://handsontable.com/) - jQuery data grid editor
