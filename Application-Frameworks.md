@@ -9,6 +9,7 @@
 * [Glow](http://www.bbc.co.uk/glow/)
 * [Ext JS](http://www.sencha.com/products/js/)
 * [qooxdoo](http://qooxdoo.org/)
+* [dhtmlx] (http://www.dhtmlx.com/docs/products/dhtmlxSuite/index.shtml)
 * [YUI](http://developer.yahoo.com/yui/)
 * [Ojay](http://ojay.othermedia.org/) - YUI wrapper (provides chaining etc.)
 * [Uize](http://www.uize.com/) - [Source](https://github.com/UIZE/UIZE-JavaScript-Framework)
