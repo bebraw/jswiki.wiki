@@ -4,22 +4,6 @@
 * [[ACE|http://ace.ajax.org]]
 * [[Ymacs|http://ymacs.org]]
 * [[EditArea|http://www.cdolivet.com/index.php?page=editArea]]
-* [[JsDoIt|http://jsdo.it/]]
-* [[JsFiddle|http://www.jsfiddle.net/]]
-* [[Tinkerbin|http://www.tinkerbin.com/]]
-* [[Akshell|http://www.akshell.com/]] - Makes it possible to create server-side JavaScript apps in your browser.
-* [[Cloud9|https://github.com/ajaxorg/cloud9]]
-* [[Orion|http://www.eclipse.org/orion/]]
-* [[jsconsole|http://jsconsole.com/]]
-* [[jsbin|http://jsbin.com/]]
-* [[Erbix|http://www.erbix.com/js/]]
-* [[Kodingen|http://kodingen.com/]]
-* [[tmpltr|http://rocktronica.github.com/tmpltr/]]
-* [[nide|http://coreh.github.com/nide/]] - A web-based IDE for Node.js, designed with simplicity and ease-of-use in mind.
-* [[rendur|http://rendur.com/]]
-* [[Plunker|http://plunker.no.de/edit]]
-* [[CodeBook|http://danielchasehooper.github.com/CodeBook/]]
-* [[TheCodePlayer|http://thecodeplayer.com/]]
 * [[brackets|https://github.com/adobe/brackets]]
 
 ## Editors / Editor Plugins Supporting JavaScript
