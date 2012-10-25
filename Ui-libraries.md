@@ -20,3 +20,4 @@
 * [VisualSearch.js](http://documentcloud.github.com/visualsearch/)
 * [tiler.js](https://github.com/borbit/tiler)
 * [Handsontable](http://handsontable.com/) - jQuery data grid editor
+* [∞.js](http://airbnb.github.com/infinity/) - UITableView for the web
