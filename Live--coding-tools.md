@@ -5,6 +5,7 @@
 * [[Orion|http://www.eclipse.org/orion/]]
 * [[Erbix|http://www.erbix.com/js/]]
 * [[Kodingen|http://kodingen.com/]]
+* [[nide|http://coreh.github.com/nide/]] - A web-based IDE for Node.js, designed with simplicity and ease-of-use in mind.
 
 
 ## Javascript
