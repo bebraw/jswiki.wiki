@@ -16,3 +16,4 @@
 ## Articles
 
 * [Let's Make a Framework: JSDoc](http://dailyjs.com/2011/01/20/framework-part-47/) - Despite the name this is an article that walks you through the process of using dox (see above) for generating your API documentation.  __NOTE__: The article does use an older version of dox that generates HTML output rather then the current version which generates JSON that can be passed to a templating engine.
+* [Inline documentation, why I’m ditching it](http://blog.millermedeiros.com/inline-documentation-why-im-ditching-it/) - Explains advantages and disadvantages of inline and external documentations.
