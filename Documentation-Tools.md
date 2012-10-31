@@ -11,6 +11,7 @@
 * [AutoObjectDocumentation](https://github.com/vladocar/AutoObjectDocumentation)
 * [NDoc](https://github.com/nodeca/ndoc) - Based on PDoc
 * [DocumentUp](http://documentup.com/)
+* [mdoc](https://github.com/millermedeiros/mdoc) - Generates documentation based on external markdown files.
 
 ## Articles
 
