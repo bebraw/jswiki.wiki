@@ -20,6 +20,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * http://jgestures.codeplex.com/
 * http://labs.skinkers.com/touchSwipe/
 * [TipTap](https://github.com/marcbourlon/TipTap): normalizes mouse and touch events, and provides simple definition of complex gestures (any combination of tap, swipe, etc.) with simple callbacks.
+* [jQuery Touch Gestures](https://gist.github.com/4044976): Touch Gestures ported and fixed from QUOjs project. <b>Available gestures:</b> singleTap | doubleTap | hold | swipe | swiping | swipeLeft | swipeRight | swipeUp | swipeDown | rotate | rotating | rotateLeft | rotateRight | pinch | pinching | pinchIn | pinchOut | drag | dragLeft | dragRight | dragUp | dragDown
 
 ### MooTools
 
