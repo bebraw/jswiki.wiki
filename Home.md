@@ -78,6 +78,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Debugging Tools]]
 * [[Documentation Tools]]
 * [[Live coding Tools]]
+* [[Boilerplates]]
 
 ## Applications
 
