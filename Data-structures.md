@@ -6,6 +6,7 @@
 * [Google Closure Structures](http://closure-library.googlecode.com/svn/docs/namespace_goog_structs.html)
 * [HashMap](https://github.com/flesler/hashmap)
 * [Hash, OrderedHash and other goodies](http://jsclass.jcoglan.com/hash.html)
+* [JayData](https://github.com/jaydata/jaydata) — Cross-platform Javascript library and a set of practices to access and manipulate data from various online and offline sources.
 * [jaylist](https://github.com/benbscholz/jaylist) — kv-list inspired by Python.
 * [jParser](https://github.com/vjeux/jParser) — Parsing binary files made easy and flexible. (Works in Node.js and browsers.)
 * [js_cols](http://code.google.com/p/jscols/) — A complete, fully tested and documented data structure library written in pure JavaScript. Balanced Tree sets, maps, bags, double ended priority queue and Hash Maps taking arbitrary JS objects as keys.
