@@ -2,6 +2,7 @@ These libraries allow you to persist data across browser sessions. Usually they 
 
 * [AmplifyJS](http://amplifyjs.com/api/store/) - supports IE 5+, Firefox 2+, Safari 4+, Chrome, Opera 10.5+, iPhone 2+, Android 2+ and provides a consistent API to handle storage cross-browser.
 * [Store.js](https://github.com/marcuswestin/store.js) - supports IE6+, Firefox 2+, Safari 4+, Chrome 4+, Opera 10.5+ and has a consistent, simple API for handling storage on different browsers.
+* [JayData](https://github.com/jaydata/jaydata ) - Official site: http://jaydata.org - jayData is a standards-based, cross-platform Javascript library and a set of practices to access and manipulate data from various online and offline sources.
 * [Data.js](http://substance.io/#michael/data-js) - Data Manipulation and Graph Persistence for Node.js and the Browser.
 * [Kizzy](https://github.com/ded/Kizzy)
 * [PersistJS](http://pablotron.org/software/persist-js/)
