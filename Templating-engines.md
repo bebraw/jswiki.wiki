@@ -12,6 +12,7 @@
 * [JsRender](https://github.com/BorisMoore/jsrender)
 * [ICanHaz.js](http://icanhazjs.com/)
 * [t.js](https://github.com/jasonmoo/t.js)
+* [doT.js](http://olado.github.com/doT/)
 
 ## Other
 
