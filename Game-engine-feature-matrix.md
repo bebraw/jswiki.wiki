@@ -51,7 +51,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Rocket Engine](http://rocketpack.fi/engine/)|||yes|yes||yes|yes||yes|yes|yes||yes
 [Rosewood](http://rosewoodjs.blogspot.com/)|yes||||||||||||||
 [Sarien.net interpreter](http://www.sarien.net/source)|yes||||||||||||||
-[Solpeo Gaming Platform](http://www.solpeo.com)|yes||yes|yes||yes|||yes|yes|yes|yes|||
+[Solpeo Gaming Platform](http://www.solpeo.com)|yes||yes|yes|yes|yes|yes|yes|yes|yes|yes|yes|yes||yes
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||||||||||||||
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||||||||||||||
 [UltimateJS](http://www.logicking.com/index.php?page=html5)|yes|no|||yes|yes|yes|yes|yes|yes|yes|no|yes|no|yes
