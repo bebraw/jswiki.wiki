@@ -50,7 +50,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 ## Gestures
 
 * [Hammer.js](http://eightmedia.github.com/hammer.js/) - A javascript library (only 2kb) for multi-touch gestures: Tap, Drag, Pinch, Hold
-* [Ember-Touch](https://github.com/emberjs-addons/sproutcore-touch/) - A lightweight library for building and using touch gestures with Ember Applications.
+* [Ember-Touch](https://github.com/emberjs-addons/ember-touch/) - A lightweight library for building and using touch gestures with Ember Applications.
 * [Jester](https://github.com/plainview/Jester) - Easy JavaScript gesture recognition for iPhone and iPad.
 * [Mobile-Web-based-Gesture-Recognition](https://github.com/taitems/Mobile-Web-based-Gesture-Recognition) - Based on [Dollar](http://depts.washington.edu/aimgroup/proj/dollar/). [Demo](http://taitems.github.com/Mobile-Web-based-Gesture-Recognition/).
 * [shake.js](https://github.com/alexgibson/shake.js) - A custom 'shake' event plugin for mobile web browsers using device accelerometer. (Okay, not strictly touch, but it does require you to use your hand :P)
