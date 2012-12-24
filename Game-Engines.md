@@ -2,6 +2,7 @@ This table contains primarily HTML5 based game engines and frameworks. You might
 
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
+[Collie.js](http://jindo.dev.naver.com/collie/)|20|LGPL v2.1|2D|no|[API](http://jindo.dev.naver.com/collie/doc/)||Collie is a Javascript library that helps to create highly optimized animations and games using HTML 5. Collie runs on both PC and mobile using HTML 5 canvas and CSS 3D.
 [cgSceneGraph](http://gwennaelbuchet.github.com/cgSceneGraph/)|70|MIT|2D, SceneGraph, cross platform|no|[API](http://gwennaelbuchet.github.com/cgSceneGraph/api.html)|[github](https://github.com/GwennaelBuchet/cgSceneGraph) |OOP, Cross-platform, designed for  easy making games and pro applications as well. Provides a powerfull animation engine and is very extensible
 [Akihabara](http://www.kesiev.com/akihabara/)|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
 [Irenic](https://github.com/Yannbane/Irenic)|20 or 8, platform dependent|MIT|2D|no|[Wiki](http://vidyadev.com/wiki/Irenic)|[GitHub](https://github.com/Yannbane/Irenic)|General purpose Javascript engine both for the server side (Node.js) and the client side (HTML5).|
