@@ -20,6 +20,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [SpiderGL](http://spidergl.org/)|
 [three.js](https://github.com/mrdoob/three.js)|r51(2012 09 15)|~99 gzipped|MIT||[API](https://github.com/mrdoob/three.js/wiki/API-Reference), [WIKI](https://github.com/mrdoob/three.js/wiki)| [Examples](http://mrdoob.github.com/three.js/)
 [lightgl.js](https://github.com/evanw/lightgl.js)|||||[Annotated Source](http://evanw.github.com/lightgl.js/docs/main.html)
+[OSG.JS](http://osgjs.org/)|0.1.0|~200kb min|LGPL|||[Examples](http://osgjs.org/)
 
 ## 2D
 
