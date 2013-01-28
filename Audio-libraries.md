@@ -23,6 +23,7 @@
 * [javascript-audio-fx](https://github.com/jakesgordon/javascript-audio-fx/)
 * [Alac.js](https://github.com/ofmlabs/alac.js/) - An Apple Lossless decoder in the browser
 * [audia](https://github.com/richtaur/audia)
+* [howler.js](https://github.com/goldfire/howler.js) defaults to Web Audio and falls back to HTML5 Audio
 
 ## Other
 
