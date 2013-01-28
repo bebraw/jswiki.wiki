@@ -11,14 +11,14 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [GLGE](http://www.glge.org/)|0.9||BSD||[API](http://www.glge.org/api-docs/)
 [J3D](https://github.com/drojdjou/J3D)|
 [JS3D](http://www.wxs.ca/js3d/)|0.1a (2007-02-05)||GPL|
-[SceneJS](http://scenejs.org)|0.8.0b (2011-06-13)|353|MIT or GPL V2||[API](http://scenejs.org/api-docs.html), [WIKI](http://scenejs.wikispaces.com/Wiki+Home)|[EXAMPLES](http://scenejs.org/dist/curr/extr/examples/index.html)
+[SceneJS](http://scenejs.org)|0.8.0b (2011-06-13)|353|MIT or GPL V2||[API](http://scenejs.org/api-docs.html), [WIKI](http://scenejs.wikispaces.com/Wiki+Home)|[Examples](http://scenejs.org/dist/curr/extr/examples/index.html)
 [O3D](http://code.google.com/p/o3d/)|||BSD|
 [Origami](http://projects.mariusgundersen.net/Origami3D/examples/)|
 [PhiloGL](http://senchalabs.github.com/philogl/)|1.4.3||MIT||[API](http://senchalabs.github.com/philogl/doc/)|[Demos and tutorials](http://senchalabs.github.com/philogl/demos.html)||
 [Pre3d](http://deanm.github.com/pre3d/)||||||[Demo](http://www.chromeexperiments.com/detail/monster/)
 [Sandy 3D](http://www.flashsandy.org/)||||||Apparently compiles to JS via Haxe
 [SpiderGL](http://spidergl.org/)|
-[three.js](https://github.com/mrdoob/three.js)|r51(2012 09 15)|~99 gzipped|MIT||[API](https://github.com/mrdoob/three.js/wiki/API-Reference), [WIKI](https://github.com/mrdoob/three.js/wiki)| [Examples](http://mrdoob.github.com/three.js/)
+[three.js](https://github.com/mrdoob/three.js)|r51(2012 09 15)|~99 gzipped|MIT||[API](https://github.com/mrdoob/three.js/wiki/API-Reference), [WIKI](https://github.com/mrdoob/three.js/wiki)| [Examples](http://mrdoob.github.com/three.js/), [More Examples](http://stemkoski.github.com/Three.js/)
 [lightgl.js](https://github.com/evanw/lightgl.js)|||||[Annotated Source](http://evanw.github.com/lightgl.js/docs/main.html)
 [OSG.JS](http://osgjs.org/)|0.1.0|~200kb min|LGPL|||[Examples](http://osgjs.org/)
 
