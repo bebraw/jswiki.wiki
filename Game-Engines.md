@@ -98,6 +98,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [FlashJS](http://flashjs.com/)||Apache 2.0||||[github](https://github.com/PixelsCommander/FlashJS)|Uses Flash development model that is verified for years. Also good for everybody who knows Flash. [About](http://flashjs.com/)
 [FlixelJS](https://github.com/BillyWM/FlixelJS)||MIT|2D|||[github](https://github.com/BillyWM/FlixelJS) |[Demo](http://billy.wenge-murphy.com/flixel-js/testgame.html) Port of Flixel (Flash) to JS. [Announcement thread](http://flixel.org/forums/index.php?topic=2859.0)
 [IvanK](http://lib.ivank.net/)|60k|Free software, original source not open|
+[LWF](http://gree.github.com/lwf/)|29kb gzipped|zlib|2D, Flash-like|no|[Docs](https://github.com/gree/lwf/wiki)|[github](https://github.com/gree/lwf)|LWF - an open-source tool for bringing Flash animation to Unity and HTML5. [Presentation](http://gree.github.com/lwf/presentation20121115/)
 [Spaceport](http://spaceport.io/home)|spaceport.js is 30K|Commercial|2D, Flash-like|yes, not publicly available|[API](http://docs.spaceport.io)||Supports multiple targets (iOS, Android, Flash, HTML5). Same API as ActionScript 3, hardware accelerated vector graphics automatically converted from Flash SWFs
 
 ## Obsolete
