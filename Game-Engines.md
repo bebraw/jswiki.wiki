@@ -87,7 +87,7 @@ Name | Size (KB) | Pricing | Type | Docs | Notes |
 [Turbulenz](http://biz.turbulenz.com/developers)||Free Version + Revenue sharing|2D & 3D|[Docs](http://docs.turbulenz.com/)|Turbulenz offers the ability to build, publish and monetise high-quality games that react like no others, with immersive 2D and 3D effects and real-time physics that open up a whole new world of unprecedented and extraordinary web content.
 [UltimateJS](http://www.logicking.com/index.php?page=html5)|||2D||Cross-platform, target mobile platforms. Box2D integration. Scene Editor. Cross-platform sounds. [github](https://github.com/logicking/UltimateJS)
 [Unity3D](http://unity3d.com/)|||3D||JS backend
-
+[V-Play](http://www.v-play.net)||commercial + free version|2D|[Docs](http://doc.v-play.net/), Tutorials|Professional cross-platform engine targeted for mobile games. Same game can be built for desktop platforms Windows, Mac OS X and Linux. Box2D integration. Provides gaming templates. Offers wide range of mobile services for payment, social & gaming networks, ads and analytics. Features level editor that can be used during development and added as a feature to final game. 
 ## Inspired by Flash
 
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
