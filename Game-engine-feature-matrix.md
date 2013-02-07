@@ -1,27 +1,27 @@
 Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI | Net-wor-king | Map Edi-tor | Optimized for Mobile | Canvas | DOM | WebGL | HTML5 
 :----------|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
-[Akihabara](http://www.kesiev.com/akihabara/)|yes|no|yes|no|yes|yes|yes|yes|no|yes|yes|yes|no|no|yes
-[Irenic](https://github.com/Yannbane/Irenic)|yes|no|optional|no|soon|soon|no|soon|no|no|no|yes|no|no|yes
+[Akihabara](http://www.kesiev.com/akihabara/)|yes||yes||yes|yes|yes|yes||yes|yes|yes|||yes
+[Irenic](https://github.com/Yannbane/Irenic)|yes||optional||soon|soon||soon||||yes|||yes
 [Aves](http://www.wonderlandblog.com/wonderland/2010/04/aves-an-html-javascript-game-engine.html)|||||||||||||||
 [bdge](https://github.com/Osmose/bdge)|||||||||||||||yes
-[CakeJS](http://code.google.com/p/cakejs/)|yes|no|||yes||||||no|yes|||yes
+[CakeJS](http://code.google.com/p/cakejs/)|yes||||yes|||||||yes|||yes
 [Canvex](http://canvex.lazyilluminati.com/)|||||||||||||||
-[CasualJS](http://code.google.com/p/casualjs/)|yes|no|||yes|yes||||||yes|||
-[ChesterGL](http://github.com/funkaster/ChesterGL/)|yes|yes||yes||||||yes|yes|yes|no|yes|yes
+[CasualJS](http://code.google.com/p/casualjs/)|yes||||yes|yes||||||yes|||
+[ChesterGL](http://github.com/funkaster/ChesterGL/)|yes|yes||yes||||||yes|yes|yes||yes|yes
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
 [Cocos2D](http://cocos2d-javascript.org)|yes||||||yes||||||||
 [Collie](http://jindo.dev.naver.com/collie/)|yes||||||yes||||yes|yes|yes||yes
 [Crafty](http://craftyjs.com/)|yes|||yes|yes|yes|||||yes|yes|yes||yes
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||||||||||
 [Diggy](https://github.com/lostdecade/diggy)|||||||||||||||
-[Effect Games](http://www.effectgames.com/effect/)|yes|no|yes|no|yes|yes|yes|no|yes|yes|no|no|yes|no|no
+[Effect Games](http://www.effectgames.com/effect/)|yes||yes||yes|yes|yes||yes|yes|||yes||
 [Flax](http://flax.ie/category/flax-game-engine/)|||||||||||||||yes
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|yes||||||||||||||
 [Float Engine](http://worldofstates.org/float-engine-overview)|
 [GameJs](http://gamejs.org/)|yes||yes||yes|yes|||yes|||yes|||yes
 [gameQuery](http://gamequery.onaluf.org/)|||||||||||||||
 [GammaJS](http://gammajs.org/)||||||||||||||yes|
-[Geom](http://pelisali.net/)|yes|no|yes|no|yes|yes|yes|yes|yes|yes|yes|yes|yes
+[Geom](http://pelisali.net/)|yes||yes||yes|yes|yes|yes|yes|yes|yes|yes|yes
 [gTile](http://game.tyler-dewitt.com/)|||yes||||||||||||
 [The GMP Javascript Game Engine](http://gogomakeplay.com/gmp)|||||||||||||||
 [Hydra](http://github.com/aduros/hydra)|||||||||||yes||||
@@ -35,16 +35,16 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||||||yes|||||||||
 [Jaws](http://ippa.se/jaws)|yes|||||||||||yes|||yes
 [jGen](http://code.google.com/p/jgen/)||||yes||||||yes||yes|||
-[Jomoho JS](http://github.com/jomoho/jomohojs/) | yes | yes | yes | no| yes| yes | | | | | | yes| | | yes
+[Jomoho JS](http://github.com/jomoho/jomohojs/) | yes | yes | yes | | yes| yes | | | | | | yes| | | yes
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|yes|||||yes|yes||yes|||yes|||
 [js-verge](https://github.com/mcgrue/js-verge)|yes||||||||||||||
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
-[MelonJS](http://www.melonjs.org)|yes|no|yes||yes|yes||||yes||yes|||yes
+[MelonJS](http://www.melonjs.org)|yes||yes||yes|yes||||yes||yes|||yes
 [Mibbu](http://mibbu.eu)|yes||yes|||yes||||||yes|yes|||
 [PixieEngine](http://pixieengine.com/)|yes||||yes|yes|yes||||||||
 [Play My Code](http://pixieengine.com/)|yes||||yes|yes|||||||||
-[PlayCanvas](http://playcanvas.com/)||yes|||yes|soon|soon|||yes||no|no|yes|no|
-[PlayN](http://code.google.com/p/playn)|yes|no|no|no|yes|yes|yes|no|no|no|yes|yes|yes|yes|yes
+[PlayCanvas](http://playcanvas.com/)||yes|||yes|soon|soon|||yes||||yes||
+[PlayN](http://code.google.com/p/playn)|yes||||yes|yes|yes||||yes|yes|yes|yes|yes
 **Name** | **2D** | **3D** | **Tile-based** | **Iso-metric** | **Sound** | **Colli-sions** | **Phy-sics** | **AI** | **Net-wor-king** | **Map Edi-tor** | **Optimized for Mobile** | **Canvas** | **DOM** | **WebGL** | **HTML5**
 [PropulsionJS](http://www.propulsionjs.com/)||||||||||||yes|||yes
 [Turbulenz](http://biz.turbulenz.com/developers)|yes|yes|||yes|yes|yes||yes|||yes||yes|yes
@@ -55,7 +55,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Solpeo Gaming Platform](http://www.solpeo.com)|yes||yes|yes|yes|yes|yes|yes|yes|yes|yes|yes|yes||yes
 [SpellScript](http://www.strategynerd.com/strategynerd/sngames/)|||||||||||||||
 [Tom's Halls](http://www.codeproject.com/KB/scripting/TomsHallsJavascriptGame.aspx)|||||||||||||||
-[UltimateJS](http://www.logicking.com/index.php?page=html5)|yes|no|||yes|yes|yes|yes|yes|yes|yes|no|yes|no|yes
+[UltimateJS](http://www.logicking.com/index.php?page=html5)|yes||||yes|yes|yes|yes|yes|yes|yes||yes||yes
 [Unity3D](http://unity3d.com/)||yes|||||||||||||
 [vegalib](http://code.google.com/p/vegalib/)|||||||||||||||
 [xc.js](http://www.getxc.org/)|yes|||||||||||yes|||
