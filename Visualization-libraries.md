@@ -19,9 +19,9 @@ Name | Latest Release | Size (KB) | License | Pricing | Unit Tests | Deps | IE |
 [JSXGraph](http://jsxgraph.uni-bayreuth.de/wp/)|||LGPL|||||||Dynamic Mathematics|
 [KeyLines](http://key-lines.com)|0.9.7|<100k||Commercial|Yes|None|Yes|Canvas||Javascript network visualization toolkit
 [sigma.js](http://sigmajs.org/)|||MIT|||||||lightweight JavaScript graph drawing library|
-[jQuery Visualize]
-(http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/)|
-[jsPlumb](http://jsplumb.org)|||||||||[here](http://thejit.org/docs)|Graph, nodes, edges|
+[jQuery Visualize](http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/)|
+[jsPlumb](http://jsplumb.org)|
+[here](http://thejit.org/docs)|
 [JS Charts](http://www.jscharts.com/)|
 [dygraphs](http://dygraphs.com/)|
 [Bluff](http://bluff.jcoglan.com/)|
