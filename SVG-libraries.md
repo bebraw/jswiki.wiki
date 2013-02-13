@@ -5,3 +5,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Raphaël](http://raphaeljs.com/)|2.0.1|84|MIT|||yes|yes|yes|
 [d3](https://github.com/mbostock/d3)||111.44 kb|||||yes|yes|
 [bonsai](http://bonsaijs.org/)||125 kb|MIT||||yes|yes|
+[Pablo](http://pablojs.com/)||3 kb|MIT||||yes|yes|
