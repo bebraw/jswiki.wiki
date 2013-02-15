@@ -1,10 +1,14 @@
-> IMPORTANT! jswiki has been officially succeeded by [jster.net](http://jster.net/). The wiki will still remain here and you can still edit it, though.
-
 Hi there! Welcome to jswiki.
 
 This wiki indexes libraries and resources available for JavaScript. In addition it provides some starting points for newbies in form of [[Beginner's Resources]]. In case you want to contribute, do take a look at [[Meta]] first for some extra pointers. Happy hacking!
 
-In addition to this site, you might want to check out [jsgamewiki](https://github.com/DaRaFF/jsgamewiki), [Microjs](http://microjs.com/), [EveryJS](http://www.everyjs.com/) and [JSPkg](http://jspkg.com/) to find more libraries.
+> IMPORTANT! [jster.net](http://jster.net/) is a spiritual successor of jswiki. There is more content but the site is less of a wiki. jswiki will remain here as more of a communal alternative. In addition you might want to check out the following:
+
+* [jsgamewiki](https://github.com/DaRaFF/jsgamewiki)
+* [Microjs](http://microjs.com/)
+* [EveryJS](http://www.everyjs.com/)
+* [JSDB](http://www.jsdb.io/)
+* [JSPkg](http://jspkg.com/)
 
 The following lists contain main categories of this site (sorted roughly based on page quality):
 
