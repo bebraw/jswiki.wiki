@@ -2,6 +2,7 @@ This table contains primarily HTML5 based game engines and frameworks. You might
 
 Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
+[canvace.js](http://www.canvace.com/download)|40|MIT|2D, 2.5D|no|[API](http://api.canvace.com/)|[GitHub](https://github.com/canvace/canvace.js)|Features: generic 3x3 projection matrices, asset loading, scene graph, render loop, physics, sound, animations, SVG support, mobile detection, debug facilities. Also provides a visual environment to create game assets.
 [Collie.js](http://jindo.dev.naver.com/collie/)|20|LGPL v2.1|2D|no|[API](http://jindo.dev.naver.com/collie/doc/)||Collie is a Javascript library that helps to create highly optimized animations and games using HTML 5. Collie runs on both PC and mobile using HTML 5 canvas and CSS 3D.
 [cgSceneGraph](http://gwennaelbuchet.github.com/cgSceneGraph/)|70|MIT|2D, SceneGraph, cross platform|no|[API](http://gwennaelbuchet.github.com/cgSceneGraph/api.html)|[github](https://github.com/GwennaelBuchet/cgSceneGraph) |OOP, Cross-platform, designed for  easy making games and pro applications as well. Provides a powerfull animation engine and is very extensible
 [Akihabara](http://www.kesiev.com/akihabara/)|453|GPL2, MIT|Classic Repro|no|[API](http://tools.bostongamejams.com/akihabara/docs/index.html)|[github](https://github.com/Akihabara/akihabara) |Intended for making classic arcade-style games in JS+HTML5
