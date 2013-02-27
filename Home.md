@@ -6,7 +6,6 @@ This wiki indexes libraries and resources available for JavaScript. In addition 
 
 * [jsgamewiki](https://github.com/DaRaFF/jsgamewiki)
 * [Microjs](http://microjs.com/)
-* [EveryJS](http://www.everyjs.com/)
 * [JSDB](http://www.jsdb.io/)
 * [JSPkg](http://jspkg.com/)
 
