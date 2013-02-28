@@ -49,7 +49,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [PropulsionJS](http://www.propulsionjs.com/)|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
 [Pulse](http://withpulse.com/)|84KB|MIT|2D|some|[API](http://www.withpulse.com/docs)|[github](https://github.com/onmodulus/pulse) |Focuses on high performance 2D games using HTML5 canvas.
 [pp3Diso](http://www.prelude-prod.fr/demo/pp3diso/)|44KB|CC BY-SA 3.0|2D Isometric|no|[Docs](http://www.prelude-prod.fr/demo/pp3diso/documentation.php)||To display and manage an 2D isometric map. JavaScript and HTML. Compatible IE6+, Firefox, Safari, iOS, Android, Chrome, ...
-[QuarkJS](https://github.com/quark-dev-team/quarkjs)|||2D||||Successor of CasualJS.
+[QuarkJS](https://github.com/quark-dev-team/quarkjs)||MIT|2D||||Successor of CasualJS.
 [Red Locomotive](https://github.com/RobertWHurst/Red-Locomotive)|||2D, 2.5D||
 [The Render Engine](http://renderengine.com/)||MIT|2D||[API](http://renderengine.googlecode.com/svn/api/index.html). [Tutorials](http://renderengine.com/tutorials.php)|[google code](http://code.google.com/p/renderengine/source/browse/) |Object oriented. Cross-browser. Extensive API. Open-source. Supports canvas and DOM rendering. Support for Touch Input. Box2DJS Physics Engine [Features](http://renderengine.com/features.php)
 [Rosewood](http://rosewoodjs.blogspot.com/)|||2D|||[github](https://github.com/vonkow/Rosewood) |Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
