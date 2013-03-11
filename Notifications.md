@@ -5,3 +5,4 @@
 * [jquery-notify](https://github.com/ehynds/jquery-notify) - A growl/ubuntu-like notification system written on top of the jQuery-UI widget factory
 * [noty](http://needim.github.com/noty/) - a jQuery plugin to create notifications as an alternative the standard alert dialog
 * [alertify.js](http://fabien-d.github.com/alertify.js/) - An unobtrusive customizable JavaScript notification system
+* [sticky](http://thrivingkings.com/sticky) - Very small and lightweight notification system, however seems to be unmaintained and abandoned now
