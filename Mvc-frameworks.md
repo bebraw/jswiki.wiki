@@ -17,8 +17,15 @@
 * [Mojito](https://github.com/yahoo/mojito/)
 * [AngularJS](http://angularjs.org)
 * [Ember.js](http://emberjs.com)
-* [Chaplin](https://github.com/chaplinjs/chaplin) — MVP framework on top of Backbone.js.
 * [Batman.js](http://batmanjs.org/) – Rails-influenced MVC framework written in CoffeeScript
+
+## Frameworks built on top of [Backbone.js](http://documentcloud.github.com/backbone/)
+
+* [Aura](https://github.com/aurajs/aura)
+* [Chaplin](http://chaplinjs.org/)
+* [Marionette](http://marionettejs.com/)
+* [Thorax](http://thoraxjs.org/)
+
 
 ## Other
 
