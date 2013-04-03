@@ -36,6 +36,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 
 ### Other
 
+* [Event.js](https://github.com/mudcube/Event.js) - Multi-touch events library, and abstractions.
 * [pointer.js](https://github.com/borismus/pointer.js) - a pointer event polyfill.
 * [jsTouchLayer](https://github.com/andyjamesdavies/jsTouchLayer) - A javascript based touch events library, agnostic of any javascript libraries. Missing pinch/spread atm.
 * [interact](https://github.com/DamonOehlman/interact) - abstracted mouse and touch events into generic pointer events.  Uses [eve](https://github.com/DmitryBaranovskiy/eve) under the hood.
