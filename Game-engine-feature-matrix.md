@@ -31,7 +31,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [ingenioJS](http://github.com/martensms/ingenioJS)|yes||yes|||||||||yes|yes|yes|yes
 [Impact](http://impactjs.com/)|yes||||yes|yes|yes|||yes|||||yes
 [Isogenic Engine](http://www.isogenicengine.com)|yes||yes|yes|yes|yes|yes|yes|yes|yes|yes|yes|yes
-[j5g3](http://hackerhosting.com/j5g3/www/)|||||||||||||||
+[j5g3](http://j5g3.com)|yes||yes|yes||yes|||||yes|yes|||
 [The Javascript 2D Game Engine](http://www.lukewallin.co.uk/?go=engine)|yes|||||yes|yes|||||yes|||yes
 [Javascript Gamelib](http://www.sean.co.uk/a/webdesign/javascript_gamelib/javascript_gamelib.shtm)||||||yes|||||||||
 [Jaws](http://ippa.se/jaws)|yes|||||||||||yes|||yes
