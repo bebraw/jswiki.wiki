@@ -10,7 +10,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [ChesterGL](http://github.com/funkaster/ChesterGL/)|yes|yes||yes||||||yes|yes|yes||yes|yes
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
 [Cocos2D](http://cocos2d-javascript.org)|yes||||||yes||||||||
-[Collie](http://jindo.dev.naver.com/collie/)|yes||||||yes||||yes|yes|yes||yes
+[Collie](http://jindo.dev.naver.com/collie/)|yes||yes|||yes|yes||||yes|yes|yes||yes
 [Crafty](http://craftyjs.com/)|yes|||yes|yes|yes|||||yes|yes|yes||yes
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||||||||||
 [Diggy](https://github.com/lostdecade/diggy)|||||||||||||||
