@@ -7,6 +7,7 @@
 * [[Kodingen|http://kodingen.com/]]
 * [[nide|http://coreh.github.com/nide/]] - A web-based IDE for Node.js, designed with simplicity and ease-of-use in mind.
 * [[Scripted|https://github.com/scripted-editor/scripted]]
+* [[ShiftEdit|https://shiftedit.net]] Develop from the comfort of your browser
 
 ## Javascript
 
