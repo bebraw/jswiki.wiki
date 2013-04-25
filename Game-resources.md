@@ -15,6 +15,12 @@
 
 * [Monkey](http://www.monkeycoder.co.nz/) - Programming language that targets many languages including JS. Demo version is free for non-commercial usage.
 
+## Game Engines
+
+* [ImpactJS](http://impactjs.com/) - $100 commercial
+* [EnchantJS](http://enchantjs.com/) - free, open-source
+* [Joy.js](http://joyjs.org/) - free, open-source
+
 ## Tutorials
 
 * [Tutorial: No Tears Guide to HTML5 Games](http://www.html5rocks.com/tutorials/canvas/notearsgame/)
