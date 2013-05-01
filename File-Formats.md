@@ -18,6 +18,7 @@ JavaScript libraries related to different file types.
 * PSD: http://meltingice.github.com/psd.js/, https://github.com/ericduran/psdJs
 * SVG: http://code.google.com/p/canvg, http://github.com/kangax/fabric.js
 * TTF: http://fontificate.samlecuyer.com/
+* WebM: http://antimatter15.com/wp/2012/08/whammy-a-real-time-javascript-webm-encoder/
 * WebP: http://badassjs.com/post/1313384987/weppy , http://webpjs.appspot.com/
 * XLSX: https://github.com/stephen-hardy/xlsx.js
 * X3D: http://www.x3dom.org
