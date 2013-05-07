@@ -54,7 +54,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [QuarkJS](https://github.com/quark-dev-team/quarkjs)||MIT|2D||||Successor of CasualJS.
 [Quintus](http://html5quintus.com/)|20kb|MIT+GPL|2D|yes|Guides, examples|[github](http://github.com/cykod/Quintus)|Easy to learn and fun to use.
 [Red Locomotive](https://github.com/RobertWHurst/Red-Locomotive)|||2D, 2.5D||
-[The Render Engine](http://renderengine.com/)||MIT|2D||[API](http://renderengine.googlecode.com/svn/api/index.html). [Tutorials](http://renderengine.com/tutorials.php)|[google code](http://code.google.com/p/renderengine/source/browse/) |Object oriented. Cross-browser. Extensive API. Open-source. Supports canvas and DOM rendering. Support for Touch Input. Box2DJS Physics Engine [Features](http://renderengine.com/features.php)
+[The Render Engine](http://bfattori.github.io/TheRenderEngine/)||MIT|2D||[API](http://renderengine.googlecode.com/svn/api/index.html). [Tutorials](http://renderengine.com/tutorials.php)|[github](https://github.com/bfattori/TheRenderEngine) |Object oriented. Cross-browser. Extensive API. Open-source. Supports canvas and DOM rendering. Support for Touch Input. Box2DJS Physics Engine [Features](http://renderengine.com/features.php)
 [Rosewood](http://rosewoodjs.blogspot.com/)|||2D|||[github](https://github.com/vonkow/Rosewood) |Rosewood is a JavaScript library/engine for creating 2d browser-based games that are somewhat in the spirit of old 16-bit games.
 [RPG JS](http://rpgjs.com/)|
 [Sarien.net interpreter](http://www.sarien.net/source)||GPL|2D Adventure|||[google code](http://code.google.com/p/sariendotnet/source/browse/)|Focuses on making classic Sierra style adventure games.
