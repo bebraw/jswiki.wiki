@@ -4,6 +4,7 @@
 * [functools](https://github.com/azer/functools)
 * [Underscore.js](http://documentcloud.github.com/underscore/)
 * [sugarjs](http://sugarjs.com/)
+* [jii.js](https://github.com/nthrnth/jii)
 * [Fanta.js](http://github.com/yuanyan/fanta)
 * [Haskell Functions for JavaScript](http://demos.flesler.com/HS/)
 * [Udon](http://extralogical.net/projects/udon/)
