@@ -3,6 +3,7 @@
 * [Chipmunk-js](https://github.com/josephg/Chipmunk-js) - a port of [Chipmunk](http://chipmunk-physics.net) to JS
 * [CoffeePhysics](http://soulwire.github.com/Coffee-Physics/) - lightweight physics engine written in CoffeeScript
 * [JPE](https://github.com/colorhook/JPE) - physics engine based on Alec Cove's [APE](http://www.cove.org/ape/)
+* [Verlet-js](https://github.com/subprotocol/verlet-js) - A simple Verlet physics engine written in javascript.
 
 #### Also
 * <https://github.com/thinkpixellab/box2d/> - Closure-Compiler based port of [Box2D](http://www.box2d.org/) to JS
