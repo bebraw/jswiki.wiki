@@ -11,6 +11,7 @@
 * [Interlude](https://github.com/clux/interlude) - ES5 JavaScript with Haskell inspired enhancements
 * [prelude.ls](http://gkz.github.com/prelude-ls/) - is a JavaScript functional programming library. It is the recommended base library for, and is written in, LiveScript. It is based in part off of Haskell's Prelude module.
 * [bilby.js](https://github.com/pufuwozu/bilby.js)
+* [daonode](http://github.com/chaosim/daonode) functional logic solver with built in parser
 
 # Other
 
