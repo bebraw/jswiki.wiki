@@ -1,4 +1,4 @@
-jswiki just list various Javascript libraries. There also quite few projects which host the libraries and provide tools for fetching and packaging them.
+Besides the managers below there also quite few projects which host the libraries and provide tools for fetching and packaging them.
 
 - http://ajile.net/
 - https://github.com/visionmedia/asset
