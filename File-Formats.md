@@ -5,7 +5,7 @@ JavaScript libraries related to different file types.
 * DOCX: https://github.com/stephen-hardy/DOCX.js
 * FLAC: https://github.com/ofmlabs/flac.js
 * Flash: https://github.com/tobeytailor/gordon
-* GIF: http://slbkbs.org/jsgif
+* GIF: http://slbkbs.org/jsgif , https://github.com/jnordberg/gif.js
 * EPUB: https://github.com/augustl/js-epub
 * HTML: http://html2canvas.hertzen.com/ , https://github.com/bgrins/DrawWindow
 * H.264: https://github.com/mbebenita/Broadway
