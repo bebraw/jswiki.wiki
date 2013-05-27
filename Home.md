@@ -8,6 +8,10 @@ This wiki indexes libraries and resources available for JavaScript. In addition 
 * [Microjs](http://microjs.com/)
 * [JSDB](http://www.jsdb.io/)
 * [JSPkg](http://jspkg.com/)
+* [jQuery Plugin Registry](http://plugins.jquery.com/)
+* [Unheap](http://www.unheap.com/) - jQuery plugins
+* [component.io](http://component.io/)
+* [Bower components](http://sindresorhus.com/bower-components/)
 
 The following lists contain main categories of this site (sorted roughly based on page quality):
 
