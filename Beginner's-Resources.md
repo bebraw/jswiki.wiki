@@ -20,6 +20,7 @@
 * [6 Free JavaScript eBooks Worth Reading](http://www.queness.com/post/11020/6-free-javascript-e-book-worth-reading)
 * [JavaScript Enlightenment](http://javascriptenlightenment.com/)
 * [JavaScript: The Good Parts](http://shop.oreilly.com/product/9780596517748.do)
+* [Survive JS](http://survivejs.com/), free ebook
 
 # Blogs
 
