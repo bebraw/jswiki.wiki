@@ -21,6 +21,7 @@
 * [JavaScript Enlightenment](http://javascriptenlightenment.com/)
 * [JavaScript: The Good Parts](http://shop.oreilly.com/product/9780596517748.do)
 * [Survive JS](http://survivejs.com/), free ebook
+* [JSbooks](http://jsbooks.revolunet.com/)
 
 # Blogs
 
