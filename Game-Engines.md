@@ -82,6 +82,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [Playcraft Engine](http://www.playcraftlabs.com/)||Commercial/Free Indie|iOS,Android,Web - 2D,2.5D,Tile|Yes|Guides, Tutorials, API|Private|Professional HTML5 game engine featuring: multiplayer, tiling, physics, sprites/animation, sound, input handling, entity systems, native acceleration wrapper (allows HTML5 games to be run as native apps with performance acceleration), scenes and layers and AI.
 [Orbiting Eden](https://github.com/orbitingeden/three.js_physics)|1.71KB|Three.js|3D orbital||inline and wiki|[github](https://github.com/nornagon/atom)|This library extends Three.js for scientifically accurate orbital movement. Linear calculations with n gravity wells and the ability orbit from one body to another. (i.e. earth - moon missions or a very complex Angry Birds in Space)
 [Coquette](http://coquette.maryrosecook.com/) ||MIT|2D|||[github](https://github.com/maryrosecook/coquette)| A micro framework for JavaScript games.
+[simpleGame](https://github.com/travcunn/simpleGame)||GPL|Web, iOS, Android|||[github](https://github.com/travcunn/simpleGame)|simpleGame is a very basic JS game library loosely based on Python gameEngine and Scratch| A library that is easy to learn and use. Geared towards learning. Includes components such as collision detection, sound effects, vector projection, sprites, scenes, timers, joysticks, and more. Works on mobile devices.
 
 ## Commercial
 
