@@ -18,7 +18,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||Javascript Game Engine with CSS. Aimed for beginners
 [enchant.js](https://github.com/wise9/enchant.js)||GPL, MIT|
 [EntityJS](http://entityjs.com)|27kb|MIT|2D|yes|[API](http://entityjs.com/api)|[github](https://github.com/bendangelo/entityjs)|Flexible javascript game engine utlizing entity-component design. Supports sprites, animation, collision, keyboard, mouse, math and more.
-[Flambe](https://github.com/aduros/flambe)|
+[Flambe](https://github.com/aduros/flambe)||MIT|2D|yes||[github](https://github.com/aduros/flambe)|Written in Haxe. Great tools support and browser compatibility. Renderers for canvas, WebGL and Flash.
 [Flax](http://flax.ie/category/flax-game-engine/)||Apache 2.0|||||Not released yet. Uses GWT and HTML5. Focus on web-based gaming for GNU/Linux and Mac OS X. [About](http://flax.ie/about/)
 [FrozenJS](https://github.com/iceddev/frozen)|Modular 20-80K|MIT|2D,3D|yes|[API](https://github.com/iceddev/frozen/tree/master/doc)|[GitHub](https://github.com/iceddev/frozen)|A modular HTML5 game engine that supports [AMD](http://requirejs.org/docs/whyamd.html).  Features box2d support along with an [editor](http://phated.github.com/frozen-editor/) and grunt and volo [tooling](https://github.com/iceddev/frozen-dev-boilerplate)
 [Game Closure](http://www.gameclosure.com/)||GPL3, [GCFL](http://www.gameclosure.com/GCFL-1.0.pdf)|2D, Canvas, DOM, iOS, Android, Web||[Docs](http://docs.gameclosure.com/)|[GitHub](https://github.com/gameclosure/devkit)|Native wrappers, debug tools, proprietary syntax for compiling JS. Modules for events, views, UI, images, text/fonts, animation, sound, buffers, tiles.
