@@ -8,7 +8,6 @@ This wiki indexes libraries and resources available for JavaScript. In addition 
 * [Microjs](http://microjs.com/)
 * [JSDB](http://www.jsdb.io/)
 * [JSPkg](http://jspkg.com/)
-* [JSRedirect](http://online-marketing-technologies.com/tools/javascript-redirection-generator.html)
 * [jQuery Plugin Registry](http://plugins.jquery.com/)
 * [Unheap](http://www.unheap.com/) - jQuery plugins
 * [component.io](http://component.io/)
