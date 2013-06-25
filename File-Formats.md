@@ -1,9 +1,9 @@
 JavaScript libraries related to different file types.
 
-* Audio: https://github.com/ofmlabs
+* Audio: https://github.com/audiocogs
 * BMP: https://github.com/devongovett/bmp.js
 * DOCX: https://github.com/stephen-hardy/DOCX.js
-* FLAC: https://github.com/ofmlabs/flac.js
+* FLAC: https://github.com/audiocogs/flac.js
 * Flash: https://github.com/tobeytailor/gordon
 * GIF: http://slbkbs.org/jsgif , https://github.com/jnordberg/gif.js
 * EPUB: https://github.com/augustl/js-epub
