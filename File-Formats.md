@@ -10,7 +10,7 @@ JavaScript libraries related to different file types.
 * HTML: http://html2canvas.hertzen.com/ , https://github.com/bgrins/DrawWindow
 * H.264: https://github.com/mbebenita/Broadway
 * Java: https://github.com/notmasteryet/jvm-js, https://github.com/nzakas/props2js (.properties files only)
-* JPEG: https://github.com/notmasteryet/jpgjs , http://www.syntensity.com/static/openjpeg.html
+* JPEG: https://github.com/notmasteryet/jpgjs
 * MP3: http://jsmad.org/
 * OGG: https://github.com/jsantell/ogg.js
 * PDF: https://github.com/mozilla/pdf.js
