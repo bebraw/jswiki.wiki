@@ -88,6 +88,10 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 
 ## Multimedia (videos, tutorials, etc.)
 
-* [Video: "Creating Responsive HTML5 Touch Interfaces" (Stephen Woods, Flickr)](http://www.yuiblog.com/blog/2012/02/23/video-stephen-woods-html5-touch/)
-* [Video: "Google I/O 2013 - Point, Click, Tap, Touch - Building Multi-Device Web Interfaces"]
+### Videos
+
+* [Creating Responsive HTML5 Touch Interfaces (Stephen Woods, Flickr)](http://www.yuiblog.com/blog/2012/02/23/video-stephen-woods-html5-touch/)
+* [Google I/O 2013 - Point, Click, Tap, Touch - Building Multi-Device Web Interfaces]
 (http://www.youtube.com/watch?v=DujfpXOKUp8) - [Slides](https://docs.google.com/presentation/d/1-n1qyzewpagREbzW2zm0wOalq33UhbtbSkWf9mEdly8/edit#slide=id.gba38d212_0114)
+* [Getting Touchy Feely with the Mobile Web - Andrew Fisher (8 Aug 2012)](https://www.youtube.com/watch?v=SZEr5Fu0MxA&feature=youtube_gdata_player)
+* [Mark Dalgleish - Embracing Touch: Cross Platform Scrolling (8 Mar 2013)](https://www.youtube.com/watch?v=Ii5AkRNSVHg&feature=youtube_gdata_player)
