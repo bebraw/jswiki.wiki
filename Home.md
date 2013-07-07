@@ -10,6 +10,8 @@ This wiki indexes libraries and resources available for JavaScript. In addition 
 * [JSPkg](http://jspkg.com/)
 * [jQuery Plugin Registry](http://plugins.jquery.com/)
 * [Unheap](http://www.unheap.com/) - jQuery plugins
+* [JavascriptOO](http://www.javascriptoo.com/)
+* [The Toolbox](http://thetoolbox.cc/)
 * [component.io](http://component.io/)
 * [Bower components](http://sindresorhus.com/bower-components/)
 
