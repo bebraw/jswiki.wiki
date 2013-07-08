@@ -63,6 +63,7 @@ The following lists contain main categories of this site (sorted roughly based o
 * [[Presentation libraries|Presentation-libraries]]
 * [[Timing]]
 * [[Touch]]
+* [[Parallax]]
 
 ## Utilities
 
