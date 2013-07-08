@@ -5,7 +5,7 @@
 * [SuperScrollorama](http://johnpolacek.github.io/superscrollorama/)
 * [Plax](http://www.cameronmcefee.com/plax/)
 * [Parallax Scrolling](https://github.com/richardshepherd/Parallax-Scrolling/)
-* [jQuery Scroll Parallax]http://www.davecranwell.com/content/jquery-scroll-parallax-plugin)
+* [jQuery Scroll Parallax](http://www.davecranwell.com/content/jquery-scroll-parallax-plugin)
 * [Stellar.js](http://markdalgleish.com/projects/stellar.js/)
 * [jquery.parallax](http://stephband.info/jparallax/)
 * [Parallaxer](https://github.com/twobit/parallaxer)
