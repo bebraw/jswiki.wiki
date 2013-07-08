@@ -15,3 +15,5 @@ Name | Type | Dependencies | Created | Last release
 [Jquery Image Parallax](http://www.jsplugins.com/Scripts/Plugins/View/Jquery-Image-Parallax/)|jQuery|||
 [Scrolling Parallax](http://jonraasch.com/blog/scrolling-parallax-jquery-plugin)|jQuery|||
 [freshD](http://codecanyon.net/item/freshd-3d-parallax-jquery-plugin-with-editor/625587?ref=pxcr&ref=pxcr&clickthrough_id=144051601&redirect_back=true)|jQuery|||
+
+The type column was initially taken from http://www.joshcarllewis.com/articles/rise-of-the-parallax-effect/
