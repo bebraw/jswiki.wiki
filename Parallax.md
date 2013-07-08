@@ -1,17 +1,17 @@
-Name | Last release | Dependencies
-:----------|:----------:|:----------:|
-[Skrollr](http://prinzhorn.github.io/skrollr/)|2013-07-03|No
-[SuperScrollorama](http://johnpolacek.github.io/superscrollorama/)|2013-07-06|[TweenMax](http://www.greensock.com/gsap-js/), jQuery
-[Plax](http://www.cameronmcefee.com/plax/)|2013-06-21|jQuery
-[Stellar.js](http://markdalgleish.com/projects/stellar.js/)|2013-06-17|jQuery
-[jQuery Scroll Parallax](http://www.davecranwell.com/content/jquery-scroll-parallax-plugin)|2013-03-01|jQuery
-[Scrollorama](http://johnpolacek.github.io/scrollorama/)|2013-02-24|jQuery
-[jquery.parallax](http://stephband.info/jparallax/)|2013-01-16|jQuery
-[Parallax.js](http://stolksdorf.github.io/Parallaxjs/)|2012-09-03|No
-[Parallaxer](https://github.com/twobit/parallaxer)|2012-05-24|No
-[Parallax-JS](https://github.com/razorfish/Parallax-JS)|2012-03-14|jQuery
-[Parallax Scrolling](https://github.com/richardshepherd/Parallax-Scrolling/)|2012-01-23|jQuery
-[Parallax Background Builder](http://web-features.net/parallax-background-builder.html)||
-[Jquery Image Parallax](http://www.jsplugins.com/Scripts/Plugins/View/Jquery-Image-Parallax/)||jQuery
-[Scrolling Parallax](http://jonraasch.com/blog/scrolling-parallax-jquery-plugin)||jQuery
-[freshD](http://codecanyon.net/item/freshd-3d-parallax-jquery-plugin-with-editor/625587?ref=pxcr&ref=pxcr&clickthrough_id=144051601&redirect_back=true)||jQuery
+Name | Type | Dependencies | Last release
+:----------|:----------:|:----------:|:----------:|
+[Skrollr](http://prinzhorn.github.io/skrollr/)|No|Scrolling animations|2013-07-03
+[SuperScrollorama](http://johnpolacek.github.io/superscrollorama/)|[TweenMax](http://www.greensock.com/gsap-js/), jQuery|Scrolling animations|2013-07-06
+[Plax](http://www.cameronmcefee.com/plax/)|jQuery|Mouse-tracking|2013-06-21
+[Stellar.js](http://markdalgleish.com/projects/stellar.js/)|jQuery|Scrolling animations|2013-06-17
+[jQuery Scroll Parallax](http://www.davecranwell.com/content/jquery-scroll-parallax-plugin)|jQuery|Background Images|2013-03-01
+[Scrollorama](http://johnpolacek.github.io/scrollorama/)|jQuery|Scrolling animations|2013-02-24
+[jquery.parallax](http://stephband.info/jparallax/)|jQuery|Mouse-tracking|2013-01-16
+[Parallax.js](http://stolksdorf.github.io/Parallaxjs/)|No|Sliding Pages|2012-09-03
+[Parallaxer](https://github.com/twobit/parallaxer)|No||2012-05-24
+[Parallax-JS](https://github.com/razorfish/Parallax-JS)|jQuery|Background Images|2012-03-14
+[Parallax Scrolling](https://github.com/richardshepherd/Parallax-Scrolling/)|jQuery||2012-01-23
+[Parallax Background Builder](http://web-features.net/parallax-background-builder.html)|||
+[Jquery Image Parallax](http://www.jsplugins.com/Scripts/Plugins/View/Jquery-Image-Parallax/)|jQuery||
+[Scrolling Parallax](http://jonraasch.com/blog/scrolling-parallax-jquery-plugin)|jQuery||
+[freshD](http://codecanyon.net/item/freshd-3d-parallax-jquery-plugin-with-editor/625587?ref=pxcr&ref=pxcr&clickthrough_id=144051601&redirect_back=true)|jQuery||
