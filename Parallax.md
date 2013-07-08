@@ -1,4 +1,4 @@
-Name | Type | Dependencies | Created | Last release
+Name | Dependencies | Type | Created | Last release
 :----------|:----------:|:----------:|:----------:|:----------:|
 [Skrollr](http://prinzhorn.github.io/skrollr/)|No|Scrolling animations|2012-03-18|2013-07-03
 [SuperScrollorama](http://johnpolacek.github.io/superscrollorama/)|[TweenMax](http://www.greensock.com/gsap-js/), jQuery|Scrolling animations|2012-05-20|2013-07-06
