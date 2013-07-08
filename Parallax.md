@@ -6,11 +6,11 @@ Name | Type | Dependencies | Created | Last release
 [Stellar.js](http://markdalgleish.com/projects/stellar.js/)|jQuery|Scrolling animations|2012-01-05|2013-06-17
 [jQuery Scroll Parallax](http://www.davecranwell.com/content/jquery-scroll-parallax-plugin)|jQuery|Background Images|2011-05-26|2013-03-01
 [Scrollorama](http://johnpolacek.github.io/scrollorama/)|jQuery|Scrolling animations|2011-12-21|2013-02-24
-[jquery.parallax](http://stephband.info/jparallax/)|jQuery|Mouse-tracking||2013-01-16
-[Parallax.js](http://stolksdorf.github.io/Parallaxjs/)|No|Sliding Pages||2012-09-03
-[Parallaxer](https://github.com/twobit/parallaxer)|No|||2012-05-24
-[Parallax-JS](https://github.com/razorfish/Parallax-JS)|jQuery|Background Images||2012-03-14
-[Parallax Scrolling](https://github.com/richardshepherd/Parallax-Scrolling/)|jQuery|||2012-01-23
+[jquery.parallax](http://stephband.info/jparallax/)|jQuery|Mouse-tracking|2009-04-01|2013-01-16
+[Parallax.js](http://stolksdorf.github.io/Parallaxjs/)|No|Sliding Pages|2012-01-03|2012-09-03
+[Parallaxer](https://github.com/twobit/parallaxer)|No||2012-03-20|2012-05-24
+[Parallax-JS](https://github.com/razorfish/Parallax-JS)|jQuery|Background Images|2012-02-06|2012-03-14
+[Parallax Scrolling](https://github.com/richardshepherd/Parallax-Scrolling/)|jQuery||2011-06-30|2012-01-23
 [Parallax Background Builder](http://web-features.net/parallax-background-builder.html)||||
 [Jquery Image Parallax](http://www.jsplugins.com/Scripts/Plugins/View/Jquery-Image-Parallax/)|jQuery|||
 [Scrolling Parallax](http://jonraasch.com/blog/scrolling-parallax-jquery-plugin)|jQuery|||
