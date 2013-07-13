@@ -14,3 +14,4 @@
 * [Queue.js](http://code.stephenmorley.org/javascript/queues/) — Simple, efficient queue.
 * [Prefixsearch.js](https://github.com/alexmic/prefix-search-js) — Trie-backed prefix search library.
 * [reified](https://github.com/Benvie/reified) — Recursively automagically convert binary data to JavaScript objects. StructType, ArrayType, BitfieldType, NumericTypes, PointerTypes, and Opaque types. Works anywhere ArrayBuffers do.
+* (https://github.com/monmohan/DataStructures_In_Javascript) — Collection of search (ordered map) data structures in JavaScript
