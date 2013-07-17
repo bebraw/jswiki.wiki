@@ -43,6 +43,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [tap.js](https://github.com/alexgibson/tap.js) - A lightweight 'tap' event JavaScript plugin for mobile browsers (no dependencies)
 * [tappable](https://github.com/cheeaun/tappable) - A simple, standalone library to invoke the tap event for touch-friendly web browsers.
 * [Touchy](https://github.com/jairajs89/Touchy.js) - Lightweight (no dependencies) multi-touch, models individual fingers
+* [Touch](https://github.com/rasismeiro/touch) - Simple library, enables touch events, such as: swipe, pinch and tap. 
 * [thumbsjs](http://mwbrooks.github.com/thumbs.js) - from the PhoneGap team. Heavily tested on many devices. Mature.
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
 * [WKTouch](https://github.com/alexgibson/WKTouch) - Hardware accelerated multi-touch drag, scale and rotate plugin for Mobile Webkit.
