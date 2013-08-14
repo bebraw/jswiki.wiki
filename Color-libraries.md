@@ -10,6 +10,7 @@
 * [jQuery xColor](http://www.xarg.org/project/jquery-color-plugin-xcolor/) - plugin for jQuery
 * [one-color](https://github.com/One-com/one-color)
 * [jcolour](https://github.com/lingo/jcolour)
+* [rainbow-dash](https://github.com/uber/rainbow-dash) - Very fast color interpolation in Javascript
 
 ## Other
 
