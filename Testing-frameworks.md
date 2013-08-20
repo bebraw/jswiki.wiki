@@ -1,5 +1,5 @@
 * [JsTestDriver](http://code.google.com/p/js-test-driver/)
-* [Zombie.js](http://labnotes.org/2010/12/30/zombie-js-insanely-fast-full-stack-headless-testing/) - Fast, full-stack headless testing. No actual browser needed. Runs on top of node.
+* [Zombie.js](http://zombie.labnotes.org/) - Fast, full-stack headless testing. No actual browser needed. Runs on top of node.
 * [Soda](http://sodajs.com/) - Selenium Node adapter.
 * [Tutti](http://tuttijs.com/) - Test Javascript on different browsers simultaneously.
 * [jsAssertUnit](http://jsassertunit.sourceforge.net/)
