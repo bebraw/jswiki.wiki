@@ -48,6 +48,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [touch-layer](https://github.com/cubiq/touch-layer) - Custom events and gestures handler for touch enable mobile devices.
 * [WKTouch](https://github.com/alexgibson/WKTouch) - Hardware accelerated multi-touch drag, scale and rotate plugin for Mobile Webkit.
 * [MagicTouch.js](https://github.com/borismus/MagicTouch) - Standards-compatible touch event polyfill to map trackpad touches to touch events. Uses NPAPI plugin.
+* [Hammer.js](https://github.com/EightMedia/hammer.js/) - Lightweight library for multi-touch gestures
 
 ## Gestures
 
