@@ -9,6 +9,7 @@
 * [UIKit](https://github.com/visionmedia/uikit)
 * [UIjet](https://github.com/ydaniv/uijet)
 * [Enyo](http://enyojs.com/)
+* [DHTMLX](http://dhtmlx.com/)
 
 ## Individual Components
 
