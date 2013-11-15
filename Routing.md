@@ -6,3 +6,4 @@
 * [router.js](https://github.com/dperrymorrow/router.js)
 * [Sammy.js](http://sammyjs.org/) - A small web framework with class
 * [URI.js](http://medialize.github.com/URI.js/)
+* [query-string](https://github.com/sindresorhus/query-string) - Parse and stringify URL query strings
