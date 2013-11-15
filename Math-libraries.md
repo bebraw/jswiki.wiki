@@ -10,3 +10,4 @@
 * [science.js](https://github.com/jasondavies/science.js/) - science and math library
 * [mathjax.js](http://www.mathjax.org/) - library for displaying mathematical equations using LaTeX math and MathML markup
 * [rift](https://github.com/bendangelo/rift) - math functions for games
+* [unique-random](https://github.com/sindresorhus/unique-random) - Generate random numbers that are consecutively unique
