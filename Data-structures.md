@@ -15,3 +15,4 @@
 * [Prefixsearch.js](https://github.com/alexmic/prefix-search-js) — Trie-backed prefix search library.
 * [reified](https://github.com/Benvie/reified) — Recursively automagically convert binary data to JavaScript objects. StructType, ArrayType, BitfieldType, NumericTypes, PointerTypes, and Opaque types. Works anywhere ArrayBuffers do.
 * [dsjs] (https://github.com/monmohan/dsjs) — Collection of search (ordered map) data structures and Tries in JavaScript
+* [negative-array](https://github.com/sindresorhus/negative-array) - Negative array index support using ES6 Proxy. `var a=[1,2,3]; a[-1] //=> 3`
