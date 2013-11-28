@@ -49,8 +49,8 @@ The following lists contain main categories of this site (sorted roughly based o
 
 ## Data
 
-* [[Data structure]]
-* [[Date librarie]]
+* [[Data structures]]
+* [[Date libraries]]
 * [[File Formats]]
 * [[Storage libraries|Storage-libraries]]
 * [[Strings]]
