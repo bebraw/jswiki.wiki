@@ -49,7 +49,7 @@ The following lists contain main categories of this site (sorted roughly based o
 
 ## Data
 
-* [[Data structures]]
+* [[Data structure]]
 * [[Date libraries]]
 * [[File Formats]]
 * [[Storage libraries|Storage-libraries]]
