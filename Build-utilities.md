@@ -2,3 +2,4 @@
 * [Smoosh](https://github.com/fat/smoosh)
 * [build.js](https://github.com/RicoP/build.js)
 * [grunt](https://github.com/cowboy/grunt)
+* [jslink](https://github.com/fusioncharts/jslink)
