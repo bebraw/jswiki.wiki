@@ -18,6 +18,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Flax](http://flax.ie/category/flax-game-engine/)|||||||||||||||yes
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|yes||||||||||||||
 [Float Engine](http://worldofstates.org/float-engine-overview)|
+[friGame](http://frigame.org/)|yes||yes (Plugin)|yes (Plugin)|yes|yes|||||yes|yes|yes|yes (Experimental)|yes
 [FrozenJS](https://github.com/iceddev/frozen)|yes|||yes|yes|yes|yes||yes|yes|yes|yes|||yes
 [GameJs](http://gamejs.org/)|yes||yes||yes|yes|||yes|||yes|||yes
 [gameQuery](http://gamequery.onaluf.org/)|||||||||||||||
