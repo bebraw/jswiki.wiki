@@ -20,6 +20,7 @@
 * [cannon.js](https://github.com/schteppe/cannon.js)
 * [microphysics.js](https://github.com/jeromeetienne/microphysics.js) - simple 3D physics engine
 * [Physijs](http://chandlerprall.github.com/Physijs/) - plugin for Three.js
+* [Oimo.js](http://lo-th.github.io/Oimo.js/index.html) Lightweight 3d physics engine
 
 ## Other
 
