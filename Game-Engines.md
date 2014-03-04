@@ -57,7 +57,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [PlayN](http://code.google.com/p/playn)||Apache 2.0||yes|[Docs](http://code.google.com/p/playn/w/list)|[Google Code](https://code.google.com/p/playn/source/checkout)|HTML5 Canvas and WebGL, plus Flash, Android and JVM backends
 [PropulsionJS](http://www.propulsionjs.com/)|19.6KB|MIT|||[API](http://www.propulsionjs.com/documentation/index.html)|[github](https://github.com/calebh/Propulsion) |Uses HTML5 Canvas element
 [Pulse](http://withpulse.com/)|84KB|MIT|2D|some|[API](http://www.withpulse.com/docs)|[github](https://github.com/onmodulus/pulse) |Focuses on high performance 2D games using HTML5 canvas.
-[pp3Diso](http://www.prelude-prod.fr/demo/pp3diso/)|44KB|CC BY-SA 3.0|2D Isometric|no|[Docs](http://www.prelude-prod.fr/demo/pp3diso/documentation.php)||To display and manage an 2D isometric map. JavaScript and HTML. Compatible IE6+, Firefox, Safari, iOS, Android, Chrome, ...
+[pp3Diso](http://www.prelude-prod.fr/demo/pp3diso/)|44KB|CC BY-SA 3.0|2D Isometric|no|[Docs](http://www.prelude-prod.fr/demo/pp3diso/documentation.php)|[GitHub](https://github.com/Prelude/pp3diso)|To display and manage an 2D isometric map. JavaScript and HTML. Compatible IE6+, Firefox, Safari, iOS, Android, Chrome, ...
 [QuarkJS](https://github.com/quark-dev-team/quarkjs)||MIT|2D||||Successor of CasualJS.
 [Quintus](http://html5quintus.com/)|20kb|MIT+GPL|2D|yes|Guides, examples|[github](http://github.com/cykod/Quintus)|Easy to learn and fun to use.
 [Red Locomotive](https://github.com/RobertWHurst/Red-Locomotive)|||2D, 2.5D||
