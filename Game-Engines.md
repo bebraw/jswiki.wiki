@@ -75,6 +75,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [vegalib](http://code.google.com/p/vegalib/)||LPGL||||[google code](http://code.google.com/p/vegalib/source/browse/) |A library and other related tools for creating games using [Vexi](http://vexi.sourceforge.net/)|
 [WebSonic](https://github.com/coreh/WebSonic/)||BSD|3D||[Docs](https://github.com/Coreh/WebSonic/blob/master/README.md)|[github](https://github.com/Coreh/WebSonic/) | WebSonic is a Sonic engine showcased on Sonic Retro in 2010
 [joy.js](http://joyjs.org)|36kb (minified)|MIT|2D|some|[API](http://joyjs.org/api/)|[github](https://github.com/joy/joy.js/) | HTML5 Game Engine designed to be simple to use
+[Ukk.io](http://developer.ukk.io)|7kb (minified)|MIT|||[API](http://developer.ukk.io)|[github](https://github.com/ukkio/ukkio-sdk)|Ukkio provides SDK to help developers to monetize their HTML5 games
 
 ## Lightweight
 
