@@ -8,3 +8,4 @@
 * [URI.js](http://medialize.github.com/URI.js/)
 * [query-string](https://github.com/sindresorhus/query-string) - Parse and stringify URL query strings
 * [NSR](http://node-simple-router.herokuapp.com) - Yet another minimalistic router for node.js
+* [flatiron/director](https://github.com/flatiron/director) - a tiny and isomorphic URL router for JavaScript
