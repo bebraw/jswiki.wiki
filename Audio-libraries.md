@@ -25,6 +25,7 @@
 * [audia](https://github.com/richtaur/audia)
 * [howler.js](https://github.com/goldfire/howler.js) defaults to Web Audio and falls back to HTML5 Audio
 * [ion.Sound](https://github.com/IonDen/ion.sound) Small plugin for playing sounds on events
+* [quicksound.js](https://github.com/tfriedel6/quicksound.js) small library, defaults to Web Audio API and falls back to Flash
 
 ## Other
 
