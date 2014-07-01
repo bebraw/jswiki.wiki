@@ -16,6 +16,7 @@
 * [Midori](http://www.midorijs.com/)
 * [RightJS](http://rightjs.org/)
 * [AngularJS](http://angularjs.org)
+* [Atoms.js](http://github.com/neurospeech/atoms.js) - JavaScript UI Framework inspired from Flex and Silverlight.
 * [ActiveJS](http://activejs.org/)
 * [Ender](https://github.com/ender-js/Ender) - Novel, open, next level, modular JavaScript. no-library library
 * [Erbix](http://www.erbix.com/)
