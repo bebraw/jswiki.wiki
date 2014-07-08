@@ -96,6 +96,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 
 Name | Size (KB) | Pricing | Type | Docs | Notes |
 :-----------|:-------------|:-------------|:-------------|:-------------|:------------------------------------|
+[2DKit](http://2dkit.com)||Commercial + Free Version|2D||Written in Haxe. Great tools support and browser compatibility. Exports to HTML5, Flash, and native apps.
 [BXG](http://www.bluega.com/bxg/)|150||2D, Isometric, Orthogonal, Hexagonal|
 [Construct 2](http://www.scirra.com/construct2)||Early adopter, $32 or $169 + Free Version|2D||Construct 2 is a visual HTML5 game development tool for Windows. Aimed for both beginners and advanced users.
 [GameMaker: Studio](http://www.yoyogames.com/gamemaker/studio)||Commercial ($49.99-$499.99) + Free Version|2D||GameMaker: Studio is a popular game development tool that exports various formats for multiple platforms.
