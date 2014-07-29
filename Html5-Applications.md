@@ -8,3 +8,4 @@ This page should contain good examples of HTML5 applications for inspiration. Fe
 * [Automatoon](http://www.automatoon.com/) - Animation app;
 * [Grooveshark](http://grooveshark.com/) - Music search and stream service;
 * [Moqups](https://moqups.com/) - SVG-based wireframing application.
+* [Piskel](http://www.piskelapp.com/) - HTML5 based Sprite maker and can export .gif files [Source](https://github.com/juliandescottes/piskel)
