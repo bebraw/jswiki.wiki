@@ -5,6 +5,7 @@
 * [[Ymacs|http://ymacs.org]]
 * [[EditArea|http://www.cdolivet.com/index.php?page=editArea]]
 * [[brackets|https://github.com/adobe/brackets]]
+* [[Light Table|http://www.lighttable.com/]]
 
 ## Editors / Editor Plugins Supporting JavaScript
 
@@ -18,8 +19,10 @@
 * [Kompozer](http://www.kompozer.net/)
 * [1st JavaScript Editor Pro](http://yaldex.com/)
 * [Sublime Text 2](http://www.sublimetext.com/) - Great support with Sublime and TextMate plug-ins
+* [Sublime Text 3](http://www.sublimetext.com/3) - is currently in beta
 * [Vim](http://www.vim.org/) - Great support with the [vim-javascript](https://github.com/pangloss/vim-javascript) plugin
 * [Emacs](http://www.gnu.org/s/emacs) - Great support with [js2-mode](https://github.com/mooz/js2-mode)
+* [[Atom|https://atom.io/]]
 
 ## References
 
