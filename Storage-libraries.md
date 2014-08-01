@@ -1,6 +1,6 @@
 These libraries allow you to persist data across browser sessions. Usually they use HTML5 Local Storage and some other tech as fallback.
 
-See [Bower search for Store](http://bower.io/search/?q=store) for a list of client-side storage utilities wrapped as a Bower module, which will remain more up-to-date than this list.
+See [Bower search for Store](http://bower.io/search/?q=store) for a list of client-side storage utilities wrapped as a Bower component and which will remain more up-to-date than this list.
 
 * [AmplifyJS](http://amplifyjs.com/api/store/) - supports IE 5+, Firefox 2+, Safari 4+, Chrome, Opera 10.5+, iPhone 2+, Android 2+ and provides a consistent API to handle storage cross-browser.
 * [Store.js](https://github.com/marcuswestin/store.js) - supports IE6+, Firefox 2+, Safari 4+, Chrome 4+, Opera 10.5+ and has a consistent, simple API for handling storage on different browsers.
