@@ -13,7 +13,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [Fabric.js](http://github.com/kangax/fabric.js/)            |0.6|76|MIT|yes||yes|yes|yes|[Demo](http://kangax.github.com/fabric.js/test/demo/). Note that this handles SVG too.
 [fxCanvas](http://burzak.com/proj/fxcanvas/)                   |0.2|||||yes|||Flash based implementation of Canvas for IE.
 [gee.js](https://github.com/georgealways/gee)                  |
-[Graphics2D](https://github.com/keyten/Graphics2D)                    |1.0|67|MIT/LGPL|no||yes|no|no|Object-based canvas drawing
+[Graphics2D](https://github.com/keyten/Graphics2D)                    |1.0|67|MIT/LGPL|no||yes|no|no|Object-oriented, animations, events and more...
 [gury.js](http://github.com/rsandor/gury/blob/master/gury.js)                ||10||no||||yes|
 [HTML5 Canvas Library](https://canvastoolkit.codeplex.com/)||12|
 [KineticJS](http://www.kineticjs.com/)||52|MIT|yes||yes|yes|yes|Object oriented, node nesting, event driven, animation, transitions, and more
