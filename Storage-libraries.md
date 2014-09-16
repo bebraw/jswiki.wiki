@@ -2,6 +2,7 @@ These libraries allow you to persist data across browser sessions. Usually they 
 
 See [Bower search for Store](http://bower.io/search/?q=store) for a list of client-side storage utilities wrapped as a Bower component and which will remain more up-to-date than this list.
 
+* [Rhaboo](http://rhaboo.org) - Makes JS objects persistent directly. Just replace occurences of a.b=c with a.write('b',c). Nested objects and array operations supported. Fast because not just stringify/parse. Only relies on localStorage.
 * [AmplifyJS](http://amplifyjs.com/api/store/) - supports IE 5+, Firefox 2+, Safari 4+, Chrome, Opera 10.5+, iPhone 2+, Android 2+ and provides a consistent API to handle storage cross-browser.
 * [Store.js](https://github.com/marcuswestin/store.js) - supports IE6+, Firefox 2+, Safari 4+, Chrome 4+, Opera 10.5+ and has a consistent, simple API for handling storage on different browsers.
 * [JayData](https://github.com/jaydata/jaydata ) - Official site: http://jaydata.org - jayData is a standards-based, cross-platform Javascript library and a set of practices to access and manipulate data from various online and offline sources.
