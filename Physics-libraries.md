@@ -22,6 +22,7 @@
 * [microphysics.js](https://github.com/jeromeetienne/microphysics.js) - simple 3D physics engine
 * [Physijs](http://chandlerprall.github.com/Physijs/) - plugin for Three.js
 * [Oimo.js](http://lo-th.github.io/Oimo.js/index.html) Lightweight 3d physics engine
+* [Goblin Physics](www.goblinphysics.com)
 
 ## Other
 
