@@ -10,6 +10,7 @@
 * [one-color](https://github.com/One-com/one-color)
 * [jcolour](https://github.com/lingo/jcolour)
 * [rainbow-dash](https://github.com/uber/rainbow-dash) - Very fast color interpolation in Javascript
+* [chroma.js](https://github.com/gka/chroma.js) - color library which supports all the obvious color spaces plus CIElab and HCL (why you may want to use these, see https://vis4.net/blog/posts/avoid-equidistant-hsv-colors/ and http://en.wikipedia.org/wiki/Lab_color_space )
 
 ## Other
 
