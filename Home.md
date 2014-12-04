@@ -1,4 +1,4 @@
-Hi there! Welcome to jswiki.
+Hi there! Welcome to jswiki..
 
 This wiki indexes libraries and resources available for JavaScript. In addition it provides some starting points for newbies in form of [[Beginner's Resources]]. In case you want to contribute, do take a look at [[Meta]] first for some extra pointers. Happy hacking!
 
