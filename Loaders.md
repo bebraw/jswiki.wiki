@@ -1,5 +1,5 @@
 * [$script.js](http://www.dustindiaz.com/scriptjs/)
-* [AJILE](http://ajile.net/) - Compatible with a wide range of modern and ancient browsers.
+* [ajile](http://ajile.net/) - Compatible with a wide range of modern and ancient browsers.
 * [bootstrap](https://bitbucket.org/scott_koon/bootstrap/src/a94d219da3e9/README)
 * [BravoJS](http://code.google.com/p/bravojs/)
 * [ControlJS](http://stevesouders.com/controljs/)
