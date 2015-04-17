@@ -71,7 +71,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [Zynga Scroller](http://zynga.github.com/scroller/)
 
 ## Speeding Up Click Events
-
+* [FastClick](https://github.com/ftlabs/fastclick)
 * [FastButton](http://code.google.com/mobile/articles/fast_buttons.html)
 * [energize.js](https://github.com/davidcalhoun/energize.js)
 * [Lightning Touch](https://github.com/ucsf-ckm/LightningTouch)
