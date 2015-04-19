@@ -9,11 +9,10 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [CasualJS](http://code.google.com/p/casualjs/)|yes||||yes|yes||||||yes|||
 [ChesterGL](http://github.com/funkaster/ChesterGL/)|yes|yes||yes||||||yes|yes|yes||yes|yes
 [ClanFX](http://sourceforge.net/projects/clanfx/)|||yes|||||yes|||||||
-[Cocos2D](http://cocos2d-javascript.org)|yes||||||yes||||||||
 [Collie](http://jindo.dev.naver.com/collie/)|yes||yes|||yes|yes||||yes|yes|yes||yes
 [Crafty](http://craftyjs.com/)|yes|||yes|yes|yes|||||yes|yes|yes||yes
 [cssgameengine](http://sites.google.com/site/cssgameengine/)|||||||||||||||
-[Diggy](https://github.com/lostdecade/diggy)|||||||||||||||
+[Diggy](https://github.com/richtaur/diggy)|||||||||||||||
 [Effect Games](http://www.effectgames.com/effect/)|yes||yes||yes|yes|yes||yes|yes|||yes||
 [Flax](http://flax.ie/category/flax-game-engine/)|||||||||||||||yes
 [FlixelJS](https://github.com/BillyWM/FlixelJS)|yes||||||||||||||
@@ -29,7 +28,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [Hydra](http://github.com/aduros/hydra)|||||||||||yes||||
 **Name** | **2D** | **3D** | **Tile-based** | **Iso-metric** | **Sound** | **Colli-sions** | **Phy-sics** | **AI** | **Net-wor-king** | **Map Edi-tor** | **Optimized for Mobile** | **Canvas** | **DOM** | **WebGL** | **HTML5** 
 [Hydrax](https://github.com/dionjwa/Hydrax)||||||||||||yes|||
-[ingenioJS](http://github.com/martensms/ingenioJS)|yes||yes|||||||||yes|yes|yes|yes
+[ingenioJS](https://github.com/andru255/ingenioJS)|yes||yes|||||||||yes|yes|yes|yes
 [Impact](http://impactjs.com/)|yes||||yes|yes|yes|||yes|||||yes
 [Isogenic Engine](http://www.isogenicengine.com)|yes||yes|yes|yes|yes|yes|yes|yes|yes|yes|yes|yes
 [j5g3](http://j5g3.com)|yes||yes|yes||yes|||||yes|yes|||
@@ -39,7 +38,7 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [jGen](http://code.google.com/p/jgen/)||||yes||||||yes||yes|||
 [Jomoho JS](http://github.com/jomoho/jomohojs/) | yes | yes | yes | | yes| yes | | | | | | yes| | | yes
 [jsGameSoup](http://mccormick.cx/projects/jsGameSoup/)|yes|||||yes|yes||yes|||yes|||
-[js-verge](https://github.com/mcgrue/js-verge)|yes||||||||||||||
+[js-verge](https://github.com/sheisept/js-verge)|yes||||||||||||||
 [LimeJS](http://www.limejs.com/)|yes||||yes||yes||||yes|yes|yes||yes
 [MelonJS](http://www.melonjs.org)|yes||yes||yes|yes||||yes||yes|||yes
 [Mibbu](http://mibbu.eu)|yes||yes|||yes||||||yes|yes|||
@@ -60,4 +59,3 @@ Name | 2D | 3D | Tile-based | Iso-metric | Sound | Colli-sions | Phy-sics | AI |
 [UltimateJS](http://www.logicking.com/index.php?page=html5)|yes||||yes|yes|yes|yes|yes|yes|yes||yes||yes
 [Unity3D](http://unity3d.com/)||yes|||||||||||||
 [vegalib](http://code.google.com/p/vegalib/)|||||||||||||||
-[xc.js](http://www.getxc.org/)|yes|||||||||||yes|||
