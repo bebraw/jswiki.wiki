@@ -22,4 +22,4 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 
 These libraries have become obsolete one way or another.
 
-* [doodle.js](https://github.com/billyist/doodle-js). Apparently the user has vanished from GitHub altogether! There's a small [demo](http://www.suburban-glory.com/html5-experiments/doodle.php) available, though.
+* [doodle.js](https://github.com/lamberta/doodle-js). Apparently the user has vanished from GitHub altogether! There's a small [demo](http://www.suburban-glory.com/html5-experiments/doodle.php) available, though.
