@@ -5,7 +5,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Docs | Notes |
 [CanvasScript3](https://github.com/arahaya/CanvasScript3)|||MIT|||Javascript sprite library for HTML5 Canvas similar to FLASH/ActionScript3.
 [Émile](https://github.com/madrobby/emile)|
 [Firmin](http://extralogical.net/projects/firmin/)||||||A JavaScript animation library using CSS transforms and transitions.
-[GreenSock Animation Platform](http://www.greensock.com/v12/)|
+[GreenSock Animation Platform](http://www.greensock.com/v12/)||9-35KB|[View](http://greensock.com/licensing/)|||A full-featured animation toolkit supporting tweens, timelines, and various plugins.
 [Janis](https://github.com/MikeMcTiernan/Janis)|
 [Keanu](https://github.com/wambotron/Keanu)||||||A micro-framework for animation on Canvas.
 [Rekapi](http://jeremyckahn.github.com/rekapi/)|||MIT|[View](https://github.com/jeremyckahn/rekapi/tree/master/tests)|[View](https://github.com/jeremyckahn/rekapi/tree/master/docs)|A keyframe API.  Supports JavaScript and CSS `@keyframes` on DOM and canvas.
