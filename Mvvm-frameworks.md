@@ -1,4 +1,5 @@
 * [Knockout](http://knockoutjs.com/)
+* [Vue](http://vuejs.org/)
 
 # Other
 
