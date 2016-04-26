@@ -27,6 +27,7 @@
 * [WYSIWYG](http://maccman.github.com/wysiwyg/) (jQuery)
 * [Redactor](http://redactorjs.com/) (jQuery)
 * [WysiBB](http://wysibb.com/) - BBcode editor (jQuery)
+* [ContentTools](http://getcontenttools.com/) - A beautiful & small content editor
 
 ## Heavyweights
 
