@@ -26,6 +26,9 @@
 * [Marionette](http://marionettejs.com/)
 * [Thorax](http://thoraxjs.org/)
 
+## Frameworks built on top of [AngularJS](http://angularjs.org)
+
+* [Foundation](http://foundation.zurb.com/)
 
 ## Other
 
