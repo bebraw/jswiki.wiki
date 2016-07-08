@@ -129,6 +129,7 @@ Name | Size (KB) | License | Type | Unit Tests | Docs | Repository | Notes |
 [IvanK.js](http://lib.ivank.net/)|45k|MIT|2D|no|[Docs](http://lib.ivank.net/?p=documentation)||Extremely fast WebGL-based graphics library, inspired by Flash. Few [Demos](http://lib.ivank.net/?p=demos) (10-100 lines of code) and [Real projects](http://lib.ivank.net/?p=projects).
 [LWF](http://gree.github.com/lwf/)|29kb gzipped|zlib|2D, Flash-like|no|[Docs](https://github.com/gree/lwf/wiki)|[github](https://github.com/gree/lwf)|LWF - an open-source tool for bringing Flash animation to Unity and HTML5. [Presentation](http://gree.github.com/lwf/presentation20121115/)
 [Spaceport](http://spaceport.io/home)|spaceport.js is 30K|Commercial|2D, Flash-like|yes, not publicly available|[API](http://docs.spaceport.io)||Supports multiple targets (iOS, Android, Flash, HTML5). Same API as ActionScript 3, hardware accelerated vector graphics automatically converted from Flash SWFs
+[LayaAir](http://ldc.layabox.com/index.php?m=content&c=index&a=lists&catid=28)|~2.45 MB|MIT|2D/3D|yes|[Wiki](https://github.com/layabox/layaair/wiki)|[GitHub](https://github.com/layabox/layaair/)|Features: LayaAir is a 2D/3D engine. VR mode can be enabled.To handle his own 3D data format, LayaBox provide a tools converter from FBX files. Also Unity plugin is available to convert "GameObject" into LayaModel files.
 
 ## Obsolete
 
