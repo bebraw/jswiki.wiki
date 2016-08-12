@@ -58,6 +58,7 @@ Javascript libraries for dealing with touch events, multitouch, normalizing acro
 * [Mobile-Web-based-Gesture-Recognition](https://github.com/taitems/Mobile-Web-based-Gesture-Recognition) - Based on [Dollar](http://depts.washington.edu/aimgroup/proj/dollar/). [Demo](http://taitems.github.com/Mobile-Web-based-Gesture-Recognition/).
 * [shake.js](https://github.com/alexgibson/shake.js) - A custom 'shake' event plugin for mobile web browsers using device accelerometer. (Okay, not strictly touch, but it does require you to use your hand :P)
 * [dojox/gesture](http://dojotoolkit.org/reference-guide/1.7/dojox/gesture.html) - Dojo detection functions for gesture events
+* [ZingTouch](https://zingchart.github.io/zingtouch/) - Gesture detection library written in ES6. Comes with default gestures, but has the ability to extend and create new ones.
 
 ## Scrolling
 
