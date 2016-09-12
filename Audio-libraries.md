@@ -27,6 +27,7 @@
 * [ion.Sound](https://github.com/IonDen/ion.sound) Small plugin for playing sounds on events
 * [quicksound.js](https://github.com/tfriedel6/quicksound.js) small library, defaults to Web Audio API and falls back to Flash
 * [timbre.js](http://mohayonao.github.io/timbre.js/) JavaScript Library for Objective Sound Programming, synthesis, functional processing
+* [waud.js](https://github.com/waud/waud) Web Audio Library with HTML5 audio fallback
 
 ## Other
 
