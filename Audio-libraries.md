@@ -28,6 +28,7 @@
 * [quicksound.js](https://github.com/tfriedel6/quicksound.js) small library, defaults to Web Audio API and falls back to Flash
 * [timbre.js](http://mohayonao.github.io/timbre.js/) JavaScript Library for Objective Sound Programming, synthesis, functional processing
 * [waud.js](https://github.com/waud/waud) Web Audio Library with HTML5 audio fallback
+* [XSound.js](https://korilakkuma.github.io/XSound/) This is full stack library for Web Audio API.
 
 ## Other
 
