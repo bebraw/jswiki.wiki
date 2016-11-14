@@ -13,6 +13,7 @@
 * [VWD Express](http://www.microsoft.com/express)
 * [CoffeeCup](http://www.coffeecup.com/html-editor/)
 * [Oracle NetBeans](http://netbeans.org/)
+* [Visual Studio Code](http://code.visualstudio.com)
 * [Aptana](http://www.aptana.com/)
 * [Komodo Edit](http://www.activestate.com/komodo-edit)
 * [Edit Rocket](http://www.editrocket.com/features/javascript_editor.html)
