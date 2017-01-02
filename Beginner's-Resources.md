@@ -22,6 +22,7 @@
 * [JavaScript: The Good Parts](http://shop.oreilly.com/product/9780596517748.do)
 * [Survive JS](http://survivejs.com/), free ebook
 * [JSbooks](http://jsbooks.revolunet.com/)
+* [You Don't know JS](https://github.com/getify/You-Dont-Know-JS)
 
 # Blogs
 
