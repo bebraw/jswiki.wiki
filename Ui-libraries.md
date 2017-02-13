@@ -10,6 +10,7 @@
 * [UIjet](https://github.com/ydaniv/uijet)
 * [Enyo](http://enyojs.com/)
 * [DHTMLX](http://dhtmlx.com/)
+* [Webix](https://webix.com/)
 
 ## Individual Components
 
