@@ -7,6 +7,7 @@
 * [PhysicsJS](http://wellcaffeinated.net/PhysicsJS/) - A modular, extendable, and easy-to-use physics engine for javascript
 * [p2.js](https://github.com/schteppe/p2.js) - 2d physics engine by the creator of cannon.js
 * [Matter-js](https://github.com/liabru/matter-js) - a 2d rigid body physics engine for the web
+* [Planck.js](https://github.com/shakiba/planck.js) - JavaScript rewrite of Box2D with a JavaScript-friendly API
 
 #### Also
 * <https://github.com/thinkpixellab/box2d/> - Closure-Compiler based port of [Box2D](http://www.box2d.org/) to JS
