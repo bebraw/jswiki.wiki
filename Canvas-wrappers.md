@@ -25,6 +25,7 @@ Name | Latest Release | Size (KB) | License | Unit Tests | Deps | IE | SVG | Doc
 [NeonCanvas](https://github.com/Solovei95/neon)|||AGPLv3|
 [oCanvas](http://ocanvas.org/)                    |2.2.1|70|MIT|no||yes|no|yes|Object-based canvas drawing
 [Paper.js](http://paperjs.org/)            |
+[ZIM](https://zimjs.com)|9.4.1|440||no|CreateJS|||yes|General framework with components, conveniences, controls - great for teaching and learning - distill for smaller size
 
 ## Applications
 
