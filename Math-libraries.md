@@ -11,3 +11,5 @@
 * [mathjax.js](http://www.mathjax.org/) - library for displaying mathematical equations using LaTeX math and MathML markup
 * [rift](https://github.com/bendangelo/rift) - math functions for games
 * [unique-random](https://github.com/sindresorhus/unique-random) - Generate random numbers that are consecutively unique
+* [nerdamer](https://github.com/jiggzson/nerdamer) - a symbolic math expression evaluator for javascript
+* [Algebrite](https://github.com/davidedc/Algebrite) - Computer Algebra System in Javascript (Coffeescript)
